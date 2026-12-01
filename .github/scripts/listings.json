@@ -978,14 +978,16 @@
     ],
     "format": "Virtual",
     "prize": "TBA",
-    "state": "open",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "date_posted": 1790290336,
-    "date_updated": 1790290336,
+    "date_updated": 1796099396,
     "source": "linkedin",
     "startDate": "2026-11-27",
-    "endDate": "2026-11-29"
+    "endDate": "2026-11-29",
+    "date_closed": "2026-11-30",
+    "archive_note": "Auto-archived 2026-11-30 \u2014 event ended 2026-11-29"
   },
   {
     "id": "1650917d-fa1c-4dee-930a-f606076e3787",
@@ -1289,14 +1291,16 @@
     ],
     "format": "In-Person",
     "prize": "\u20ac9,000 in prizes",
-    "state": "opens_soon",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "date_posted": 1788359947,
-    "date_updated": 1788359947,
+    "date_updated": 1796099396,
     "source": "organizer-site",
     "startDate": "2026-11-27",
-    "endDate": "2026-11-29"
+    "endDate": "2026-11-29",
+    "date_closed": "2026-11-30",
+    "archive_note": "Auto-archived 2026-11-30 \u2014 event ended 2026-11-29"
   },
   {
     "id": "984e5317-0e9d-4800-908e-8edc4ccb3a79",
@@ -4033,14 +4037,16 @@
     ],
     "format": "In-Person",
     "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "date_posted": 1788359947,
-    "date_updated": 1788359947,
+    "date_updated": 1796099396,
     "source": "organizer-site",
     "startDate": "2026-11-27",
-    "endDate": "2026-11-29"
+    "endDate": "2026-11-29",
+    "date_closed": "2026-11-30",
+    "archive_note": "Auto-archived 2026-11-30 \u2014 event ended 2026-11-29"
   },
   {
     "id": "05af1b28-ddb4-482c-8b55-37a5e20190b2",

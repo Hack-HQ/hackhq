@@ -27,6 +27,7 @@ This page is a permanent record of every hackathon that has closed. These are ke
 | 🔒 **[CLOSED]** | Data Science & Informatics at UF (UF AI Days) | Gator Hack V 2026 — Oct 23–25, 2026 | In-Person | Gainesville, FL | :lock: | Sep 24, 2026 |
 | 🔒 **[CLOSED]** | Databricks | Databricks AI Social Impact (DAISI) Challenge Singapore — Sep 16 – Oct 6, 2026 | In-Person | Singapore | :lock: | Sep 24, 2026 |
 | 🔒 **[CLOSED]** | Daytona | Daytona HackSprint w/ Arize AI NYC — Oct 16, 2026 | In-Person | New York, NY | :lock: | Sep 24, 2026 |
+| 🔒 **[CLOSED]** | Dev3pack (Solana) | Dev3pack Global Hackathon — Nov 27–29, 2026 | Virtual | Online | :lock: | Sep 24, 2026 |
 | 🔒 **[CLOSED]** | Devpost | Build With AI: Basics — Sep 22 – Oct 26, 2026 | Virtual | Online | :lock: | Sep 24, 2026 |
 | 🔒 **[CLOSED]** | Emory University (Project Emory) | Emory Hacks 2026 — Nov 13–15, 2026 | In-Person | Atlanta, GA | :lock: | Sep 24, 2026 |
 | 🔒 **[CLOSED]** | European Defense Tech Hub (EDTH) | European Defense Tech Hackathon London 2026 — Oct 2–4, 2026 | In-Person | London, UK | :lock: | Sep 24, 2026 |
@@ -93,6 +94,7 @@ This page is a permanent record of every hackathon that has closed. These are ke
 | 🔒 **[CLOSED]** | EPFL | LauzHack 2026 — Nov 21–22, 2026 (Student Hackathon; Applications Open) | In-Person | Lausanne, Switzerland | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | ETHGlobal | ETHGlobal Mumbai 2026 — Nov 5–7, 2026 (Apply to Attend; Approval Required) | In-Person | Mumbai, India | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | ETHGlobal | ETHGlobal Tokyo 2026 — Sep 25–27, 2026 (Apply to Attend; Approval Required) | In-Person | Tokyo, Japan | :lock: | Sep 02, 2026 |
+| 🔒 **[CLOSED]** | EU Space Programme (EUSPA) | 12th CASSINI Hackathon: EU Space for Peace and Resilience — Nov 27–29, 2026 (Multi-City; Registration Opening Soon) | In-Person | Multiple cities | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | Hack Club | Haven 2026 — Nov 14–15, 2026 (Global Teen Game Jam, Ages 13–18; Sign-Ups Open) | In-Person | Multiple cities | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | Hack Club | Snowglobe 2026 — Nov 20–22, 2026 (Girls-Only High School Hackathon; Qualification Portal Open) | In-Person | San Francisco, CA | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | Hack the Track | Hack the Track 2026 — Sep 11–12, 2026 (High School Hackathon; Registration Open) | In-Person | Louisville, KY | :lock: | Sep 02, 2026 |
@@ -111,6 +113,7 @@ This page is a permanent record of every hackathon that has closed. These are ke
 | 🔒 **[CLOSED]** | SFU Surge | StormHacks 2026 — Oct 3–4, 2026 (Student Hackathon; Applications Open) | In-Person | Burnaby, BC | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | Sierra Hacks | Sierra Hacks 2026 — Oct 24, 2026 (High School Hackathon; Registration Open) | In-Person | Manteca, CA | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | TECH CORPS | TECH CORPS Hackathon 2026 — Nov 7 & Nov 14, 2026 (Ohio High School Hackathon; Registration Open) | In-Person | <details><summary>4 locations</summary>Columbus, OH, Cleveland, OH, Dayton, OH, Elyria, OH</details> | :lock: | Sep 02, 2026 |
+| 🔒 **[CLOSED]** | Technical University of Munich | hackaTUM 2026 — Nov 27–29, 2026 (Student Hackathon; Applications Open in October) | In-Person | Munich, Germany | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | TUM Blockchain Club | TUM Blockchain & AI Hackathon 2026 — Oct 30–31, 2026 (Applications Open) | In-Person | Munich, Germany | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | UniCS, University of Manchester | GreatUniHack 2026 — Nov 7–8, 2026 (Student Hackathon; Applications Open) | In-Person | Manchester, UK | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | University of Maryland | Technica 2026 — Oct 17–18, 2026 (Hybrid Student Hackathon; Registration Open) | Hybrid | College Park, MD, Online | :lock: | Sep 02, 2026 |
