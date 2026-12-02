@@ -75,7 +75,6 @@ Hackathons are the fastest way to build something real, meet your future team, a
 <!-- HACKATHONS_TABLE_START -->
 | Status | Host | Hackathon | Format | Location | Prize | Deadline | Application | Date Posted |
 | ------ | ---- | --------- | ------ | -------- | ----- | -------- | ----------- | ----------- |
-| 🔥 **[CLOSING SOON]** | GitHub | GitHub Game Off 2026 — Nov 1 – Dec 1, 2026 (Month-Long Game Jam; Registration Open) | Virtual | Online | TBA | — | <a href="https://itch.io/jam/game-off-2026"><img src="https://img.shields.io/badge/Register-blue?style=for-the-badge" alt="Register"></a> | Sep 02, 2026 |
 | 🔥 **[CLOSING SOON]** | Homingo | Homingo Hackathon 2026 | Virtual | Online | ₹5,000 | — | <a href="https://hackathon.homingo.co.in"><img src="https://img.shields.io/badge/Register-blue?style=for-the-badge" alt="Register"></a> | Nov 06, 2026 |
 | 🔥 **[CLOSING SOON]** | LaunchHacks | LaunchHacks V — Dec 11–15, 2026 (High School Hackathon; Registration Open) | Virtual | Online | $17,575 in prizes | — | <a href="https://launchhacks-v.devpost.com/"><img src="https://img.shields.io/badge/Register-blue?style=for-the-badge" alt="Register"></a> | Sep 02, 2026 |
 | ⏳ **[OPENS SOON]** | ACM at UC San Diego | DiamondHacks 2027 — Apr 3–4, 2027 | In-Person | La Jolla, CA | TBA | — | <a href="https://diamondhacks.acmucsd.com"><img src="https://img.shields.io/badge/Website-gray?style=for-the-badge" alt="Website"></a> | Sep 24, 2026 |

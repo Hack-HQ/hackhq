@@ -1632,14 +1632,16 @@
     ],
     "format": "Virtual",
     "prize": "TBA",
-    "state": "open",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "date_posted": 1788361635,
-    "date_updated": 1788361635,
+    "date_updated": 1796213833,
     "source": "organizer-site",
     "startDate": "2026-11-01",
-    "endDate": "2026-12-01"
+    "endDate": "2026-12-01",
+    "date_closed": "2026-12-02",
+    "archive_note": "Auto-archived 2026-12-02 \u2014 event ended 2026-12-01"
   },
   {
     "id": "dbe7181d-d119-4bfa-91fd-6e479a1f59be",
