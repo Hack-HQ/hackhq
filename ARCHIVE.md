@@ -17,6 +17,7 @@ This page is a permanent record of every hackathon that has closed. These are ke
 <!-- ARCHIVE_TABLE_START -->
 | Status | Host | Hackathon | Format | Location | Application | Date Posted |
 | ------ | ---- | --------- | ------ | -------- | ----------- | ----------- |
+| 🔒 **[CLOSED]** | Homingo | Homingo Hackathon 2026 | Virtual | Online | :lock: | Nov 06, 2026 |
 | 🔒 **[CLOSED]** | Go Next Level Hub | Go Next Level Hub: AI Consulting Infrastructure | Virtual | Online | :lock: | Nov 06, 2026 |
 | 🔒 **[CLOSED]** | Amazon Web Services | AWS CDS Agentic AI Partner Hackathon — Sep 14 – Oct 28, 2026 | Virtual | Online | :lock: | Sep 24, 2026 |
 | 🔒 **[CLOSED]** | AssemblyAI / lablab.ai | AssemblyAI Voice Agent Hackathon — Sep 1–30, 2026 | Virtual | Online | :lock: | Sep 24, 2026 |

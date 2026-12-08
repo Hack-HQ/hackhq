@@ -75,7 +75,6 @@ Hackathons are the fastest way to build something real, meet your future team, a
 <!-- HACKATHONS_TABLE_START -->
 | Status | Host | Hackathon | Format | Location | Prize | Deadline | Application | Date Posted |
 | ------ | ---- | --------- | ------ | -------- | ----- | -------- | ----------- | ----------- |
-| 🔥 **[CLOSING SOON]** | Homingo | Homingo Hackathon 2026 | Virtual | Online | ₹5,000 | — | <a href="https://hackathon.homingo.co.in"><img src="https://img.shields.io/badge/Register-blue?style=for-the-badge" alt="Register"></a> | Nov 06, 2026 |
 | 🔥 **[CLOSING SOON]** | LaunchHacks | LaunchHacks V — Dec 11–15, 2026 (High School Hackathon; Registration Open) | Virtual | Online | $17,575 in prizes | — | <a href="https://launchhacks-v.devpost.com/"><img src="https://img.shields.io/badge/Register-blue?style=for-the-badge" alt="Register"></a> | Sep 02, 2026 |
 | ⏳ **[OPENS SOON]** | ACM at UC San Diego | DiamondHacks 2027 — Apr 3–4, 2027 | In-Person | La Jolla, CA | TBA | — | <a href="https://diamondhacks.acmucsd.com"><img src="https://img.shields.io/badge/Website-gray?style=for-the-badge" alt="Website"></a> | Sep 24, 2026 |
 | ✅ **[OPEN]** | Kent State University (Kent Hack Enough) | Kent Hack Enough 2027 — Mar 6–7, 2027 | In-Person | Kent, OH | TBA | — | <a href="https://khe.io/"><img src="https://img.shields.io/badge/Register-blue?style=for-the-badge" alt="Register"></a> | Sep 24, 2026 |

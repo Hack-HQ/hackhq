@@ -2186,14 +2186,16 @@
     ],
     "format": "Virtual",
     "prize": "\u20b95,000",
-    "state": "open",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "date_posted": 1793982403,
-    "date_updated": 1793982403,
+    "date_updated": 1796700172,
     "source": "yusuf-khaan",
     "startDate": "2026-11-21",
-    "endDate": "2026-12-06"
+    "endDate": "2026-12-06",
+    "date_closed": "2026-12-07",
+    "archive_note": "Auto-archived 2026-12-07 \u2014 event ended 2026-12-06"
   },
   {
     "company_name": "HopHacks",
