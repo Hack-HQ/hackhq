@@ -4897,6 +4897,25 @@
     "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
   },
   {
+    "id": "562eddfa-76aa-4d36-8805-0e9070d9d00a",
+    "company_name": "YHack",
+    "title": "YHack 2027",
+    "url": "https://www.yhack.org/",
+    "locations": [
+      "New Haven, CT"
+    ],
+    "format": "In-Person",
+    "prize": "$100K in prizes",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797112499,
+    "date_updated": 1797112499,
+    "source": "akeight",
+    "startDate": "2027-03-26",
+    "endDate": "2027-03-28"
+  },
+  {
     "id": "8686c981-cc2d-46ea-ae8b-785b1a5b6029",
     "company_name": "York College of Pennsylvania",
     "title": "YCP Hacks 2026 \u2014 Nov 6\u20138, 2026",
