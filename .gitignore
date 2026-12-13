@@ -31,3 +31,4 @@ node_modules/
 # local agent-session config and Supabase CLI scratch
 .claude/
 supabase/.temp/
+.cursor/
