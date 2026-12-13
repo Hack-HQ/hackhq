@@ -11,9 +11,6 @@ Sentry.init({
   // Errors only for now.
   tracesSampleRate: 0,
 
-  // Don't burn the free-plan log quota.
-  enableLogs: false,
-
   // Errors only means errors ONLY: the SDK's default browserSessionIntegration
   // otherwise pings Sentry with a release-health session on every page view
   // and route change, which both exceeds what this config intends (everything
