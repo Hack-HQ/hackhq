@@ -23,12 +23,12 @@
   },
   "dependencies": {
     "@clerk/nextjs": "^7.5.12",
-    "@sentry/nextjs": "^10.70.0",
+    "@sentry/nextjs": "^11.27.0",
     "@supabase/supabase-js": "^2.110.8",
     "drizzle-orm": "^0.45.2",
     "framer-motion": "^11.18.2",
     "mapbox-gl": "^3.25.0",
-    "next": "16.2.11",
+    "next": "16.5.1",
     "postgres": "^3.4.9",
     "posthog-js": "^1.417.1",
     "react": "19.2.4",
@@ -45,7 +45,7 @@
     "@types/react-dom": "^19",
     "drizzle-kit": "^0.31.10",
     "eslint": "^9",
-    "eslint-config-next": "16.2.11",
+    "eslint-config-next": "16.5.1",
     "tailwindcss": "^4",
     "typescript": "^5",
     "vitest": "^4.1.10",
@@ -54,8 +54,9 @@
   "overrides": {
     "postcss": "^8.5.12",
     "sharp": "^0.35.0",
-    "brace-expansion": "^5.0.8",
-    "minimatch": "^10.0.3",
-    "esbuild": "^0.25.0"
+    "esbuild": "^0.25.0",
+    "@node-minify/terser": {
+      "terser": "5.51.4"
+    }
   }
 }

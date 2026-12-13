@@ -10,7 +10,4 @@ Sentry.init({
 
   // Keep error monitoring, but disable performance tracing for now.
   tracesSampleRate: 0,
-
-  // Disable Sentry Logs for the initial Cloudflare deployment.
-  enableLogs: false,
 });
