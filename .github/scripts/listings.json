@@ -2,7 +2,7 @@
   {
     "id": "1512bb18-d14c-4f93-92d4-11d7a5308f8d",
     "company_name": "804 Hacks",
-    "title": "804 Hacks 2026 — Oct 18, 2026 (Student Hackathon, Ages 13–18)",
+    "title": "804 Hacks 2026 \u2014 Oct 18, 2026 (Student Hackathon, Ages 13\u201318)",
     "url": "https://www.804hacks.org/",
     "locations": [
       "Richmond, VA"
@@ -18,12 +18,12 @@
     "startDate": "2026-10-18",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
   },
   {
     "id": "e49d7891-e6ae-4ecd-83dc-9a9404d8ee05",
     "company_name": "ACM at NC State",
-    "title": "WolfHacks 2026 — Oct 3–4, 2026 (Student Hackathon)",
+    "title": "WolfHacks 2026 \u2014 Oct 3\u20134, 2026 (Student Hackathon)",
     "url": "https://wolfhacks.org/",
     "locations": [
       "Raleigh, NC"
@@ -39,12 +39,12 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-04",
     "date_closed": "2026-10-05",
-    "archive_note": "Auto-archived 2026-10-05 — event ended 2026-10-04"
+    "archive_note": "Auto-archived 2026-10-05 \u2014 event ended 2026-10-04"
   },
   {
     "id": "ad99dac2-d5a9-4d54-96e5-7dcdc414751f",
     "company_name": "ACM at UC San Diego",
-    "title": "DiamondHacks 2027 — Apr 3–4, 2027",
+    "title": "DiamondHacks 2027 \u2014 Apr 3\u20134, 2027",
     "url": "https://diamondhacks.acmucsd.com",
     "locations": [
       "La Jolla, CA"
@@ -61,8 +61,27 @@
     "endDate": "2027-04-04"
   },
   {
+    "id": "cde28a54-bd42-4c90-a836-1fa5e729d602",
+    "company_name": "ACM University of Minnesota",
+    "title": "MinneHack 2027",
+    "url": "https://minnehack.com/",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "format": "In-Person",
+    "prize": "Prizes, amount TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-24",
+    "date_posted": 1797120000,
+    "date_updated": 1797120000,
+    "source": "akeight"
+  },
+  {
     "company_name": "Africa Deep Tech Foundation",
-    "title": "Africa Deep Tech Challenge 2026 — The Laptop LLM Challenge",
+    "title": "Africa Deep Tech Challenge 2026 \u2014 The Laptop LLM Challenge",
     "url": "https://adtc-2026.devpost.com/",
     "locations": [
       "Online"
@@ -78,14 +97,14 @@
     "date_posted": 1783803900,
     "date_updated": 1797182145,
     "date_closed": "2026-08-25",
-    "archive_note": "Auto-archived 2026-08-25 — deadline passed 2026-08-24",
+    "archive_note": "Auto-archived 2026-08-25 \u2014 deadline passed 2026-08-24",
     "startDate": "2026-06-16",
     "endDate": "2026-08-24"
   },
   {
     "id": "4c7865aa-543e-4ac8-9f47-808da1bffddc",
     "company_name": "Agentic AI Build Week",
-    "title": "Agentic AI Build Week 2026 — Jun 9 – Jul 11, 2026",
+    "title": "Agentic AI Build Week 2026 \u2014 Jun 9 \u2013 Jul 11, 2026",
     "url": "https://agentic-ai-build-week-2026.devpost.com/",
     "locations": [
       "Ho Chi Minh City, Vietnam"
@@ -104,7 +123,7 @@
   {
     "id": "11f4179e-4691-40f8-84e9-4c94f6c3b4e9",
     "company_name": "AI Tinkerers",
-    "title": "AI Tinkerers: Agents, Everywhere — Global Hackathon — Sep 12, 2026 (One-Day Builders Hackathon; Approval Required)",
+    "title": "AI Tinkerers: Agents, Everywhere \u2014 Global Hackathon \u2014 Sep 12, 2026 (One-Day Builders Hackathon; Approval Required)",
     "url": "https://sf.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon",
     "locations": [
       "San Francisco, CA"
@@ -120,18 +139,18 @@
     "startDate": "2026-09-12",
     "endDate": "2026-09-12",
     "date_closed": "2026-09-13",
-    "archive_note": "Auto-archived 2026-09-13 — event ended 2026-09-12"
+    "archive_note": "Auto-archived 2026-09-13 \u2014 event ended 2026-09-12"
   },
   {
     "id": "df1315c6-3e16-4270-8f4e-b2f6d3ce4e95",
     "company_name": "aiLights Association",
-    "title": "Hack Apertus Online — Oct 1–16, 2026",
+    "title": "Hack Apertus Online \u2014 Oct 1\u201316, 2026",
     "url": "https://hackapertus.devpost.com/",
     "locations": [
       "Online"
     ],
     "format": "Virtual",
-    "prize": "€10,680 in cash prizes",
+    "prize": "\u20ac10,680 in cash prizes",
     "state": "closed",
     "active": false,
     "is_visible": true,
@@ -142,12 +161,12 @@
     "endDate": "2026-10-16",
     "deadline": "2026-10-16",
     "date_closed": "2026-10-17",
-    "archive_note": "Auto-archived 2026-10-17 — deadline passed 2026-10-16"
+    "archive_note": "Auto-archived 2026-10-17 \u2014 deadline passed 2026-10-16"
   },
   {
     "id": "c1840896-a8ba-4821-ad8a-20e89d05deae",
-    "company_name": "AITHORS × Okareo",
-    "title": "First Ever Agent Evalathon — Jul 6–13, 2026",
+    "company_name": "AITHORS \u00d7 Okareo",
+    "title": "First Ever Agent Evalathon \u2014 Jul 6\u201313, 2026",
     "url": "https://aithors.ai/hackathon",
     "locations": [
       "Online"
@@ -165,9 +184,28 @@
     "endDate": "2026-07-13"
   },
   {
+    "id": "6a7f37e8-d5fe-4c89-9eb2-b96a85083d2b",
+    "company_name": "AIXelerate Challenge",
+    "title": "AIXelerate January Build Sprint 2027 (High School Hackathon)",
+    "url": "https://aixeleratechallenge.org/oregon-high-school-hackathon",
+    "locations": [
+      "Portland, OR"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797182160,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-16"
+  },
+  {
     "id": "457b8532-c5bf-40cc-91db-c7ba6cc92098",
     "company_name": "Amazon",
-    "title": "Build, Ship, Shape: Amazon Developer Hackathon — Aug 31 – Oct 23, 2026",
+    "title": "Build, Ship, Shape: Amazon Developer Hackathon \u2014 Aug 31 \u2013 Oct 23, 2026",
     "url": "https://amazonappdev2026.devpost.com/",
     "locations": [
       "Online"
@@ -184,12 +222,12 @@
     "startDate": "2026-08-31",
     "endDate": "2026-10-23",
     "date_closed": "2026-10-24",
-    "archive_note": "Auto-archived 2026-10-24 — deadline passed 2026-10-23"
+    "archive_note": "Auto-archived 2026-10-24 \u2014 deadline passed 2026-10-23"
   },
   {
     "id": "5affa8cf-068a-4144-850c-eb3c885f7267",
     "company_name": "Amazon Web Services",
-    "title": "Agents for Humans Hackathon — Aug 10 – Sep 14, 2026 (Online Hackathon)",
+    "title": "Agents for Humans Hackathon \u2014 Aug 10 \u2013 Sep 14, 2026 (Online Hackathon)",
     "url": "https://agentsforhumans.devpost.com/",
     "locations": [
       "Online"
@@ -206,12 +244,12 @@
     "startDate": "2026-08-10",
     "endDate": "2026-09-14",
     "date_closed": "2026-09-15",
-    "archive_note": "Auto-archived 2026-09-15 — deadline passed 2026-09-14"
+    "archive_note": "Auto-archived 2026-09-15 \u2014 deadline passed 2026-09-14"
   },
   {
     "id": "1ba8485a-072e-46ba-a59c-e1e196566337",
     "company_name": "Amazon Web Services",
-    "title": "AWS CDS Agentic AI Partner Hackathon — Sep 14 – Oct 28, 2026",
+    "title": "AWS CDS Agentic AI Partner Hackathon \u2014 Sep 14 \u2013 Oct 28, 2026",
     "url": "https://aws-cds-partner.devpost.com/",
     "locations": [
       "Online"
@@ -228,12 +266,12 @@
     "startDate": "2026-09-14",
     "endDate": "2026-10-28",
     "date_closed": "2026-10-29",
-    "archive_note": "Auto-archived 2026-10-29 — deadline passed 2026-10-28"
+    "archive_note": "Auto-archived 2026-10-29 \u2014 deadline passed 2026-10-28"
   },
   {
     "id": "2692ab55-1780-4899-9d82-a6341d063bf2",
-    "company_name": "AMD × lablab.ai",
-    "title": "AMD Developer Hackathon: ACT III — Oct 12–18, 2026 (Hybrid Hackathon)",
+    "company_name": "AMD \u00d7 lablab.ai",
+    "title": "AMD Developer Hackathon: ACT III \u2014 Oct 12\u201318, 2026 (Hybrid Hackathon)",
     "url": "https://lablab.ai/ai-hackathons/amd-developer-hackathon-act-iii",
     "locations": [
       "Rome, Italy",
@@ -252,12 +290,12 @@
     "startDate": "2026-10-12",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
   },
   {
     "id": "d9e3cd99-2d83-49c0-bf7a-83e40497f887",
     "company_name": "Apart Research",
-    "title": "AI Incident Response Sprint — Sep 11–13, 2026 (AI Safety Research Hackathon)",
+    "title": "AI Incident Response Sprint \u2014 Sep 11\u201313, 2026 (AI Safety Research Hackathon)",
     "url": "https://apartresearch.com/sprints/ai-incident-response-sprint-2026-09-11-to-2026-09-13",
     "locations": [
       "Online"
@@ -273,12 +311,12 @@
     "startDate": "2026-09-11",
     "endDate": "2026-09-13",
     "date_closed": "2026-09-14",
-    "archive_note": "Auto-archived 2026-09-14 — event ended 2026-09-13"
+    "archive_note": "Auto-archived 2026-09-14 \u2014 event ended 2026-09-13"
   },
   {
     "id": "49a161ac-6a1c-42e2-974f-3fddacee42dd",
-    "company_name": "Arcade AI × Cambridge China AI Association",
-    "title": "Cambridge × Arcade AI Hackathon — Oct 3–4, 2026",
+    "company_name": "Arcade AI \u00d7 Cambridge China AI Association",
+    "title": "Cambridge \u00d7 Arcade AI Hackathon \u2014 Oct 3\u20134, 2026",
     "url": "https://luma.com/2wuf8ns8",
     "locations": [
       "Cambridge, UK",
@@ -295,7 +333,7 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-04",
     "date_closed": "2026-10-05",
-    "archive_note": "Auto-archived 2026-10-05 — event ended 2026-10-04"
+    "archive_note": "Auto-archived 2026-10-05 \u2014 event ended 2026-10-04"
   },
   {
     "id": "af1e3755-6040-4c3b-adac-b27c948a692f",
@@ -319,7 +357,7 @@
   {
     "id": "cf72c245-417e-4eca-bc15-38e7628f0417",
     "company_name": "Arizona State University",
-    "title": "Hacks for Humanity 2026 — Oct 9–11, 2026",
+    "title": "Hacks for Humanity 2026 \u2014 Oct 9\u201311, 2026",
     "url": "https://hacks-for-humanity-2026.devpost.com/",
     "locations": [
       "Tempe, AZ"
@@ -335,12 +373,12 @@
     "startDate": "2026-10-09",
     "endDate": "2026-10-11",
     "date_closed": "2026-10-12",
-    "archive_note": "Auto-archived 2026-10-12 — event ended 2026-10-11"
+    "archive_note": "Auto-archived 2026-10-12 \u2014 event ended 2026-10-11"
   },
   {
     "id": "a29c2b18-ef1b-432c-8a41-44b7ffab0af0",
     "company_name": "Arm",
-    "title": "Arm Create: AI Optimization Challenge — Jun 4 – Aug 14, 2026",
+    "title": "Arm Create: AI Optimization Challenge \u2014 Jun 4 \u2013 Aug 14, 2026",
     "url": "https://arm-ai-optimization-challenge.devpost.com/",
     "locations": [
       "Online"
@@ -355,7 +393,7 @@
     "source": "devpost",
     "deadline": "2026-08-14",
     "date_closed": "2026-08-15",
-    "archive_note": "Auto-archived 2026-08-15 — deadline passed 2026-08-14",
+    "archive_note": "Auto-archived 2026-08-15 \u2014 deadline passed 2026-08-14",
     "startDate": "2026-06-04",
     "endDate": "2026-08-14"
   },
@@ -379,7 +417,7 @@
   {
     "id": "64362a9f-0f3f-45ac-ac01-d7f4ff0a2f55",
     "company_name": "AssemblyAI / lablab.ai",
-    "title": "AssemblyAI Voice Agent Hackathon — Sep 1–30, 2026",
+    "title": "AssemblyAI Voice Agent Hackathon \u2014 Sep 1\u201330, 2026",
     "url": "https://lablab.ai/ai-hackathons/assemblyai-voice-agent-hackathon",
     "locations": [
       "Online"
@@ -396,12 +434,31 @@
     "startDate": "2026-09-01",
     "endDate": "2026-09-30",
     "date_closed": "2026-10-01",
-    "archive_note": "Auto-archived 2026-10-01 — deadline passed 2026-09-30"
+    "archive_note": "Auto-archived 2026-10-01 \u2014 deadline passed 2026-09-30"
+  },
+  {
+    "id": "a1f095e5-ffb8-4613-a7af-fa8baa61ff4e",
+    "company_name": "Atlassian",
+    "title": "Codegeist 2026",
+    "url": "https://codegeist2026.devpost.com/",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "$120,000",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2026-10-27",
+    "endDate": "2026-12-22"
   },
   {
     "id": "91a0436e-2b6e-4d1b-b659-6786b39e37ca",
     "company_name": "Backblaze",
-    "title": "Backblaze Generative Media Hackathon: Build with Genblaze on B2 — Jun 22 – Aug 3, 2026",
+    "title": "Backblaze Generative Media Hackathon: Build with Genblaze on B2 \u2014 Jun 22 \u2013 Aug 3, 2026",
     "url": "https://backblaze-generative-media.devpost.com/",
     "locations": [
       "Online"
@@ -421,7 +478,7 @@
   {
     "id": "18141686-a0f8-4c8f-97c5-5d59de9c02a4",
     "company_name": "Banana Hacks",
-    "title": "Banana Hacks 2026 — Oct 9–12, 2026 (Online Generative AI Hackathon)",
+    "title": "Banana Hacks 2026 \u2014 Oct 9\u201312, 2026 (Online Generative AI Hackathon)",
     "url": "https://www.bananahacks.tech",
     "locations": [
       "Online"
@@ -438,12 +495,12 @@
     "startDate": "2026-10-09",
     "endDate": "2026-10-12",
     "date_closed": "2026-10-09",
-    "archive_note": "Auto-archived 2026-10-09 — deadline passed 2026-10-08"
+    "archive_note": "Auto-archived 2026-10-09 \u2014 deadline passed 2026-10-08"
   },
   {
     "id": "b2bf7088-9daa-43d9-acb9-f87d1b4d6bcf",
     "company_name": "Bay Valley Hacks",
-    "title": "Bay-Valley Hacks 2026 — Sep 26, 2026 (High School Hackathon)",
+    "title": "Bay-Valley Hacks 2026 \u2014 Sep 26, 2026 (High School Hackathon)",
     "url": "https://luma.com/6fla5nan",
     "locations": [
       "Mountain House, CA"
@@ -459,12 +516,48 @@
     "startDate": "2026-09-26",
     "endDate": "2026-09-26",
     "date_closed": "2026-09-27",
-    "archive_note": "Auto-archived 2026-09-27 — event ended 2026-09-26"
+    "archive_note": "Auto-archived 2026-09-27 \u2014 event ended 2026-09-26"
+  },
+  {
+    "id": "0a1f4789-4c3a-4ea1-bacf-e274fcb59cb6",
+    "company_name": "BeachHack",
+    "title": "BeachHack Season 8",
+    "url": "https://www.beachhack.in/",
+    "locations": [
+      "Thrissur, India"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-07"
+  },
+  {
+    "id": "ebc89e7a-d9d1-44e4-8001-209cf4b6d038",
+    "company_name": "BeaverHacks",
+    "title": "BeaverHacks 2027 \u2014 April 17\u201318 (Tentative)",
+    "url": "https://beaverhacks.org/event",
+    "locations": [
+      "Corvallis, OR"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797182160,
+    "date_updated": 1797182160,
+    "source": "akeight"
   },
   {
     "id": "66da7535-111a-4303-8272-6820abdf90f0",
     "company_name": "Binnovative",
-    "title": "AnimalHack 2026 — Sep 12–13, 2026 (Online Hackathon)",
+    "title": "AnimalHack 2026 \u2014 Sep 12\u201313, 2026 (Online Hackathon)",
     "url": "https://animalhack2026.devpost.com/",
     "locations": [
       "Online"
@@ -481,12 +574,12 @@
     "startDate": "2026-09-12",
     "endDate": "2026-09-13",
     "date_closed": "2026-09-13",
-    "archive_note": "Auto-archived 2026-09-13 — deadline passed 2026-09-12"
+    "archive_note": "Auto-archived 2026-09-13 \u2014 deadline passed 2026-09-12"
   },
   {
     "id": "c4d8dd49-a9df-4f34-9319-9b5b70699534",
     "company_name": "BioEng4Youth",
-    "title": "BioHacks 2026 — Nov 7–8, 2026",
+    "title": "BioHacks 2026 \u2014 Nov 7\u20138, 2026",
     "url": "https://biohacksmcmaster.devpost.com/",
     "locations": [
       "Hamilton, ON"
@@ -502,12 +595,12 @@
     "startDate": "2026-11-07",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — event ended 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 event ended 2026-11-08"
   },
   {
     "id": "13214bcb-5d8c-4e32-b4c4-fcf853395506",
     "company_name": "Bloomreach",
-    "title": "Composable AI Hackathon 2026 — Sep 21–28, 2026 (Virtual Hackathon; Approval Required)",
+    "title": "Composable AI Hackathon 2026 \u2014 Sep 21\u201328, 2026 (Virtual Hackathon; Approval Required)",
     "url": "https://luma.com/composableai",
     "locations": [
       "Online"
@@ -523,7 +616,7 @@
     "startDate": "2026-09-21",
     "endDate": "2026-09-28",
     "date_closed": "2026-09-24",
-    "archive_note": "Audited 2026-09-24 — Registration closed and event already running (Sep 21-28, 2026); no way to apply now."
+    "archive_note": "Audited 2026-09-24 \u2014 Registration closed and event already running (Sep 21-28, 2026); no way to apply now."
   },
   {
     "id": "7aa8dc07-708e-4587-b6d9-55a55a463820",
@@ -543,12 +636,12 @@
     "source": "sohamsinha2018",
     "endDate": "2026-12-01",
     "date_closed": "2026-10-22",
-    "archive_note": "Auto-archived 2026-10-22 — event ended 2026-10-21"
+    "archive_note": "Auto-archived 2026-10-22 \u2014 event ended 2026-10-21"
   },
   {
     "id": "c171d9d0-01ee-4ae7-bf2c-ba1fc1d41577",
     "company_name": "CALL-E",
-    "title": "CALL-E: Your Code Is Calling — Jul 23 – Sep 14, 2026 (Online Hackathon)",
+    "title": "CALL-E: Your Code Is Calling \u2014 Jul 23 \u2013 Sep 14, 2026 (Online Hackathon)",
     "url": "https://call-e.devpost.com/",
     "locations": [
       "Online"
@@ -565,12 +658,12 @@
     "startDate": "2026-07-23",
     "endDate": "2026-09-14",
     "date_closed": "2026-09-15",
-    "archive_note": "Auto-archived 2026-09-15 — deadline passed 2026-09-14"
+    "archive_note": "Auto-archived 2026-09-15 \u2014 deadline passed 2026-09-14"
   },
   {
     "id": "1e31d21c-0355-494e-a0a2-2431a51301a6",
     "company_name": "Carleton University",
-    "title": "cuHacking 2026 — Jul 10 – Jul 12, 2026",
+    "title": "cuHacking 2026 \u2014 Jul 10 \u2013 Jul 12, 2026",
     "url": "https://cuhacking07.devpost.com/",
     "locations": [
       "Ottawa, ON"
@@ -587,9 +680,30 @@
     "endDate": "2026-07-12"
   },
   {
+    "id": "71e9d405-2b63-48af-903c-5d7a61b82ef4",
+    "company_name": "CCSC Central Plains",
+    "title": "CCSC Central Plains 2027 Student Hackathon (Finals Apr 3)",
+    "url": "https://www.ccsc.org/centralplains/2027/students/hackathon.html",
+    "locations": [
+      "Maryville, MO",
+      "Online"
+    ],
+    "format": "Hybrid",
+    "prize": "Cash prizes, amount TBA",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "deadline": "2027-02-05",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-28",
+    "date_posted": 1797120000,
+    "date_updated": 1797120000,
+    "source": "akeight"
+  },
+  {
     "id": "93da9a19-c60a-4811-a728-0e9c2f5a16bd",
     "company_name": "Cerebral Valley",
-    "title": "The Future of Agentic AI in Healthcare (Abridge × Anthropic × Lightspeed)",
+    "title": "The Future of Agentic AI in Healthcare (Abridge \u00d7 Anthropic \u00d7 Lightspeed)",
     "url": "https://cerebralvalley.ai/e/abridge-hackathon",
     "locations": [
       "San Francisco, CA"
@@ -608,7 +722,7 @@
   {
     "id": "9a662cbc-d640-4fe4-b8ca-7f465537c2f6",
     "company_name": "CharlestonHacks",
-    "title": "HarborHack 2026: Agent In The Loop — Oct 23–25, 2026",
+    "title": "HarborHack 2026: Agent In The Loop \u2014 Oct 23\u201325, 2026",
     "url": "https://harborhack-2026.devpost.com/",
     "locations": [
       "Charleston, SC"
@@ -624,12 +738,12 @@
     "startDate": "2026-10-23",
     "endDate": "2026-10-25",
     "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
   },
   {
     "id": "b01f2b94-5dcc-423d-827a-c634581ca5dc",
     "company_name": "Clemson University",
-    "title": "CUhackit 2027 — Feb 20–21, 2027",
+    "title": "CUhackit 2027 \u2014 Feb 20\u201321, 2027",
     "url": "https://cuhack.it/",
     "locations": [
       "Clemson, SC"
@@ -646,8 +760,48 @@
     "endDate": "2027-02-21"
   },
   {
+    "id": "5fceb449-e63e-41c7-b336-f701c237a0b0",
+    "company_name": "Cloud9",
+    "title": "Cloud9 \u00d7 JetBrains: Sky\u2019s the Limit Hackathon 2026 \u2014 Nov 17\u2013Jan 12",
+    "url": "https://cloud9.devpost.com/",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "$25,000 cash",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797184800,
+    "date_updated": 1797184800,
+    "source": "akeight",
+    "startDate": "2026-11-17",
+    "endDate": "2027-01-12",
+    "deadline": "2027-01-12"
+  },
+  {
+    "id": "1979d621-b379-48eb-b4ce-7269cfc0bed8",
+    "company_name": "Cloud9 \u00d7 JetBrains",
+    "title": "Sky\u2019s the Limit Hackathon 2026",
+    "url": "https://cloud9.devpost.com/",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "$25,000",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2026-11-17",
+    "endDate": "2027-01-12",
+    "deadline": "2027-01-12"
+  },
+  {
     "company_name": "Cockroach Labs",
-    "title": "CockroachDB × AWS Hackathon — Build with Agentic Memory — Jun 30– Aug 18, 2026",
+    "title": "CockroachDB \u00d7 AWS Hackathon \u2014 Build with Agentic Memory \u2014 Jun 30\u2013 Aug 18, 2026",
     "url": "https://cockroachdb-ai.devpost.com/",
     "locations": [
       "Online"
@@ -663,14 +817,33 @@
     "date_posted": 1783814700,
     "date_updated": 1797181820,
     "date_closed": "2026-08-19",
-    "archive_note": "Auto-archived 2026-08-19 — deadline passed 2026-08-18",
+    "archive_note": "Auto-archived 2026-08-19 \u2014 deadline passed 2026-08-18",
     "startDate": "2026-06-30",
     "endDate": "2026-08-18"
   },
   {
+    "id": "10c367c4-dbfe-473f-8e64-3f638e7843de",
+    "company_name": "Code for Change",
+    "title": "Code for Change 2027",
+    "url": "https://code-4-change.com/",
+    "locations": [
+      "Gainesville, FL"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-31"
+  },
+  {
     "id": "2cfd1721-dc11-4207-ad77-534df3769ec9",
     "company_name": "Code the Change YYC",
-    "title": "Hack the Change 2026 — Nov 7–8, 2026",
+    "title": "Hack the Change 2026 \u2014 Nov 7\u20138, 2026",
     "url": "https://hack-the-change-2026.devpost.com/",
     "locations": [
       "Calgary, AB",
@@ -687,12 +860,12 @@
     "startDate": "2026-11-07",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — event ended 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 event ended 2026-11-08"
   },
   {
     "id": "d63f6578-3d30-4bf0-84d5-330e230a01fa",
     "company_name": "Coffee and Code Philadelphia",
-    "title": "AI Agent Hackathon — Sep 20, 2026 (One-Day Hackathon)",
+    "title": "AI Agent Hackathon \u2014 Sep 20, 2026 (One-Day Hackathon)",
     "url": "https://coffee-and-code-agent.devpost.com/",
     "locations": [
       "Philadelphia, PA"
@@ -709,12 +882,31 @@
     "startDate": "2026-09-20",
     "endDate": "2026-09-20",
     "date_closed": "2026-09-21",
-    "archive_note": "Auto-archived 2026-09-21 — deadline passed 2026-09-20"
+    "archive_note": "Auto-archived 2026-09-21 \u2014 deadline passed 2026-09-20"
+  },
+  {
+    "id": "95c71a46-5a83-4bc1-9ca8-8e11c6e5eb4b",
+    "company_name": "Cognizant",
+    "title": "Open Agentic Web Challenge",
+    "url": "https://cognizant-agenticweb.devpost.com/",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "$10,000",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2026-11-11",
+    "endDate": "2027-01-11"
   },
   {
     "id": "bdb3b881-1f4a-4395-b0a9-cf70fa5d2b98",
     "company_name": "Colosseum",
-    "title": "Crypto World's Fair (Colosseum) — Sep 14 – Oct 12, 2026",
+    "title": "Crypto World's Fair (Colosseum) \u2014 Sep 14 \u2013 Oct 12, 2026",
     "url": "https://colosseum.com/hackathon",
     "locations": [
       "Online"
@@ -731,12 +923,12 @@
     "startDate": "2026-09-14",
     "endDate": "2026-10-12",
     "date_closed": "2026-10-13",
-    "archive_note": "Auto-archived 2026-10-13 — deadline passed 2026-10-12"
+    "archive_note": "Auto-archived 2026-10-13 \u2014 deadline passed 2026-10-12"
   },
   {
     "id": "e7bd9721-b790-4110-9afd-a42e8aa6dc0a",
     "company_name": "Columbia University",
-    "title": "DivHacks 2026 — Sep 26–27, 2026 (Collegiate Hackathon)",
+    "title": "DivHacks 2026 \u2014 Sep 26\u201327, 2026 (Collegiate Hackathon)",
     "url": "https://www.columbiadivhacks.org/",
     "locations": [
       "New York, NY"
@@ -752,12 +944,12 @@
     "startDate": "2026-09-26",
     "endDate": "2026-09-27",
     "date_closed": "2026-09-28",
-    "archive_note": "Auto-archived 2026-09-28 — event ended 2026-09-27"
+    "archive_note": "Auto-archived 2026-09-28 \u2014 event ended 2026-09-27"
   },
   {
     "id": "d993af2b-7ae7-42d5-ae20-6d51223c397e",
     "company_name": "Columbia University Robotics Club",
-    "title": "MakeCU 2026 — Nov 7–8, 2026 (Hardware Hackathon)",
+    "title": "MakeCU 2026 \u2014 Nov 7\u20138, 2026 (Hardware Hackathon)",
     "url": "https://www.makecu.dev/",
     "locations": [
       "New York, NY"
@@ -773,12 +965,12 @@
     "startDate": "2026-11-07",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — event ended 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 event ended 2026-11-08"
   },
   {
     "id": "78ab9198-bc26-4023-9105-b19f714e8da1",
     "company_name": "comma.ai",
-    "title": "COMMA_HACK 7 — Sep 18–20, 2026",
+    "title": "COMMA_HACK 7 \u2014 Sep 18\u201320, 2026",
     "url": "https://comma-hack-7.devpost.com/",
     "locations": [
       "San Diego, CA"
@@ -795,12 +987,12 @@
     "startDate": "2026-09-18",
     "endDate": "2026-09-20",
     "date_closed": "2026-09-09",
-    "archive_note": "Auto-archived 2026-09-09 — deadline passed 2026-09-08"
+    "archive_note": "Auto-archived 2026-09-09 \u2014 deadline passed 2026-09-08"
   },
   {
     "id": "52b36beb-7d06-4bab-9790-0f3c0576f601",
     "company_name": "CommuniHacks",
-    "title": "CommuniHacks 2026 — Nov 7–8, 2026",
+    "title": "CommuniHacks 2026 \u2014 Nov 7\u20138, 2026",
     "url": "https://www.communihacks.ca/",
     "locations": [
       "Kitchener, ON"
@@ -816,7 +1008,7 @@
     "startDate": "2026-11-07",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — event ended 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 event ended 2026-11-08"
   },
   {
     "id": "0b3da014-fca8-4d8a-990c-dcc4da60363e",
@@ -837,11 +1029,31 @@
     "startDate": "2026-10-02",
     "endDate": "2026-10-04",
     "date_closed": "2026-09-24",
-    "archive_note": "Audited 2026-09-24 — Application deadline Sep 9, 2026 already passed; site now only offers waitlist. Listing still says 'Applications Coming Soon'."
+    "archive_note": "Audited 2026-09-24 \u2014 Application deadline Sep 9, 2026 already passed; site now only offers waitlist. Listing still says 'Applications Coming Soon'."
+  },
+  {
+    "id": "f55e5f1b-8d2a-43e4-9830-3a51e3784223",
+    "company_name": "Cosmo Hacks",
+    "title": "Cosmo Hacks 2026 \u2014 Dec 19\u2013Jan 18 (Student Hackathon; Ages 13+)",
+    "url": "https://cosmohacks.devpost.com/",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "$700 confirmed cash plus sponsor benefits",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797183000,
+    "date_updated": 1797183000,
+    "source": "akeight",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-18",
+    "deadline": "2027-01-18"
   },
   {
     "company_name": "CougarCS",
-    "title": "CodeRED Orion — Oct 10–11, 2026",
+    "title": "CodeRED Orion \u2014 Oct 10\u201311, 2026",
     "url": "https://uhcode.red/",
     "locations": [
       "Houston, TX"
@@ -858,12 +1070,12 @@
     "startDate": "2026-10-10",
     "endDate": "2026-10-11",
     "date_closed": "2026-10-12",
-    "archive_note": "Auto-archived 2026-10-12 — event ended 2026-10-11"
+    "archive_note": "Auto-archived 2026-10-12 \u2014 event ended 2026-10-11"
   },
   {
     "id": "74830296-690a-4566-9022-00e552a0907f",
     "company_name": "CS Girlies",
-    "title": "CS Girlies Annual Hackathon - Technology For Wellness — Aug 14 – Aug 16, 2026",
+    "title": "CS Girlies Annual Hackathon - Technology For Wellness \u2014 Aug 14 \u2013 Aug 16, 2026",
     "url": "https://cs-girlies-wellness-hackathon.devpost.com",
     "locations": [
       "Online"
@@ -879,12 +1091,12 @@
     "startDate": "2026-08-14",
     "endDate": "2026-08-16",
     "date_closed": "2026-08-17",
-    "archive_note": "Auto-archived 2026-08-17 — event ended 2026-08-16"
+    "archive_note": "Auto-archived 2026-08-17 \u2014 event ended 2026-08-16"
   },
   {
     "id": "bda98f3f-3f1d-4611-9458-5ac18baf03de",
     "company_name": "Data Science & Informatics at UF (UF AI Days)",
-    "title": "Gator Hack V 2026 — Oct 23–25, 2026",
+    "title": "Gator Hack V 2026 \u2014 Oct 23\u201325, 2026",
     "url": "https://ufgatorhack.com/",
     "locations": [
       "Gainesville, FL"
@@ -900,12 +1112,12 @@
     "startDate": "2026-10-23",
     "endDate": "2026-10-25",
     "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
   },
   {
     "id": "eca41669-36ce-464e-83c8-2119e1f26124",
     "company_name": "Data Science @ Georgia Tech",
-    "title": "Hacklytics 2027: Digital Bloom — Feb 26–28, 2027",
+    "title": "Hacklytics 2027: Digital Bloom \u2014 Feb 26\u201328, 2027",
     "url": "https://hacklytics.io/",
     "locations": [
       "Atlanta, GA"
@@ -925,7 +1137,7 @@
   {
     "id": "e85c0ece-1b52-4a21-aa42-21be22da5ebf",
     "company_name": "Databricks",
-    "title": "Databricks AI Social Impact (DAISI) Challenge Singapore — Sep 16 – Oct 6, 2026",
+    "title": "Databricks AI Social Impact (DAISI) Challenge Singapore \u2014 Sep 16 \u2013 Oct 6, 2026",
     "url": "https://daisisg26.devpost.com/",
     "locations": [
       "Singapore"
@@ -942,11 +1154,30 @@
     "startDate": "2026-09-16",
     "endDate": "2026-10-06",
     "date_closed": "2026-10-07",
-    "archive_note": "Auto-archived 2026-10-07 — deadline passed 2026-10-06"
+    "archive_note": "Auto-archived 2026-10-07 \u2014 deadline passed 2026-10-06"
+  },
+  {
+    "id": "b5c2b485-326e-4b00-ae63-94dad8140e08",
+    "company_name": "DataHacks",
+    "title": "DataHacks 2027",
+    "url": "https://datahacks.ds3ucsd.com/",
+    "locations": [
+      "La Jolla, CA"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-17"
   },
   {
     "company_name": "DataHub",
-    "title": "Build with DataHub: The Agent Hackathon — Jul 6– Aug 10, 2026",
+    "title": "Build with DataHub: The Agent Hackathon \u2014 Jul 6\u2013 Aug 10, 2026",
     "url": "https://datahub.devpost.com/",
     "locations": [
       "Online"
@@ -962,14 +1193,14 @@
     "date_posted": 1783818300,
     "date_updated": 1797181820,
     "date_closed": "2026-08-12",
-    "archive_note": "Auto-archived 2026-08-12 — deadline passed 2026-08-10",
+    "archive_note": "Auto-archived 2026-08-12 \u2014 deadline passed 2026-08-10",
     "startDate": "2026-07-06",
     "endDate": "2026-08-10"
   },
   {
     "id": "6a0fe43d-0668-4fca-b35e-ebf1aaffdca2",
     "company_name": "Daytona",
-    "title": "Daytona HackSprint w/ Arize AI NYC — Oct 16, 2026",
+    "title": "Daytona HackSprint w/ Arize AI NYC \u2014 Oct 16, 2026",
     "url": "https://daytona-hacksprint-nyc.devpost.com/",
     "locations": [
       "New York, NY"
@@ -985,12 +1216,12 @@
     "startDate": "2026-10-16",
     "endDate": "2026-10-16",
     "date_closed": "2026-10-17",
-    "archive_note": "Auto-archived 2026-10-17 — event ended 2026-10-16"
+    "archive_note": "Auto-archived 2026-10-17 \u2014 event ended 2026-10-16"
   },
   {
     "id": "f8864fe6-774a-4c97-b3b2-e901b4656de9",
     "company_name": "Dev3pack (Solana)",
-    "title": "Dev3pack Global Hackathon — Nov 27–29, 2026",
+    "title": "Dev3pack Global Hackathon \u2014 Nov 27\u201329, 2026",
     "url": "https://hack.dev3pack.xyz/",
     "locations": [
       "Online"
@@ -1006,12 +1237,12 @@
     "startDate": "2026-11-27",
     "endDate": "2026-11-29",
     "date_closed": "2026-11-30",
-    "archive_note": "Auto-archived 2026-11-30 — event ended 2026-11-29"
+    "archive_note": "Auto-archived 2026-11-30 \u2014 event ended 2026-11-29"
   },
   {
     "id": "1650917d-fa1c-4dee-930a-f606076e3787",
     "company_name": "DevNetwork",
-    "title": "DeveloperWeek 2027 Hackathon — Jan 25 – Feb 11, 2027",
+    "title": "DeveloperWeek 2027 Hackathon \u2014 Jan 25 \u2013 Feb 11, 2027",
     "url": "https://developerweek-2027-hackathon.devpost.com/",
     "locations": [
       "Santa Clara, CA",
@@ -1029,8 +1260,28 @@
     "endDate": "2027-02-11"
   },
   {
+    "id": "a1d1ebaf-daac-446b-9cec-66d1315f3d5d",
     "company_name": "DevNetwork",
-    "title": "DevNetwork [API + Cloud + AI] Hackathon 2026 — Aug 17– Sep 3, 2026",
+    "title": "DeveloperWeek New York 2027 Hackathon \u2014 May 31\u2013Jun 17",
+    "url": "https://www.developerweek.com/newyork/hackathon/",
+    "locations": [
+      "New York, NY",
+      "Online"
+    ],
+    "format": "Hybrid",
+    "prize": "$17,000 in advertised prize value",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797184800,
+    "date_updated": 1797184800,
+    "source": "akeight",
+    "startDate": "2027-05-31",
+    "endDate": "2027-06-17"
+  },
+  {
+    "company_name": "DevNetwork",
+    "title": "DevNetwork [API + Cloud + AI] Hackathon 2026 \u2014 Aug 17\u2013 Sep 3, 2026",
     "url": "https://api-cloud-ai-hackathon-2026.devpost.com/",
     "locations": [
       "Santa Clara, CA",
@@ -1049,12 +1300,32 @@
     "startDate": "2026-08-17",
     "endDate": "2026-09-03",
     "date_closed": "2026-09-04",
-    "archive_note": "Auto-archived 2026-09-04 — deadline passed 2026-09-03"
+    "archive_note": "Auto-archived 2026-09-04 \u2014 deadline passed 2026-09-03"
+  },
+  {
+    "id": "b01ed8cd-dd0b-40d5-a471-f32c64971c22",
+    "company_name": "DevNetwork",
+    "title": "DevNetwork API + Cloud + AI Hackathon 2027 \u2014 Aug 23\u2013Sep 10",
+    "url": "https://devnetwork-api-hackathon-2027.devpost.com/",
+    "locations": [
+      "Santa Clara, CA",
+      "Online"
+    ],
+    "format": "Hybrid",
+    "prize": "$12,500 in advertised prize value",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797184800,
+    "date_updated": 1797184800,
+    "source": "akeight",
+    "startDate": "2027-08-23",
+    "endDate": "2027-09-10"
   },
   {
     "id": "81b51e4e-7d37-48fc-8cc8-c9418c5c7771",
     "company_name": "Devpost",
-    "title": "Build With AI: Basics — Sep 22 – Oct 26, 2026",
+    "title": "Build With AI: Basics \u2014 Sep 22 \u2013 Oct 26, 2026",
     "url": "https://learn-ai-basics.devpost.com/",
     "locations": [
       "Online"
@@ -1071,12 +1342,12 @@
     "startDate": "2026-09-22",
     "endDate": "2026-10-26",
     "date_closed": "2026-10-27",
-    "archive_note": "Auto-archived 2026-10-27 — deadline passed 2026-10-26"
+    "archive_note": "Auto-archived 2026-10-27 \u2014 deadline passed 2026-10-26"
   },
   {
     "id": "2d9875e7-9574-4fcd-9fcb-138ce6ee81fd",
     "company_name": "Devpost",
-    "title": "H0: Hack the Zero Stack with Vercel v0 and AWS Databases — May 27 – Jun 29, 2026",
+    "title": "H0: Hack the Zero Stack with Vercel v0 and AWS Databases \u2014 May 27 \u2013 Jun 29, 2026",
     "url": "https://h01.devpost.com/",
     "locations": [
       "Online"
@@ -1096,7 +1367,7 @@
   {
     "id": "27b4386f-3867-46e2-a685-b9cf40ad5453",
     "company_name": "DubHacks",
-    "title": "DubHacks 2026 — Oct 17–18, 2026 (Collegiate Hackathon)",
+    "title": "DubHacks 2026 \u2014 Oct 17\u201318, 2026 (Collegiate Hackathon)",
     "url": "https://dh26.dubhacks.co/",
     "locations": [
       "Seattle, WA"
@@ -1112,11 +1383,11 @@
     "startDate": "2026-10-17",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
   },
   {
     "company_name": "DurHack",
-    "title": "DurHack 2026 — Nov 14–15, 2026 (Student Hackathon; Tickets Open Sep 30)",
+    "title": "DurHack 2026 \u2014 Nov 14\u201315, 2026 (Student Hackathon; Tickets Open Sep 30)",
     "url": "https://durhack.com",
     "locations": [
       "Durham, UK"
@@ -1133,12 +1404,12 @@
     "startDate": "2026-11-14",
     "endDate": "2026-11-15",
     "date_closed": "2026-11-16",
-    "archive_note": "Auto-archived 2026-11-16 — event ended 2026-11-15"
+    "archive_note": "Auto-archived 2026-11-16 \u2014 event ended 2026-11-15"
   },
   {
     "id": "3ba46880-510b-424f-8d97-c441cd6c28b9",
     "company_name": "ElleHacks",
-    "title": "ElleHacks 2027 — Jan 29–31, 2027 (Women and Gender-Diverse Student Hackathon)",
+    "title": "ElleHacks 2027 \u2014 Jan 29\u201331, 2027 (Women and Gender-Diverse Student Hackathon)",
     "url": "https://ellehacks.com",
     "locations": [
       "Toronto, ON"
@@ -1158,7 +1429,7 @@
   {
     "id": "560b5363-1a60-4e13-9fde-e44b02acef90",
     "company_name": "Emerald Hacking & Coding Club",
-    "title": "Dublin Hacx 2026 — Oct 3, 2026 (High School Hackathon)",
+    "title": "Dublin Hacx 2026 \u2014 Oct 3, 2026 (High School Hackathon)",
     "url": "https://www.dublinhacx.com/",
     "locations": [
       "San Ramon, CA"
@@ -1174,12 +1445,12 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-03",
     "date_closed": "2026-09-24",
-    "archive_note": "Audited 2026-09-24 — Registration has closed for the Oct 3, 2026 event, so participants can no longer sign up."
+    "archive_note": "Audited 2026-09-24 \u2014 Registration has closed for the Oct 3, 2026 event, so participants can no longer sign up."
   },
   {
     "id": "995958c0-62a6-4581-a974-9e93326a05a2",
     "company_name": "Emory University (Project Emory)",
-    "title": "Emory Hacks 2026 — Nov 13–15, 2026",
+    "title": "Emory Hacks 2026 \u2014 Nov 13\u201315, 2026",
     "url": "https://emoryhacks.com",
     "locations": [
       "Atlanta, GA"
@@ -1195,12 +1466,12 @@
     "startDate": "2026-11-13",
     "endDate": "2026-11-15",
     "date_closed": "2026-11-16",
-    "archive_note": "Auto-archived 2026-11-16 — event ended 2026-11-15"
+    "archive_note": "Auto-archived 2026-11-16 \u2014 event ended 2026-11-15"
   },
   {
     "id": "04b614e9-de67-4726-a8b0-21887763c318",
     "company_name": "Encode Club",
-    "title": "Encode London Hackathon and Conference 2026 — Oct 23–25, 2026",
+    "title": "Encode London Hackathon and Conference 2026 \u2014 Oct 23\u201325, 2026",
     "url": "https://luma.com/encode-london-2026",
     "locations": [
       "London, UK"
@@ -1216,12 +1487,12 @@
     "startDate": "2026-10-23",
     "endDate": "2026-10-25",
     "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
   },
   {
     "id": "b48b5a28-8b87-4603-bbcc-bee4abf7bae5",
     "company_name": "EPFL",
-    "title": "LauzHack 2026 — Nov 21–22, 2026 (Student Hackathon)",
+    "title": "LauzHack 2026 \u2014 Nov 21\u201322, 2026 (Student Hackathon)",
     "url": "https://lauzhack.com/",
     "locations": [
       "Lausanne, Switzerland"
@@ -1237,12 +1508,12 @@
     "startDate": "2026-11-21",
     "endDate": "2026-11-22",
     "date_closed": "2026-11-23",
-    "archive_note": "Auto-archived 2026-11-23 — event ended 2026-11-22"
+    "archive_note": "Auto-archived 2026-11-23 \u2014 event ended 2026-11-22"
   },
   {
     "id": "843c21dc-1295-474f-a600-efe4d21c8397",
     "company_name": "ETHGlobal",
-    "title": "ETHGlobal Mumbai 2026 — Nov 5–7, 2026 (Approval Required)",
+    "title": "ETHGlobal Mumbai 2026 \u2014 Nov 5\u20137, 2026 (Approval Required)",
     "url": "https://ethglobal.com/events/mumbai/info/details",
     "locations": [
       "Mumbai, India"
@@ -1259,12 +1530,12 @@
     "startDate": "2026-11-05",
     "endDate": "2026-11-07",
     "date_closed": "2026-11-04",
-    "archive_note": "Auto-archived 2026-11-04 — deadline passed 2026-11-03"
+    "archive_note": "Auto-archived 2026-11-04 \u2014 deadline passed 2026-11-03"
   },
   {
     "id": "1475df9a-c09c-4b8d-9b4e-0181eff94e93",
     "company_name": "ETHGlobal",
-    "title": "ETHGlobal Tokyo 2026 — Sep 25–27, 2026 (Approval Required)",
+    "title": "ETHGlobal Tokyo 2026 \u2014 Sep 25\u201327, 2026 (Approval Required)",
     "url": "https://ethglobal.com/events/tokyo2026",
     "locations": [
       "Tokyo, Japan"
@@ -1281,12 +1552,12 @@
     "startDate": "2026-09-25",
     "endDate": "2026-09-27",
     "date_closed": "2026-09-12",
-    "archive_note": "Auto-archived 2026-09-12 — deadline passed 2026-09-11"
+    "archive_note": "Auto-archived 2026-09-12 \u2014 deadline passed 2026-09-11"
   },
   {
     "id": "f4bb73de-ff33-42da-915b-61640213237f",
     "company_name": "ETHGlobal",
-    "title": "ETHOnline 2026 — Sep 4–16, 2026 (Async Online Hackathon; Approval Required)",
+    "title": "ETHOnline 2026 \u2014 Sep 4\u201316, 2026 (Async Online Hackathon; Approval Required)",
     "url": "https://ethglobal.com/events/ethonline2026",
     "locations": [
       "Online"
@@ -1303,18 +1574,18 @@
     "startDate": "2026-09-04",
     "endDate": "2026-09-16",
     "date_closed": "2026-09-07",
-    "archive_note": "Auto-archived 2026-09-07 — deadline passed 2026-09-06"
+    "archive_note": "Auto-archived 2026-09-07 \u2014 deadline passed 2026-09-06"
   },
   {
     "id": "2b690c43-980f-4f0e-9bba-5df83de17e4a",
     "company_name": "EU Space Programme (EUSPA)",
-    "title": "12th CASSINI Hackathon: EU Space for Peace and Resilience — Nov 27–29, 2026 (Multi-City)",
+    "title": "12th CASSINI Hackathon: EU Space for Peace and Resilience \u2014 Nov 27\u201329, 2026 (Multi-City)",
     "url": "https://www.cassini.eu/hackathons/",
     "locations": [
       "Multiple cities"
     ],
     "format": "In-Person",
-    "prize": "€9,000 in prizes",
+    "prize": "\u20ac9,000 in prizes",
     "state": "closed",
     "active": false,
     "is_visible": true,
@@ -1324,12 +1595,12 @@
     "startDate": "2026-11-27",
     "endDate": "2026-11-29",
     "date_closed": "2026-11-30",
-    "archive_note": "Auto-archived 2026-11-30 — event ended 2026-11-29"
+    "archive_note": "Auto-archived 2026-11-30 \u2014 event ended 2026-11-29"
   },
   {
     "id": "984e5317-0e9d-4800-908e-8edc4ccb3a79",
     "company_name": "European Commission (European Defence Fund)",
-    "title": "EUDIS Defence Hackathon Autumn 2026 — Oct 15–17, 2026 (Multi-City EU Defence-Tech Hackathon)",
+    "title": "EUDIS Defence Hackathon Autumn 2026 \u2014 Oct 15\u201317, 2026 (Multi-City EU Defence-Tech Hackathon)",
     "url": "https://eudis-hackathon.eu/",
     "locations": [
       "Multiple cities"
@@ -1345,12 +1616,12 @@
     "startDate": "2026-10-15",
     "endDate": "2026-10-17",
     "date_closed": "2026-10-18",
-    "archive_note": "Auto-archived 2026-10-18 — event ended 2026-10-17"
+    "archive_note": "Auto-archived 2026-10-18 \u2014 event ended 2026-10-17"
   },
   {
     "id": "0e934c6a-12d9-4012-b651-9d572cc07dc1",
     "company_name": "European Defense Tech Hub",
-    "title": "Critical Infrastructure Shield Hackathon Switzerland 2026 — Oct 23–25, 2026",
+    "title": "Critical Infrastructure Shield Hackathon Switzerland 2026 \u2014 Oct 23\u201325, 2026",
     "url": "https://luma.com/critical-infra-shield-2026",
     "locations": [
       "Winterthur, Switzerland"
@@ -1366,12 +1637,12 @@
     "startDate": "2026-10-23",
     "endDate": "2026-10-25",
     "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
   },
   {
     "id": "f2bf2ef3-ae25-4cab-93ba-0d92bd9928a1",
     "company_name": "European Defense Tech Hub (EDTH)",
-    "title": "European Defense Tech Hackathon London 2026 — Oct 2–4, 2026",
+    "title": "European Defense Tech Hackathon London 2026 \u2014 Oct 2\u20134, 2026",
     "url": "https://luma.com/edth-2026-london",
     "locations": [
       "London, UK"
@@ -1387,12 +1658,12 @@
     "startDate": "2026-10-02",
     "endDate": "2026-10-04",
     "date_closed": "2026-10-05",
-    "archive_note": "Auto-archived 2026-10-05 — event ended 2026-10-04"
+    "archive_note": "Auto-archived 2026-10-05 \u2014 event ended 2026-10-04"
   },
   {
     "id": "43f9ed8d-e2ca-4a90-a4fa-ee9d2f76f3b4",
     "company_name": "European Defense Tech Hub (EDTH)",
-    "title": "European Defense Tech Hackathon Sofia 2026 — Oct 16–18, 2026",
+    "title": "European Defense Tech Hackathon Sofia 2026 \u2014 Oct 16\u201318, 2026",
     "url": "https://luma.com/edth-2026-sofia",
     "locations": [
       "Sofia, Bulgaria"
@@ -1408,12 +1679,12 @@
     "startDate": "2026-10-16",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
   },
   {
     "id": "100b0ca0-50bc-4802-a52c-e2d6575f7d82",
-    "company_name": "European Defense Tech Hub × NUS Enterprise",
-    "title": "Singapore Defense Tech Hackathon 2026 — Sep 25–27, 2026 (Approval Required)",
+    "company_name": "European Defense Tech Hub \u00d7 NUS Enterprise",
+    "title": "Singapore Defense Tech Hackathon 2026 \u2014 Sep 25\u201327, 2026 (Approval Required)",
     "url": "https://luma.com/sdth-2026",
     "locations": [
       "Singapore"
@@ -1429,7 +1700,24 @@
     "startDate": "2026-09-25",
     "endDate": "2026-09-27",
     "date_closed": "2026-09-28",
-    "archive_note": "Auto-archived 2026-09-28 — event ended 2026-09-27"
+    "archive_note": "Auto-archived 2026-09-28 \u2014 event ended 2026-09-27"
+  },
+  {
+    "id": "b919ded5-6d10-4c3c-98a5-6e1a95bb24e7",
+    "company_name": "Extended Reality Association",
+    "title": "Bark to Reality 2027 \u2014 February 20 (Tentative)",
+    "url": "https://students.washington.edu/xra/hackathon/2027/",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797182160,
+    "date_updated": 1797182160,
+    "source": "akeight"
   },
   {
     "id": "3f098796-acad-4fdf-83a3-c0406f446bcb",
@@ -1451,12 +1739,12 @@
     "startDate": "2026-09-25",
     "endDate": "2026-09-27",
     "date_closed": "2026-09-28",
-    "archive_note": "Auto-archived 2026-09-28 — event ended 2026-09-27"
+    "archive_note": "Auto-archived 2026-09-28 \u2014 event ended 2026-09-27"
   },
   {
     "id": "4e4eb48a-e2e8-4582-89c9-95147666eb92",
     "company_name": "Flower Labs / Nebius",
-    "title": "Collaborative Agent Hackathon @ Stanford 2026 — Sep 29, 2026",
+    "title": "Collaborative Agent Hackathon @ Stanford 2026 \u2014 Sep 29, 2026",
     "url": "https://luma.com/flwrlabs-bamu",
     "locations": [
       "Stanford, CA"
@@ -1472,12 +1760,30 @@
     "startDate": "2026-09-29",
     "endDate": "2026-09-29",
     "date_closed": "2026-09-30",
-    "archive_note": "Auto-archived 2026-09-30 — event ended 2026-09-29"
+    "archive_note": "Auto-archived 2026-09-30 \u2014 event ended 2026-09-29"
+  },
+  {
+    "id": "d18c653a-7e29-4b04-8f31-92a6c5e870bd",
+    "company_name": "fmsg.ai",
+    "title": "fmsg.ai AI Agent Hackathon \u2014 Kryptos K4 Challenge",
+    "url": "https://fmsg.ai/hackathon",
+    "locations": [
+      "Global"
+    ],
+    "format": "Virtual",
+    "prize": "$5,003",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "startDate": "2026-11-28",
+    "date_posted": 1797120000,
+    "date_updated": 1797120000,
+    "source": "markmnl"
   },
   {
     "id": "13958605-c981-4428-a3ac-0fdfc82c4da3",
     "company_name": "Forever 22 / Google DeepMind / Betaworks",
-    "title": "The New Agentic Economy Hackathon 2026 — Oct 10, 2026",
+    "title": "The New Agentic Economy Hackathon 2026 \u2014 Oct 10, 2026",
     "url": "https://luma.com/1ofx14ov",
     "locations": [
       "New York, NY"
@@ -1493,12 +1799,12 @@
     "startDate": "2026-10-10",
     "endDate": "2026-10-10",
     "date_closed": "2026-10-11",
-    "archive_note": "Auto-archived 2026-10-11 — event ended 2026-10-10"
+    "archive_note": "Auto-archived 2026-10-11 \u2014 event ended 2026-10-10"
   },
   {
     "id": "1c056fc7-c566-4ff1-836d-db5fb4e13fe9",
     "company_name": "ForgeHacks",
-    "title": "ForgeHacks Online 2026 — Oct 3–10, 2026",
+    "title": "ForgeHacks Online 2026 \u2014 Oct 3\u201310, 2026",
     "url": "https://forgehacks-2026.devpost.com/",
     "locations": [
       "Online"
@@ -1514,12 +1820,12 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-10",
     "date_closed": "2026-10-11",
-    "archive_note": "Auto-archived 2026-10-11 — event ended 2026-10-10"
+    "archive_note": "Auto-archived 2026-10-11 \u2014 event ended 2026-10-10"
   },
   {
     "id": "d0050dec-4255-4140-ac37-c133d4d77c2e",
     "company_name": "Freetail Hackers",
-    "title": "HackTX 26 — Oct 24–25, 2026 (Student Hackathon)",
+    "title": "HackTX 26 \u2014 Oct 24\u201325, 2026 (Student Hackathon)",
     "url": "https://hacktx.com/",
     "locations": [
       "Austin, TX"
@@ -1536,12 +1842,12 @@
     "startDate": "2026-10-24",
     "endDate": "2026-10-25",
     "date_closed": "2026-09-12",
-    "archive_note": "Auto-archived 2026-09-12 — deadline passed 2026-09-11"
+    "archive_note": "Auto-archived 2026-09-12 \u2014 deadline passed 2026-09-11"
   },
   {
     "id": "d02166d8-007b-44bd-9e2d-1ba0fbe145de",
     "company_name": "Gateway Garden State Initiative (GatewayGS)",
-    "title": "GatewayHacks 2026: Software & AI — Sep 1 – Oct 2, 2026 (Virtual Student Hackathon)",
+    "title": "GatewayHacks 2026: Software & AI \u2014 Sep 1 \u2013 Oct 2, 2026 (Virtual Student Hackathon)",
     "url": "https://gatewayhacks-2026.devpost.com/",
     "locations": [
       "Online"
@@ -1558,12 +1864,12 @@
     "startDate": "2026-09-01",
     "endDate": "2026-10-02",
     "date_closed": "2026-09-24",
-    "archive_note": "Audited 2026-09-24 — Devpost page returns HTTP 410 Gone on two tries (WebFetch and curl). The Devpost API search for gatewayhacks returns 0 results, so the hackathon was removed fro"
+    "archive_note": "Audited 2026-09-24 \u2014 Devpost page returns HTTP 410 Gone on two tries (WebFetch and curl). The Devpost API search for gatewayhacks returns 0 results, so the hackathon was removed fro"
   },
   {
     "id": "75dd9004-3889-4ec6-b13a-34f0bab8ad46",
     "company_name": "GDG on Campus Sheridan College",
-    "title": "Sheridan Datathon 2026 — Nov 7–8, 2026",
+    "title": "Sheridan Datathon 2026 \u2014 Nov 7\u20138, 2026",
     "url": "https://sheridandatathon2026.devpost.com/",
     "locations": [
       "Mississauga, ON"
@@ -1580,12 +1886,12 @@
     "startDate": "2026-11-07",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — deadline passed 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 deadline passed 2026-11-08"
   },
   {
     "id": "393ec327-4450-45f6-ad4c-8da50409f9b2",
     "company_name": "GenAI.Works",
-    "title": "Open Agent Hackathon 2026 — Oct 15–20, 2026",
+    "title": "Open Agent Hackathon 2026 \u2014 Oct 15\u201320, 2026",
     "url": "https://hackathon.genai.works/event/open-agent-hackathon-2026",
     "locations": [
       "Online"
@@ -1602,12 +1908,12 @@
     "startDate": "2026-10-15",
     "endDate": "2026-10-20",
     "date_closed": "2026-10-13",
-    "archive_note": "Auto-archived 2026-10-13 — deadline passed 2026-10-12"
+    "archive_note": "Auto-archived 2026-10-13 \u2014 deadline passed 2026-10-12"
   },
   {
     "id": "75963be6-c3ec-4e17-8a24-a773022d5b25",
     "company_name": "General Learning",
-    "title": "General Learning Hacks — Sep 19–20, 2026 (24-Hour EdTech & AI Hackathon)",
+    "title": "General Learning Hacks \u2014 Sep 19\u201320, 2026 (24-Hour EdTech & AI Hackathon)",
     "url": "https://general-learning-hacks.devpost.com/",
     "locations": [
       "Hong Kong"
@@ -1623,11 +1929,11 @@
     "startDate": "2026-09-19",
     "endDate": "2026-09-20",
     "date_closed": "2026-09-21",
-    "archive_note": "Auto-archived 2026-09-21 — event ended 2026-09-20"
+    "archive_note": "Auto-archived 2026-09-21 \u2014 event ended 2026-09-20"
   },
   {
     "company_name": "Girls Who Code at GSU",
-    "title": "HackHers — Sep 18–19, 2026",
+    "title": "HackHers \u2014 Sep 18\u201319, 2026",
     "url": "https://hackhers.club/",
     "locations": [
       "Atlanta, GA"
@@ -1644,12 +1950,12 @@
     "startDate": "2026-09-18",
     "endDate": "2026-09-19",
     "date_closed": "2026-09-20",
-    "archive_note": "Auto-archived 2026-09-20 — event ended 2026-09-19"
+    "archive_note": "Auto-archived 2026-09-20 \u2014 event ended 2026-09-19"
   },
   {
     "id": "f33bdb4b-b1e4-4858-8ade-32174e2b425e",
     "company_name": "GitHub",
-    "title": "GitHub Game Off 2026 — Nov 1 – Dec 1, 2026 (Month-Long Game Jam)",
+    "title": "GitHub Game Off 2026 \u2014 Nov 1 \u2013 Dec 1, 2026 (Month-Long Game Jam)",
     "url": "https://itch.io/jam/game-off-2026",
     "locations": [
       "Online"
@@ -1665,7 +1971,7 @@
     "startDate": "2026-11-01",
     "endDate": "2026-12-01",
     "date_closed": "2026-12-02",
-    "archive_note": "Auto-archived 2026-12-02 — event ended 2026-12-01"
+    "archive_note": "Auto-archived 2026-12-02 \u2014 event ended 2026-12-01"
   },
   {
     "id": "dbe7181d-d119-4bfa-91fd-6e479a1f59be",
@@ -1676,7 +1982,7 @@
       "Online"
     ],
     "format": "Virtual",
-    "prize": "—",
+    "prize": "\u2014",
     "state": "closed",
     "active": false,
     "is_visible": true,
@@ -1686,12 +1992,12 @@
     "startDate": "2026-10-15",
     "endDate": "2026-11-15",
     "date_closed": "2026-11-16",
-    "archive_note": "Auto-archived 2026-11-16 — event ended 2026-11-15"
+    "archive_note": "Auto-archived 2026-11-16 \u2014 event ended 2026-11-15"
   },
   {
     "id": "3a50bebb-79f3-4380-a92d-3b484721c78b",
     "company_name": "Google Cloud",
-    "title": "Agentic Cinema: The Blockbuster Hackathon — Jul 27 – Sep 9, 2026 (Online Hackathon)",
+    "title": "Agentic Cinema: The Blockbuster Hackathon \u2014 Jul 27 \u2013 Sep 9, 2026 (Online Hackathon)",
     "url": "https://agentic-cinema.devpost.com/",
     "locations": [
       "Online"
@@ -1708,12 +2014,31 @@
     "startDate": "2026-07-27",
     "endDate": "2026-09-09",
     "date_closed": "2026-09-10",
-    "archive_note": "Auto-archived 2026-09-10 — deadline passed 2026-09-09"
+    "archive_note": "Auto-archived 2026-09-10 \u2014 deadline passed 2026-09-09"
+  },
+  {
+    "id": "86926efe-93b1-446e-b98f-dfe7e6ff5969",
+    "company_name": "Hack Canada",
+    "title": "Hack Canada 2027",
+    "url": "https://hackcanada.org/",
+    "locations": [
+      "Toronto, ON"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-10"
   },
   {
     "id": "47e80d5a-7317-40c8-aa9e-dd9ef058d65c",
     "company_name": "Hack Club",
-    "title": "Haven 2026 — Nov 14–15, 2026 (Global Teen Game Jam, Ages 13–18; Sign-Ups Open)",
+    "title": "Haven 2026 \u2014 Nov 14\u201315, 2026 (Global Teen Game Jam, Ages 13\u201318; Sign-Ups Open)",
     "url": "https://haven.hackclub.com",
     "locations": [
       "Multiple cities"
@@ -1729,12 +2054,12 @@
     "startDate": "2026-11-14",
     "endDate": "2026-11-15",
     "date_closed": "2026-11-16",
-    "archive_note": "Auto-archived 2026-11-16 — event ended 2026-11-15"
+    "archive_note": "Auto-archived 2026-11-16 \u2014 event ended 2026-11-15"
   },
   {
     "id": "8a3b97d0-ff25-4209-a69d-5de51743b453",
     "company_name": "Hack Club",
-    "title": "Snowglobe 2026 — Nov 20–22, 2026 (Girls-Only High School Hackathon; Qualification Portal Open)",
+    "title": "Snowglobe 2026 \u2014 Nov 20\u201322, 2026 (Girls-Only High School Hackathon; Qualification Portal Open)",
     "url": "https://snowglobe.hackclub.com/",
     "locations": [
       "San Francisco, CA"
@@ -1750,7 +2075,7 @@
     "startDate": "2026-11-20",
     "endDate": "2026-11-22",
     "date_closed": "2026-11-23",
-    "archive_note": "Auto-archived 2026-11-23 — event ended 2026-11-22"
+    "archive_note": "Auto-archived 2026-11-23 \u2014 event ended 2026-11-22"
   },
   {
     "id": "2d2c9516-ea6c-4c12-a45a-4ba8dbd98150",
@@ -1771,12 +2096,12 @@
     "startDate": "2023-06-01",
     "endDate": "2023-09-30",
     "date_closed": "2026-08-27",
-    "archive_note": "Auto-archived 2026-08-27 — event ended 2023-09-30"
+    "archive_note": "Auto-archived 2026-08-27 \u2014 event ended 2023-09-30"
   },
   {
     "id": "c12023ad-aab3-44e5-beb7-d0956ef987c2",
     "company_name": "Hack the 6ix",
-    "title": "Hack the 6ix 2026 — Jul 17–19, 2026",
+    "title": "Hack the 6ix 2026 \u2014 Jul 17\u201319, 2026",
     "url": "https://hackthe6ix.com/",
     "locations": [
       "Toronto, ON, Canada"
@@ -1795,7 +2120,7 @@
   {
     "id": "d3d3e291-80d0-4ea5-a3d4-fd06e5f2d50f",
     "company_name": "Hack the Hill",
-    "title": "Hack the Hill III — Sep 25–27, 2026 (Student Hackathon)",
+    "title": "Hack the Hill III \u2014 Sep 25\u201327, 2026 (Student Hackathon)",
     "url": "https://hackthehill.com/",
     "locations": [
       "Ottawa, ON"
@@ -1811,12 +2136,12 @@
     "startDate": "2026-09-25",
     "endDate": "2026-09-27",
     "date_closed": "2026-09-28",
-    "archive_note": "Auto-archived 2026-09-28 — event ended 2026-09-27"
+    "archive_note": "Auto-archived 2026-09-28 \u2014 event ended 2026-09-27"
   },
   {
     "id": "8f3aad6d-33a0-4688-837b-b30a4ad9f54f",
     "company_name": "Hack the Track",
-    "title": "Hack the Track 2026 — Sep 11–12, 2026 (High School Hackathon)",
+    "title": "Hack the Track 2026 \u2014 Sep 11\u201312, 2026 (High School Hackathon)",
     "url": "https://www.hackthetrack.org/",
     "locations": [
       "Louisville, KY"
@@ -1832,7 +2157,7 @@
     "startDate": "2026-09-11",
     "endDate": "2026-09-12",
     "date_closed": "2026-09-13",
-    "archive_note": "Auto-archived 2026-09-13 — event ended 2026-09-12"
+    "archive_note": "Auto-archived 2026-09-13 \u2014 event ended 2026-09-12"
   },
   {
     "id": "668030a6-6da3-45b9-afea-9640ce79a34d",
@@ -1853,12 +2178,31 @@
     "startDate": "2026-10-16",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
+  },
+  {
+    "id": "6b88438a-196e-4dea-bcb6-3ce2d1754338",
+    "company_name": "Hack United",
+    "title": "United Hacks V8 \u2014 Jan 8\u201310, 2027 (Student Hackathon; Ages 13+)",
+    "url": "https://unitedhacksv8.devpost.com/",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "$25,000+ in prizes (organizer advertised)",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797183000,
+    "date_updated": 1797184800,
+    "source": "akeight",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-10"
   },
   {
     "id": "8f79f5a5-fa8a-4660-9d75-200b261a1f97",
     "company_name": "Hack-Nation",
-    "title": "Hack-Nation Global AI Hackathon 7 — Oct 3–4, 2026 (24-Hour Hybrid AI Hackathon)",
+    "title": "Hack-Nation Global AI Hackathon 7 \u2014 Oct 3\u20134, 2026 (24-Hour Hybrid AI Hackathon)",
     "url": "https://hack-nation.ai/hackathon",
     "locations": [
       "Cambridge, MA",
@@ -1876,12 +2220,12 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-04",
     "date_closed": "2026-09-27",
-    "archive_note": "Auto-archived 2026-09-27 — deadline passed 2026-09-26"
+    "archive_note": "Auto-archived 2026-09-27 \u2014 deadline passed 2026-09-26"
   },
   {
     "id": "5c02aeb4-e812-4535-af24-d11b35f44d40",
     "company_name": "Hack@Brown",
-    "title": "Hack@Brown 2027 — Feb 6–7, 2027",
+    "title": "Hack@Brown 2027 \u2014 Feb 6\u20137, 2027",
     "url": "https://hackatbrown.org/",
     "locations": [
       "Providence, RI"
@@ -1898,9 +2242,29 @@
     "endDate": "2027-02-07"
   },
   {
+    "id": "b36f920e-1a74-4c58-a2d9-63e87f105b42",
+    "company_name": "Hackathon Raptors",
+    "title": "Speed Demon II: Golden Gate Grand Prix",
+    "url": "https://speeddemon.dev/2027/",
+    "locations": [
+      "Global"
+    ],
+    "format": "Virtual",
+    "prize": "$2,000",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "deadline": "2027-01-30",
+    "startDate": "2027-01-29",
+    "endDate": "2027-02-01",
+    "date_posted": 1797120000,
+    "date_updated": 1797120000,
+    "source": "souvlakeee"
+  },
+  {
     "id": "17a26842-4cff-47dc-83a7-311e3ec7397f",
     "company_name": "Hackathons @ Berkeley",
-    "title": "Cal Hacks 13.0 — Oct 23–25, 2026 (Collegiate Hackathon)",
+    "title": "Cal Hacks 13.0 \u2014 Oct 23\u201325, 2026 (Collegiate Hackathon)",
     "url": "https://calhacks.io/",
     "locations": [
       "San Francisco, CA"
@@ -1917,7 +2281,7 @@
     "startDate": "2026-10-23",
     "endDate": "2026-10-25",
     "date_closed": "2026-09-21",
-    "archive_note": "Auto-archived 2026-09-21 — deadline passed 2026-09-20"
+    "archive_note": "Auto-archived 2026-09-21 \u2014 deadline passed 2026-09-20"
   },
   {
     "id": "e87fb32d-3bb3-44d2-9472-17845bcfe034",
@@ -1937,9 +2301,85 @@
     "source": "Jose-Gael-Cruz-Lopez"
   },
   {
+    "id": "4a35c49c-3fc8-4828-9cd2-59595801c2a0",
+    "company_name": "HackBI",
+    "title": "HackBI X",
+    "url": "https://hackbi.org/",
+    "locations": [
+      "Alexandria, VA"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-17"
+  },
+  {
+    "id": "efc1bba2-e993-4c3c-afed-84f6b8fdf1bf",
+    "company_name": "HackBU",
+    "title": "HackBU 2027",
+    "url": "https://hackbu.org/",
+    "locations": [
+      "Vestal, NY"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-31"
+  },
+  {
+    "id": "6ab47092-5686-4062-8e6f-08e1c8e12210",
+    "company_name": "HackConcordia",
+    "title": "ConUHacks XI",
+    "url": "https://www.conuhacks.io/",
+    "locations": [
+      "Montreal, QC"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797182160,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-07"
+  },
+  {
+    "id": "c495089a-851c-455a-b3ab-73c1a5d2fbc4",
+    "company_name": "HackDuke",
+    "title": "HackDuke 2027",
+    "url": "https://2027.hackduke.org/",
+    "locations": [
+      "Durham, NC"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797182160,
+    "date_updated": 1797184800,
+    "source": "akeight",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-07"
+  },
+  {
     "id": "49fffa6b-6dab-4de5-8fe4-75e73f428f45",
     "company_name": "Hacker Fund",
-    "title": "VISION HACK 2026 — Sep 12, 2026 (12-Hour Youth Hackathon; Approval Required)",
+    "title": "VISION HACK 2026 \u2014 Sep 12, 2026 (12-Hour Youth Hackathon; Approval Required)",
     "url": "https://luma.com/visionhack",
     "locations": [
       "Los Angeles, CA"
@@ -1955,7 +2395,7 @@
     "startDate": "2026-09-12",
     "endDate": "2026-09-12",
     "date_closed": "2026-09-13",
-    "archive_note": "Auto-archived 2026-09-13 — event ended 2026-09-12"
+    "archive_note": "Auto-archived 2026-09-13 \u2014 event ended 2026-09-12"
   },
   {
     "id": "5a72ba68-dc1e-4fdb-ab1d-805ccd123f08",
@@ -1976,12 +2416,12 @@
     "startDate": "2026-09-12",
     "endDate": "2026-09-12",
     "date_closed": "2026-09-13",
-    "archive_note": "Auto-archived 2026-09-13 — event ended 2026-09-12"
+    "archive_note": "Auto-archived 2026-09-13 \u2014 event ended 2026-09-12"
   },
   {
     "id": "6e9591fd-add1-4e0f-90ea-5002c3fc6c9b",
     "company_name": "HackHarvard",
-    "title": "HackHarvard 2026 — Oct 16–18, 2026 (Student Hackathon)",
+    "title": "HackHarvard 2026 \u2014 Oct 16\u201318, 2026 (Student Hackathon)",
     "url": "https://www.hhuh.io/",
     "locations": [
       "Cambridge, MA"
@@ -1997,12 +2437,31 @@
     "startDate": "2026-10-16",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
+  },
+  {
+    "id": "4f4de219-4083-4e30-85e0-b52fe3d6e6c5",
+    "company_name": "HackHive",
+    "title": "HackHive 2027",
+    "url": "https://www.hackhive.ca/",
+    "locations": [
+      "Oshawa, ON"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-31"
   },
   {
     "id": "d0a43c22-5436-5113-947d-6ea4ecc7323b",
     "company_name": "HackIllinois",
-    "title": "HackIllinois 2027: Forge Your Frontier — Feb 26–28, 2027",
+    "title": "HackIllinois 2027: Forge Your Frontier \u2014 Feb 26\u201328, 2027",
     "url": "https://www.hackillinois.org/",
     "locations": [
       "Urbana-Champaign, IL"
@@ -2022,13 +2481,13 @@
   {
     "id": "47d9d612-9de8-41c5-8265-c435ebfd8870",
     "company_name": "HackKnight",
-    "title": "HackKnight 2026 — Oct 9–11, 2026 (Student Hackathon)",
+    "title": "HackKnight 2026 \u2014 Oct 9\u201311, 2026 (Student Hackathon)",
     "url": "https://hackknight.org/",
     "locations": [
       "Flushing, NY"
     ],
     "format": "In-Person",
-    "prize": "—",
+    "prize": "\u2014",
     "state": "closed",
     "active": false,
     "is_visible": true,
@@ -2038,18 +2497,37 @@
     "startDate": "2026-10-09",
     "endDate": "2026-10-11",
     "date_closed": "2026-10-12",
-    "archive_note": "Auto-archived 2026-10-12 — event ended 2026-10-11"
+    "archive_note": "Auto-archived 2026-10-12 \u2014 event ended 2026-10-11"
+  },
+  {
+    "id": "b5f36d98-f6f4-4c9d-80db-63b83f289645",
+    "company_name": "HackKU",
+    "title": "HackKU27",
+    "url": "https://hackku.org/",
+    "locations": [
+      "Lawrence, KS"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-04-09",
+    "endDate": "2027-04-11"
   },
   {
     "id": "ecdd4e02-b831-4943-9328-eb1d220adb46",
     "company_name": "hacklanta.dev",
-    "title": "Hacklanta '26 — Oct 9–11, 2026",
+    "title": "Hacklanta '26 \u2014 Oct 9\u201311, 2026",
     "url": "https://hacklanta.dev/",
     "locations": [
       "Atlanta, GA"
     ],
     "format": "In-Person",
-    "prize": "—",
+    "prize": "\u2014",
     "state": "closed",
     "active": false,
     "is_visible": true,
@@ -2059,12 +2537,12 @@
     "startDate": "2026-10-09",
     "endDate": "2026-10-11",
     "date_closed": "2026-10-12",
-    "archive_note": "Auto-archived 2026-10-12 — event ended 2026-10-11"
+    "archive_note": "Auto-archived 2026-10-12 \u2014 event ended 2026-10-11"
   },
   {
     "id": "50cb89da-27df-43aa-b3ee-2fe2bc0c22dd",
     "company_name": "HackNC",
-    "title": "HackNC 2026 — Oct 9–11, 2026 (Student Hackathon)",
+    "title": "HackNC 2026 \u2014 Oct 9\u201311, 2026 (Student Hackathon)",
     "url": "https://hacknc.com/",
     "locations": [
       "Chapel Hill, NC"
@@ -2080,12 +2558,12 @@
     "startDate": "2026-10-09",
     "endDate": "2026-10-11",
     "date_closed": "2026-10-12",
-    "archive_note": "Auto-archived 2026-10-12 — event ended 2026-10-11"
+    "archive_note": "Auto-archived 2026-10-12 \u2014 event ended 2026-10-11"
   },
   {
     "id": "1d9820b6-b32e-45b3-ab28-2bd1764a25f5",
     "company_name": "HackStorm",
-    "title": "HackStorm 3.0: Sense, Think and Act — Nov 6–8, 2026",
+    "title": "HackStorm 3.0: Sense, Think and Act \u2014 Nov 6\u20138, 2026",
     "url": "https://www.hackstorm.ai",
     "locations": [
       "San Francisco, CA"
@@ -2101,11 +2579,51 @@
     "startDate": "2026-11-06",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — event ended 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 event ended 2026-11-08"
+  },
+  {
+    "id": "83a8e9b3-fb7f-469c-9dd6-8c5d5f3db85c",
+    "company_name": "HackTU",
+    "title": "HackTU 8.0",
+    "url": "https://hacktu.ccstiet.com/",
+    "locations": [
+      "Patiala, India"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797182160,
+    "date_updated": 1797183000,
+    "source": "akeight",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-07"
+  },
+  {
+    "id": "51a8f806-a8fa-4ace-ab36-824bb332e842",
+    "company_name": "HackUDC",
+    "title": "HackUDC 2027",
+    "url": "https://hackudc.com/en/",
+    "locations": [
+      "A Coru\u00f1a, Spain"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "closed",
+    "active": false,
+    "is_visible": true,
+    "date_posted": 1797182160,
+    "date_updated": 1797183000,
+    "source": "akeight",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-28",
+    "date_closed": "2026-12-13",
+    "archive_note": "Organizer confirms registration and waitlist closed; event scheduled February 26\u201328, 2027."
   },
   {
     "company_name": "hackUMBC",
-    "title": "hackUMBC 2026 — Sep 26–27, 2026",
+    "title": "hackUMBC 2026 \u2014 Sep 26\u201327, 2026",
     "url": "https://hackumbc.tech",
     "locations": [
       "Catonsville, MD"
@@ -2123,11 +2641,11 @@
     "endDate": "2026-09-27",
     "deadline": "2026-09-25",
     "date_closed": "2026-09-26",
-    "archive_note": "Auto-archived 2026-09-26 — deadline passed 2026-09-25"
+    "archive_note": "Auto-archived 2026-09-26 \u2014 deadline passed 2026-09-25"
   },
   {
     "company_name": "HackUTD",
-    "title": "HackUTD 2026: Zero Day — Nov 7–8, 2026 (Student Hackathon)",
+    "title": "HackUTD 2026: Zero Day \u2014 Nov 7\u20138, 2026 (Student Hackathon)",
     "url": "https://zeroday.hackutd.co/",
     "locations": [
       "Richardson, TX"
@@ -2144,12 +2662,12 @@
     "startDate": "2026-11-07",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — event ended 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 event ended 2026-11-08"
   },
   {
     "id": "17b7421b-8007-46ef-833d-22e18d86ee93",
     "company_name": "Hackville",
-    "title": "Hackville 2027 — Jan 23–24, 2027",
+    "title": "Hackville 2027 \u2014 Jan 23\u201324, 2027",
     "url": "https://hackville.io/",
     "locations": [
       "Oakville, ON"
@@ -2169,7 +2687,7 @@
   {
     "id": "6420c553-d798-4c74-bc81-5e592ecbc22e",
     "company_name": "Hexafalls",
-    "title": "Hexafalls 2 — Jul 24–26, 2026",
+    "title": "Hexafalls 2 \u2014 Jul 24\u201326, 2026",
     "url": "https://hexafalls.org",
     "locations": [
       "Kolkata, India"
@@ -2187,7 +2705,7 @@
   },
   {
     "company_name": "HexLabs",
-    "title": "HackGT 13 — Sep 25–27, 2026",
+    "title": "HackGT 13 \u2014 Sep 25\u201327, 2026",
     "url": "https://hack.gt/",
     "locations": [
       "Atlanta, GA"
@@ -2204,7 +2722,7 @@
     "startDate": "2026-09-25",
     "endDate": "2026-09-27",
     "date_closed": "2026-09-28",
-    "archive_note": "Auto-archived 2026-09-28 — event ended 2026-09-27"
+    "archive_note": "Auto-archived 2026-09-28 \u2014 event ended 2026-09-27"
   },
   {
     "id": "0721f95a-5fce-445a-8b03-121c98979b19",
@@ -2215,7 +2733,7 @@
       "Online"
     ],
     "format": "Virtual",
-    "prize": "₹5,000",
+    "prize": "\u20b95,000",
     "state": "closed",
     "active": false,
     "is_visible": true,
@@ -2225,7 +2743,7 @@
     "startDate": "2026-11-21",
     "endDate": "2026-12-06",
     "date_closed": "2026-12-07",
-    "archive_note": "Auto-archived 2026-12-07 — event ended 2026-12-06"
+    "archive_note": "Auto-archived 2026-12-07 \u2014 event ended 2026-12-06"
   },
   {
     "company_name": "HopHacks",
@@ -2247,11 +2765,11 @@
     "startDate": "2026-09-18",
     "endDate": "2026-09-20",
     "date_closed": "2026-09-02",
-    "archive_note": "Auto-archived 2026-09-02 — deadline passed 2026-09-01"
+    "archive_note": "Auto-archived 2026-09-02 \u2014 deadline passed 2026-09-01"
   },
   {
     "company_name": "HoyaHacks",
-    "title": "HoyaHacks 2027 — Jan 22–24, 2027 (Student Hackathon; Registration Open)",
+    "title": "HoyaHacks 2027 \u2014 Jan 22\u201324, 2027 (Student Hackathon; Registration Open)",
     "url": "https://hoyahacks.georgetown.domains/",
     "locations": [
       "Washington, DC"
@@ -2271,7 +2789,7 @@
   {
     "id": "209a73c3-c5eb-4a9d-bf27-3f1095fe3ddc",
     "company_name": "Hyphen-Hacks",
-    "title": "Hyphen-Hacks 2026 — Oct 10, 2026 (High School Hackathon; Sign-Up Form Open)",
+    "title": "Hyphen-Hacks 2026 \u2014 Oct 10, 2026 (High School Hackathon; Sign-Up Form Open)",
     "url": "https://www.hyphen-hacks.com/",
     "locations": [
       "San Francisco, CA"
@@ -2287,12 +2805,12 @@
     "startDate": "2026-10-10",
     "endDate": "2026-10-10",
     "date_closed": "2026-10-11",
-    "archive_note": "Auto-archived 2026-10-11 — event ended 2026-10-10"
+    "archive_note": "Auto-archived 2026-10-11 \u2014 event ended 2026-10-10"
   },
   {
     "id": "e05b16b1-d7bf-5d6d-adad-e230b650fe71",
     "company_name": "IBM",
-    "title": "IBM Dev Day: Bob in Action + Hackathon — Aug 27–30, 2026",
+    "title": "IBM Dev Day: Bob in Action + Hackathon \u2014 Aug 27\u201330, 2026",
     "url": "https://ibmdevday-bob.bemyapp.com/",
     "locations": [
       "Online"
@@ -2308,12 +2826,12 @@
     "date_updated": 1788205883,
     "source": "Jose-Gael-Cruz-Lopez",
     "date_closed": "2026-08-31",
-    "archive_note": "Auto-archived 2026-08-31 — event ended 2026-08-30"
+    "archive_note": "Auto-archived 2026-08-31 \u2014 event ended 2026-08-30"
   },
   {
     "id": "2cbdd09d-c752-474c-ae66-bd036a0fc3bd",
     "company_name": "IBM / lablab.ai",
-    "title": "IBM Bob 2.0 Hackathon — Sep 25–27, 2026",
+    "title": "IBM Bob 2.0 Hackathon \u2014 Sep 25\u201327, 2026",
     "url": "https://lablab.ai/ai-hackathons/ibm-bob-2-hackathon",
     "locations": [
       "Online"
@@ -2330,12 +2848,12 @@
     "startDate": "2026-09-25",
     "endDate": "2026-09-27",
     "date_closed": "2026-09-26",
-    "archive_note": "Auto-archived 2026-09-26 — deadline passed 2026-09-25"
+    "archive_note": "Auto-archived 2026-09-26 \u2014 deadline passed 2026-09-25"
   },
   {
     "id": "1ba27750-6c8a-4b03-a1fa-defb4fade5f0",
     "company_name": "IEEE at University of Cincinnati",
-    "title": "MakeUC 2026 — Nov 7–8, 2026 (24-Hour Hybrid Hackathon)",
+    "title": "MakeUC 2026 \u2014 Nov 7\u20138, 2026 (24-Hour Hybrid Hackathon)",
     "url": "https://makeuc.io/",
     "locations": [
       "Cincinnati, OH",
@@ -2352,12 +2870,12 @@
     "startDate": "2026-11-07",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — event ended 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 event ended 2026-11-08"
   },
   {
     "id": "432d4aa4-4a9a-4b42-a842-58529ca0d228",
-    "company_name": "IEEE Blockchain Türkiye Group",
-    "title": "IEEE ClimateChain Global Hackathon — Oct 5–25, 2026 (Online Student Hackathon)",
+    "company_name": "IEEE Blockchain T\u00fcrkiye Group",
+    "title": "IEEE ClimateChain Global Hackathon \u2014 Oct 5\u201325, 2026 (Online Student Hackathon)",
     "url": "https://ieee-climatechain-hack.devpost.com/",
     "locations": [
       "Online"
@@ -2373,12 +2891,12 @@
     "startDate": "2026-10-05",
     "endDate": "2026-10-25",
     "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
   },
   {
     "id": "82697f6f-599f-4f08-b607-15db3f16e191",
     "company_name": "IEEE University of Toronto",
-    "title": "MakeUofT 2027 — Feb 13–14, 2027 (Hardware Makeathon)",
+    "title": "MakeUofT 2027 \u2014 Feb 13\u201314, 2027 (Hardware Makeathon)",
     "url": "https://makeuoft.ca/",
     "locations": [
       "Toronto, ON"
@@ -2397,7 +2915,7 @@
   {
     "id": "06ee5fff-0b24-414e-8af4-dfe7efc62038",
     "company_name": "Illinois Wesleyan University",
-    "title": "HackTitan 2027 — Feb 2–4, 2027 (Student Hackathon; Registration Open)",
+    "title": "HackTitan 2027 \u2014 Feb 2\u20134, 2027 (Student Hackathon; Registration Open)",
     "url": "https://hacktitan.devpost.com/",
     "locations": [
       "Online"
@@ -2416,7 +2934,7 @@
   {
     "id": "d005d3c2-584b-4756-bf0a-310ba7ce3062",
     "company_name": "Iterate / futurebio.xyz",
-    "title": "London AI x Science Hackathon 2026 — Oct 3–4, 2026",
+    "title": "London AI x Science Hackathon 2026 \u2014 Oct 3\u20134, 2026",
     "url": "https://luma.com/3iipivod",
     "locations": [
       "London, UK"
@@ -2432,12 +2950,12 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-04",
     "date_closed": "2026-10-05",
-    "archive_note": "Auto-archived 2026-10-05 — event ended 2026-10-04"
+    "archive_note": "Auto-archived 2026-10-05 \u2014 event ended 2026-10-04"
   },
   {
     "id": "97d77554-227b-480b-997c-03af2c0e66c9",
     "company_name": "Jaseci Labs",
-    "title": "JacHacks a2Tech — Sep 26–27, 2026",
+    "title": "JacHacks a2Tech \u2014 Sep 26\u201327, 2026",
     "url": "https://jachacks-a2tech.devpost.com/",
     "locations": [
       "Ann Arbor, MI"
@@ -2453,12 +2971,12 @@
     "startDate": "2026-09-26",
     "endDate": "2026-09-27",
     "date_closed": "2026-09-28",
-    "archive_note": "Auto-archived 2026-09-28 — event ended 2026-09-27"
+    "archive_note": "Auto-archived 2026-09-28 \u2014 event ended 2026-09-27"
   },
   {
     "id": "b1b101f8-41a0-524e-8a3b-128f48c7450a",
     "company_name": "JPMorgan Chase",
-    "title": "2027 Code for Good Hackathon — Brooklyn Oct 16–17 & Columbus Nov 6–7, 2026 (Leads to Software Engineer Program Internship)",
+    "title": "2027 Code for Good Hackathon \u2014 Brooklyn Oct 16\u201317 & Columbus Nov 6\u20137, 2026 (Leads to Software Engineer Program Internship)",
     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773759",
     "locations": [
       "Brooklyn, NY",
@@ -2477,12 +2995,12 @@
     "source": "Jose-Gael-Cruz-Lopez",
     "featured": false,
     "date_closed": "2026-09-19",
-    "archive_note": "Auto-archived 2026-09-19 — deadline passed 2026-09-18"
+    "archive_note": "Auto-archived 2026-09-19 \u2014 deadline passed 2026-09-18"
   },
   {
     "id": "2fe3f9b8-d850-5198-82c4-8fa011521ea4",
     "company_name": "JPMorgan Chase",
-    "title": "2027 Data for Good Hackathon — Oct 16–17, 2026 (Leads to Data & AI Program Internship)",
+    "title": "2027 Data for Good Hackathon \u2014 Oct 16\u201317, 2026 (Leads to Data & AI Program Internship)",
     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775223",
     "locations": [
       "Brooklyn, NY"
@@ -2499,12 +3017,12 @@
     "date_updated": 1792172997,
     "source": "Jose-Gael-Cruz-Lopez",
     "date_closed": "2026-10-16",
-    "archive_note": "Auto-archived 2026-10-16 — deadline passed 2026-10-15"
+    "archive_note": "Auto-archived 2026-10-16 \u2014 deadline passed 2026-10-15"
   },
   {
     "id": "260f4bac-9075-4096-9ed8-38c9a3283d73",
     "company_name": "Junction",
-    "title": "Junction 2026: European Tech Renaissance — Nov 13–15, 2026 (48-Hour Hackathon)",
+    "title": "Junction 2026: European Tech Renaissance \u2014 Nov 13\u201315, 2026 (48-Hour Hackathon)",
     "url": "https://hackjunction.app/hackathons/junction-2026",
     "locations": [
       "Espoo, Finland"
@@ -2521,12 +3039,12 @@
     "startDate": "2026-11-13",
     "endDate": "2026-11-15",
     "date_closed": "2026-09-07",
-    "archive_note": "Auto-archived 2026-09-07 — deadline passed 2026-09-06"
+    "archive_note": "Auto-archived 2026-09-07 \u2014 deadline passed 2026-09-06"
   },
   {
     "id": "afcb9f27-f11c-4462-b7d1-e6696321df09",
     "company_name": "Kappa Theta Pi at University of South Carolina",
-    "title": "PalmettoHacks 2026 — Oct 10–11, 2026",
+    "title": "PalmettoHacks 2026 \u2014 Oct 10\u201311, 2026",
     "url": "https://www.palmettohacks.com/",
     "locations": [
       "Columbia, SC"
@@ -2542,12 +3060,12 @@
     "startDate": "2026-10-10",
     "endDate": "2026-10-11",
     "date_closed": "2026-10-12",
-    "archive_note": "Auto-archived 2026-10-12 — event ended 2026-10-11"
+    "archive_note": "Auto-archived 2026-10-12 \u2014 event ended 2026-10-11"
   },
   {
     "id": "aa88db64-7d4a-440c-8f4c-404451503460",
     "company_name": "KCL Womxn in STEM, Imperial Womxn in SET, UCL Women in STEM",
-    "title": "IKU Womxn in STEM Hackathon 2026 — Oct 17–18, 2026",
+    "title": "IKU Womxn in STEM Hackathon 2026 \u2014 Oct 17\u201318, 2026",
     "url": "https://ikuwomxninstemhackathon.co.uk/",
     "locations": [
       "London, UK"
@@ -2563,12 +3081,12 @@
     "startDate": "2026-10-17",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
   },
   {
     "id": "3aee3ec8-d3b7-456d-bd79-d55d80acea0a",
     "company_name": "Kent State University (Kent Hack Enough)",
-    "title": "Kent Hack Enough 2027 — Mar 6–7, 2027",
+    "title": "Kent Hack Enough 2027 \u2014 Mar 6\u20137, 2027",
     "url": "https://khe.io/",
     "locations": [
       "Kent, OH"
@@ -2587,7 +3105,7 @@
   {
     "id": "9f5577d4-2af5-4310-9b0c-9fa441171002",
     "company_name": "KIET Group of Institutions",
-    "title": "InnoHacks 4.0 — Oct 10–11, 2026 (Student Hackathon)",
+    "title": "InnoHacks 4.0 \u2014 Oct 10\u201311, 2026 (Student Hackathon)",
     "url": "https://innohacks.live/",
     "locations": [
       "Ghaziabad, India"
@@ -2604,12 +3122,12 @@
     "startDate": "2026-10-10",
     "endDate": "2026-10-11",
     "date_closed": "2026-10-01",
-    "archive_note": "Auto-archived 2026-10-01 — deadline passed 2026-09-30"
+    "archive_note": "Auto-archived 2026-10-01 \u2014 deadline passed 2026-09-30"
   },
   {
     "id": "19964bb9-ec0e-4dd1-8e10-da03ea377652",
     "company_name": "lablab.ai",
-    "title": "AI Infra Summit Hackathon 2026 — Sep 10–17, 2026 (Hybrid Hackathon; Enrollment Open; On-Site by Invitation)",
+    "title": "AI Infra Summit Hackathon 2026 \u2014 Sep 10\u201317, 2026 (Hybrid Hackathon; Enrollment Open; On-Site by Invitation)",
     "url": "https://lablab.ai/ai-hackathons/ai-infra-summit-hackathon",
     "locations": [
       "Santa Clara, CA",
@@ -2626,12 +3144,12 @@
     "startDate": "2026-09-10",
     "endDate": "2026-09-17",
     "date_closed": "2026-09-18",
-    "archive_note": "Auto-archived 2026-09-18 — event ended 2026-09-17"
+    "archive_note": "Auto-archived 2026-09-18 \u2014 event ended 2026-09-17"
   },
   {
     "id": "dc86acac-4fce-434c-8a8b-595a1780b652",
     "company_name": "lablab.ai",
-    "title": "TechEx Amsterdam Hackathon 2026 — Oct 16–20, 2026 (Hybrid: Online Build Oct 16–19, On-Site Oct 19–20)",
+    "title": "TechEx Amsterdam Hackathon 2026 \u2014 Oct 16\u201320, 2026 (Hybrid: Online Build Oct 16\u201319, On-Site Oct 19\u201320)",
     "url": "https://lablab.ai/ai-hackathons/techex-amsterdam-hackathon",
     "locations": [
       "Amsterdam, Netherlands",
@@ -2648,12 +3166,12 @@
     "startDate": "2026-10-16",
     "endDate": "2026-10-20",
     "date_closed": "2026-10-21",
-    "archive_note": "Auto-archived 2026-10-21 — event ended 2026-10-20"
+    "archive_note": "Auto-archived 2026-10-21 \u2014 event ended 2026-10-20"
   },
   {
     "id": "cd59a5bf-61fe-42cf-8b03-9524562a910f",
     "company_name": "LarpHacks",
-    "title": "LarpHacks — Oct 24–25, 2026",
+    "title": "LarpHacks \u2014 Oct 24\u201325, 2026",
     "url": "https://larphacks.devpost.com/",
     "locations": [
       "Toronto, ON"
@@ -2669,12 +3187,12 @@
     "startDate": "2026-10-24",
     "endDate": "2026-10-25",
     "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
   },
   {
     "id": "bf86868a-d252-4332-8daf-1c06185ccfae",
     "company_name": "LaunchHacks",
-    "title": "LaunchHacks V — Dec 11–15, 2026 (High School Hackathon; Registration Open)",
+    "title": "LaunchHacks V \u2014 Dec 11\u201315, 2026 (High School Hackathon; Registration Open)",
     "url": "https://launchhacks-v.devpost.com/",
     "locations": [
       "Online"
@@ -2691,15 +3209,34 @@
     "endDate": "2026-12-15"
   },
   {
+    "id": "81fc2bc6-e573-4b0c-a2fe-ca2f94b9940b",
+    "company_name": "LeedsHack",
+    "title": "LeedsHack 2027",
+    "url": "https://leedshack.com/",
+    "locations": [
+      "Leeds, UK"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-31"
+  },
+  {
     "id": "e5475012-2e9a-4f1d-b0b3-4f07afd99dd1",
     "company_name": "LIDERA Community x Calouste Gulbenkian Foundation",
-    "title": "Hackathon Climate U 2026 — Oct 10, 2026",
+    "title": "Hackathon Climate U 2026 \u2014 Oct 10, 2026",
     "url": "https://ciencias.ulisboa.pt/en/events/hackathon-climate-u-2026-registration",
     "locations": [
       "Lisbon, Portugal"
     ],
     "format": "In-Person",
-    "prize": "€1,500 to winning team",
+    "prize": "\u20ac1,500 to winning team",
     "state": "closed",
     "active": false,
     "is_visible": true,
@@ -2710,11 +3247,11 @@
     "startDate": "2026-10-10",
     "endDate": "2026-10-10",
     "date_closed": "2026-10-02",
-    "archive_note": "Auto-archived 2026-10-02 — deadline passed 2026-10-01"
+    "archive_note": "Auto-archived 2026-10-02 \u2014 deadline passed 2026-10-01"
   },
   {
     "company_name": "Lincoln Financial Group",
-    "title": "codeLinc 11 with Lincoln Financial & AWS — Oct 3–4, 2026",
+    "title": "codeLinc 11 with Lincoln Financial & AWS \u2014 Oct 3\u20134, 2026",
     "url": "https://codelinc11.devpost.com/",
     "locations": [
       "Greensboro, NC"
@@ -2732,12 +3269,12 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-04",
     "date_closed": "2026-09-24",
-    "archive_note": "Audited 2026-09-24 — Registration closed to new registrants; event is days away and new applicants can no longer join."
+    "archive_note": "Audited 2026-09-24 \u2014 Registration closed to new registrants; event is days away and new applicants can no longer join."
   },
   {
     "id": "0cbc1e0d-8a1e-4d73-b0a4-cf0a6ccc011d",
     "company_name": "LithuaniaBIO / LSMU (BIO-RED, EU co-financed)",
-    "title": "BIO-RED Cross-Regional Hackathon Kaunas 2026 — Oct 2–3, 2026",
+    "title": "BIO-RED Cross-Regional Hackathon Kaunas 2026 \u2014 Oct 2\u20133, 2026",
     "url": "https://lithuaniabio.com/bio-red-cross-regional-hackathon-kaunas-2026-ai-health-data-for-personalised-medicine-lt/8463/",
     "locations": [
       "Kaunas, Lithuania"
@@ -2753,12 +3290,12 @@
     "startDate": "2026-10-02",
     "endDate": "2026-10-03",
     "date_closed": "2026-10-04",
-    "archive_note": "Auto-archived 2026-10-04 — event ended 2026-10-03"
+    "archive_note": "Auto-archived 2026-10-04 \u2014 event ended 2026-10-03"
   },
   {
     "id": "76d95c1a-9603-43d7-ab9f-60f92c2ea977",
     "company_name": "localhost:nyc",
-    "title": "Checkout: The Travel & Hospitality Hackathon — Aug 9, 2026",
+    "title": "Checkout: The Travel & Hospitality Hackathon \u2014 Aug 9, 2026",
     "url": "https://luma.com/s7v4kw23",
     "locations": [
       "New York, NY"
@@ -2772,14 +3309,52 @@
     "date_updated": 1797181820,
     "source": "hongchengw",
     "date_closed": "2026-08-08",
-    "archive_note": "Archived 2026-08-08 — registration closed (Luma: \"Registration Closed. This event is not currently taking registrations.\"); event dated Aug 9, 2026",
+    "archive_note": "Archived 2026-08-08 \u2014 registration closed (Luma: \"Registration Closed. This event is not currently taking registrations.\"); event dated Aug 9, 2026",
     "startDate": "2026-08-09",
     "endDate": "2026-08-09"
   },
   {
+    "id": "4b7a9c21-6d85-43ef-a102-8c5e73b96d40",
+    "company_name": "LSU Women in Computer Science",
+    "title": "WiCS Geaux Hack 2027",
+    "url": "https://www.wicslsu.com/geauxhack/",
+    "locations": [
+      "Baton Rouge, LA"
+    ],
+    "format": "In-Person",
+    "prize": "Prizes, amount TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "startDate": "2027-03-19",
+    "endDate": "2027-03-21",
+    "date_posted": 1797120000,
+    "date_updated": 1797120000,
+    "source": "akeight"
+  },
+  {
+    "id": "8e7ad132-f3e7-4698-ac89-adda7d4141a2",
+    "company_name": "Mac-a-Thon",
+    "title": "Mac-a-Thon",
+    "url": "https://macathon.com/",
+    "locations": [
+      "Hamilton, ON"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797182160,
+    "date_updated": 1797183000,
+    "source": "akeight",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-07"
+  },
+  {
     "id": "0dd13a0e-b5ce-4dd0-a35c-f435b52ea23f",
     "company_name": "Major League Hacking",
-    "title": "Global Hack Week: Agents — Aug 7–13, 2026",
+    "title": "Global Hack Week: Agents \u2014 Aug 7\u201313, 2026",
     "url": "https://ghw.mlh.io/",
     "locations": [
       "Online"
@@ -2795,12 +3370,31 @@
     "startDate": "2026-08-07",
     "endDate": "2026-08-13",
     "date_closed": "2026-08-14",
-    "archive_note": "Auto-archived 2026-08-14 — event ended 2026-08-13"
+    "archive_note": "Auto-archived 2026-08-14 \u2014 event ended 2026-08-13"
+  },
+  {
+    "id": "0a587961-8288-4239-bcb3-68248547ad36",
+    "company_name": "Major League Hacking",
+    "title": "Global Hack Week: Agents \u2014 Feb 5\u201311, 2027",
+    "url": "https://ghw.mlh.com/events/agents",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "TBA",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-11"
   },
   {
     "id": "b9ca698b-aaf5-4b04-9045-85123ec7e6fe",
     "company_name": "Major League Hacking",
-    "title": "Global Hack Week: Builders Week — Nov 6–12, 2026",
+    "title": "Global Hack Week: Builders Week \u2014 Nov 6\u201312, 2026",
     "url": "https://events.mlh.com/events/14729-global-hack-week-builders-week",
     "locations": [
       "Online"
@@ -2816,12 +3410,12 @@
     "startDate": "2026-11-06",
     "endDate": "2026-11-12",
     "date_closed": "2026-11-13",
-    "archive_note": "Auto-archived 2026-11-13 — event ended 2026-11-12"
+    "archive_note": "Auto-archived 2026-11-13 \u2014 event ended 2026-11-12"
   },
   {
     "id": "421c6652-25a9-42c9-9ac9-5396f32396f5",
     "company_name": "Major League Hacking",
-    "title": "Global Hack Week: Data — Sep 11–17, 2026",
+    "title": "Global Hack Week: Data \u2014 Sep 11\u201317, 2026",
     "url": "https://ghw.mlh.io/",
     "locations": [
       "Online"
@@ -2837,12 +3431,12 @@
     "startDate": "2026-09-11",
     "endDate": "2026-09-17",
     "date_closed": "2026-09-18",
-    "archive_note": "Auto-archived 2026-09-18 — event ended 2026-09-17"
+    "archive_note": "Auto-archived 2026-09-18 \u2014 event ended 2026-09-17"
   },
   {
     "id": "b8d2fdb4-19d9-4232-95cd-a511480f0cb8",
     "company_name": "Major League Hacking",
-    "title": "Global Hack Week: Hacktoberfest — Oct 9–15, 2026",
+    "title": "Global Hack Week: Hacktoberfest \u2014 Oct 9\u201315, 2026",
     "url": "https://events.mlh.com/events/14553-global-hack-week-hacktoberfest",
     "locations": [
       "Online"
@@ -2858,12 +3452,12 @@
     "startDate": "2026-10-09",
     "endDate": "2026-10-15",
     "date_closed": "2026-10-16",
-    "archive_note": "Auto-archived 2026-10-16 — event ended 2026-10-15"
+    "archive_note": "Auto-archived 2026-10-16 \u2014 event ended 2026-10-15"
   },
   {
     "id": "fbc4968c-1522-4304-a25e-8b86f7003adb",
     "company_name": "Major League Hacking",
-    "title": "Global Hack Week: Season Launch — Jul 10–16, 2026",
+    "title": "Global Hack Week: Season Launch \u2014 Jul 10\u201316, 2026",
     "url": "https://ghw.mlh.io/",
     "locations": [
       "Online"
@@ -2882,7 +3476,7 @@
   {
     "id": "06f72ca6-9ab3-4d22-aa00-bf5c8b362c33",
     "company_name": "Major League Hacking",
-    "title": "Midnight Virtual Hackathon — Jul 17–19, 2026",
+    "title": "Midnight Virtual Hackathon \u2014 Jul 17\u201319, 2026",
     "url": "https://mlh.io/seasons/2026/events",
     "locations": [
       "Online"
@@ -2899,9 +3493,66 @@
     "endDate": "2026-07-19"
   },
   {
+    "id": "cd5d471b-414e-431c-b8c0-75f7c9f30b28",
+    "company_name": "Makeathon",
+    "title": "Makeathon 9.0",
+    "url": "https://makeathon9.mlsctiet.com/",
+    "locations": [
+      "Patiala, India"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-31"
+  },
+  {
+    "id": "13078e8c-eace-4233-b24d-8bb5efb79258",
+    "company_name": "MariHacks",
+    "title": "MariHacks 2027",
+    "url": "https://marihacks.com/",
+    "locations": [
+      "Montreal, QC"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-04-09",
+    "endDate": "2027-04-10"
+  },
+  {
+    "id": "15e6a923-6657-4c64-bd22-7469c13e0d7d",
+    "company_name": "McHacks",
+    "title": "McHacks 14",
+    "url": "https://mchacks.ca/",
+    "locations": [
+      "Montreal, QC"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-17"
+  },
+  {
     "id": "8dd82be1-13a4-4651-b89d-36ba8ae35d5f",
     "company_name": "McMaster University",
-    "title": "DeltaHacks 13 — Jan 9–10, 2027",
+    "title": "DeltaHacks 13 \u2014 Jan 9\u201310, 2027",
     "url": "https://www.deltahacks.com/",
     "locations": [
       "Hamilton, ON"
@@ -2921,7 +3572,7 @@
   {
     "id": "7fadad11-9d3d-41a0-bd26-097cb5091a6a",
     "company_name": "Meta",
-    "title": "Meta VR Start Developer Competition 2026 — Sep 24 – Nov 18, 2026",
+    "title": "Meta VR Start Developer Competition 2026 \u2014 Sep 24 \u2013 Nov 18, 2026",
     "url": "https://start-developer-competition-26.devpost.com/",
     "locations": [
       "Online"
@@ -2938,12 +3589,12 @@
     "startDate": "2026-09-24",
     "endDate": "2026-11-18",
     "date_closed": "2026-11-19",
-    "archive_note": "Auto-archived 2026-11-19 — deadline passed 2026-11-18"
+    "archive_note": "Auto-archived 2026-11-19 \u2014 deadline passed 2026-11-18"
   },
   {
     "id": "0561c850-2219-4de3-8279-a6d0ea003e55",
     "company_name": "Michigan State University",
-    "title": "SpartaHack 12 — Feb 6–7, 2027",
+    "title": "SpartaHack 12 \u2014 Feb 6\u20137, 2027",
     "url": "https://www.spartahack.com/apply",
     "locations": [
       "East Lansing, MI"
@@ -2958,6 +3609,26 @@
     "source": "mlh",
     "startDate": "2027-02-06",
     "endDate": "2027-02-07"
+  },
+  {
+    "id": "382e6f0c-6891-4577-8fed-34346416f678",
+    "company_name": "Microsoft, Madrona Venture Group & NEA",
+    "title": "AI Innovation Challenge for Maternal & Family Wellbeing \u2014 Feb 22\u201324, 2027",
+    "url": "https://www.madrona.com/ai-innovation-challenge/",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "format": "In-Person",
+    "prize": "Azure credits, mentorship and recognition awards",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797184800,
+    "date_updated": 1797183019,
+    "source": "akeight",
+    "deadline": "2027-01-08",
+    "startDate": "2027-02-22",
+    "endDate": "2027-02-24"
   },
   {
     "id": "c0182709-2212-41a1-94ef-47689f05192f",
@@ -2982,13 +3653,13 @@
   {
     "id": "7575b5be-b3ef-44a7-b2da-527199b7b035",
     "company_name": "NASA",
-    "title": "NASA Space Apps Challenge 2026 — Nov 14–15, 2026",
+    "title": "NASA Space Apps Challenge 2026 \u2014 Nov 14\u201315, 2026",
     "url": "https://www.spaceappschallenge.org/",
     "locations": [
       "Global"
     ],
     "format": "Hybrid",
-    "prize": "—",
+    "prize": "\u2014",
     "state": "closed",
     "active": false,
     "is_visible": true,
@@ -2998,12 +3669,12 @@
     "startDate": "2026-11-14",
     "endDate": "2026-11-15",
     "date_closed": "2026-11-16",
-    "archive_note": "Auto-archived 2026-11-16 — event ended 2026-11-15"
+    "archive_note": "Auto-archived 2026-11-16 \u2014 event ended 2026-11-15"
   },
   {
     "id": "b681dde7-9955-4488-b965-a87d05774284",
     "company_name": "NC State",
-    "title": "Hack_NCState 2027 — Feb 6–7, 2027",
+    "title": "Hack_NCState 2027 \u2014 Feb 6\u20137, 2027",
     "url": "https://hackncstate.org",
     "locations": [
       "Raleigh, NC"
@@ -3022,7 +3693,7 @@
   {
     "id": "b40eca52-370d-4c16-82bc-083a18868328",
     "company_name": "Nebius / NVIDIA / {Tech: Europe}",
-    "title": "Nebius Build Week Hackathon Berlin 2026 — Oct 18, 2026",
+    "title": "Nebius Build Week Hackathon Berlin 2026 \u2014 Oct 18, 2026",
     "url": "https://luma.com/big-gtc-hack",
     "locations": [
       "Berlin, Germany"
@@ -3038,12 +3709,12 @@
     "startDate": "2026-10-18",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
   },
   {
     "id": "6d77bedf-af8c-48da-bdd0-0700b501cc58",
-    "company_name": "Nebius × NVIDIA",
-    "title": "Nebius x NVIDIA Global AI Hackathon — Aug 26 – Oct 30, 2026",
+    "company_name": "Nebius \u00d7 NVIDIA",
+    "title": "Nebius x NVIDIA Global AI Hackathon \u2014 Aug 26 \u2013 Oct 30, 2026",
     "url": "https://nebiusglobalaihackathon.devpost.com/",
     "locations": [
       "Online"
@@ -3060,7 +3731,26 @@
     "startDate": "2026-08-26",
     "endDate": "2026-10-30",
     "date_closed": "2026-10-31",
-    "archive_note": "Auto-archived 2026-10-31 — deadline passed 2026-10-30"
+    "archive_note": "Auto-archived 2026-10-31 \u2014 deadline passed 2026-10-30"
+  },
+  {
+    "id": "9b525552-9190-4ae5-bd4f-22b527a1dda1",
+    "company_name": "NERDCONF",
+    "title": "Merry Shipmas \u2014 Dec 12\u201319, 2026 (Online; Ages 18+)",
+    "url": "https://merryshipmas.com/",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "$10,000 in prizes across event",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797183000,
+    "date_updated": 1797183000,
+    "source": "akeight",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-19"
   },
   {
     "id": "91e1f610-aacd-4c73-9563-09968fd9dc7d",
@@ -3082,12 +3772,52 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-04",
     "date_closed": "2026-09-10",
-    "archive_note": "Auto-archived 2026-09-10 — deadline passed 2026-09-09"
+    "archive_note": "Auto-archived 2026-09-10 \u2014 deadline passed 2026-09-09"
+  },
+  {
+    "id": "e63a1b97-8c24-45d0-a692-7f3b51e84c26",
+    "company_name": "NM Tech Talks",
+    "title": "Desert Dev Lab 2027 \u2014 Health + Wellness",
+    "url": "https://www.nmtechtalks.com/desert-dev-lab",
+    "locations": [
+      "Albuquerque, NM",
+      "Online"
+    ],
+    "format": "Hybrid",
+    "prize": "$1,000 reported",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "startDate": "2027-04-24",
+    "endDate": "2027-04-25",
+    "date_posted": 1797120000,
+    "date_updated": 1797120000,
+    "source": "akeight"
+  },
+  {
+    "id": "790ce7d0-7600-4942-892c-0e7bab9411c3",
+    "company_name": "Northwestern University",
+    "title": "WildHacks 2027",
+    "url": "https://www.wildhacks.net/",
+    "locations": [
+      "Evanston, IL"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797183000,
+    "source": "akeight",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-16",
+    "deadline": "2027-01-03"
   },
   {
     "id": "1ac75e61-543f-4467-856e-7b76060b540a",
     "company_name": "nwPlus",
-    "title": "HackCamp 2026 — Nov 7–8, 2026 (Beginner-Only Student Hackathon)",
+    "title": "HackCamp 2026 \u2014 Nov 7\u20138, 2026 (Beginner-Only Student Hackathon)",
     "url": "https://hackcamp.nwplus.io/",
     "locations": [
       "Vancouver, BC"
@@ -3103,12 +3833,12 @@
     "startDate": "2026-11-07",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — event ended 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 event ended 2026-11-08"
   },
   {
     "id": "632953bb-00f6-4a0f-aa8f-383ef624a36a",
     "company_name": "nwPlus",
-    "title": "nwHacks 2027 — Jan 16–17, 2027",
+    "title": "nwHacks 2027 \u2014 Jan 16\u201317, 2027",
     "url": "https://nwhacks.io/",
     "locations": [
       "Vancouver, BC"
@@ -3127,7 +3857,7 @@
   },
   {
     "company_name": "OneAquaHealth",
-    "title": "OneAquaHealth IEEE Global Hackathon — Sep 16–30, 2026",
+    "title": "OneAquaHealth IEEE Global Hackathon \u2014 Sep 16\u201330, 2026",
     "url": "https://oneaquahealth-ieee-hackathon.devpost.com/",
     "locations": [
       "Online"
@@ -3143,14 +3873,14 @@
     "date_posted": 1783793100,
     "date_updated": 1797181820,
     "date_closed": "2026-09-01",
-    "archive_note": "Auto-archived 2026-09-01 — deadline passed 2026-08-31",
+    "archive_note": "Auto-archived 2026-09-01 \u2014 deadline passed 2026-08-31",
     "startDate": "2026-09-16",
     "endDate": "2026-09-30"
   },
   {
     "id": "a3b17fc3-cd9e-4be5-ab6d-367bfd6c2d72",
     "company_name": "OnlyExit Hacker House",
-    "title": "Hack Your Way Into the Hacker House — Jul 18, 2026",
+    "title": "Hack Your Way Into the Hacker House \u2014 Jul 18, 2026",
     "url": "https://luma.com/hack-to-hacker-house",
     "locations": [
       "New York, NY"
@@ -3168,7 +3898,7 @@
   },
   {
     "company_name": "OpenAI",
-    "title": "OpenAI Build Week: Join a global week of building with Codex — Jul 13–21, 2026",
+    "title": "OpenAI Build Week: Join a global week of building with Codex \u2014 Jul 13\u201321, 2026",
     "url": "https://openai.devpost.com/",
     "locations": [
       "Online"
@@ -3189,7 +3919,7 @@
   {
     "id": "46a93c24-7196-4f2d-941b-24fee7981341",
     "company_name": "OpenAI",
-    "title": "The WebMCP Challenge — Aug 25 – Sep 3, 2026 (Online Hackathon)",
+    "title": "The WebMCP Challenge \u2014 Aug 25 \u2013 Sep 3, 2026 (Online Hackathon)",
     "url": "https://webmcp.devpost.com/",
     "locations": [
       "Online"
@@ -3206,12 +3936,12 @@
     "startDate": "2026-08-25",
     "endDate": "2026-09-03",
     "date_closed": "2026-09-04",
-    "archive_note": "Auto-archived 2026-09-04 — deadline passed 2026-09-03"
+    "archive_note": "Auto-archived 2026-09-04 \u2014 deadline passed 2026-09-03"
   },
   {
     "id": "a7d88dbb-0c8f-475e-a439-69de6042ebed",
     "company_name": "OpenCV Foundation",
-    "title": "OpenCV AI Competition 2026, powered by AWS — Aug 26 – Oct 26, 2026",
+    "title": "OpenCV AI Competition 2026, powered by AWS \u2014 Aug 26 \u2013 Oct 26, 2026",
     "url": "https://opencv26.devpost.com/",
     "locations": [
       "Online"
@@ -3228,7 +3958,7 @@
     "startDate": "2026-08-26",
     "endDate": "2026-10-26",
     "date_closed": "2026-10-27",
-    "archive_note": "Auto-archived 2026-10-27 — deadline passed 2026-10-26"
+    "archive_note": "Auto-archived 2026-10-27 \u2014 deadline passed 2026-10-26"
   },
   {
     "id": "43a7a3d5-82cc-42c0-b4b5-a14048ebebfb",
@@ -3249,12 +3979,12 @@
     "startDate": "2026-08-15",
     "endDate": "2026-08-17",
     "date_closed": "2026-08-18",
-    "archive_note": "Auto-archived 2026-08-18 — event ended 2026-08-17"
+    "archive_note": "Auto-archived 2026-08-18 \u2014 event ended 2026-08-17"
   },
   {
     "id": "ab683e9b-ee64-4a09-9e75-4d14d5780e1f",
     "company_name": "Oxford University students (OxHack)",
-    "title": "OxHack '26 — Oct 24–25, 2026",
+    "title": "OxHack '26 \u2014 Oct 24\u201325, 2026",
     "url": "https://26.oxhack.net",
     "locations": [
       "Oxford, UK"
@@ -3270,7 +4000,27 @@
     "startDate": "2026-10-24",
     "endDate": "2026-10-25",
     "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
+  },
+  {
+    "id": "c847d36a-03b9-4b2e-8e3a-47d19f8a02b1",
+    "company_name": "Parsewave",
+    "title": "Starlight Arena \u2014 Wave 3 (AI Red-Teaming Challenge)",
+    "url": "https://compete.parsewave.ai/starlight-arena/",
+    "locations": [
+      "Global"
+    ],
+    "format": "Virtual",
+    "prize": "$17,000 round / $50,000 season",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "deadline": "2026-12-16",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-16",
+    "date_posted": 1797120000,
+    "date_updated": 1797120000,
+    "source": "abhivp-pw"
   },
   {
     "id": "898ed659-c32d-4146-98df-b56f02ede941",
@@ -3291,13 +4041,13 @@
     "deadline": "2026-08-31",
     "startDate": "2026-08-03",
     "date_closed": "2026-09-01",
-    "archive_note": "Auto-archived 2026-09-01 — deadline passed 2026-08-31",
+    "archive_note": "Auto-archived 2026-09-01 \u2014 deadline passed 2026-08-31",
     "endDate": "2026-08-31"
   },
   {
     "id": "c801890c-0461-5c2d-b2f6-9e302180451b",
     "company_name": "Peddie Computer Science Club",
-    "title": "PeddieHacks 2026 — Aug 14–16, 2026",
+    "title": "PeddieHacks 2026 \u2014 Aug 14\u201316, 2026",
     "url": "https://peddiehacks-2026.devpost.com/",
     "locations": [
       "Online"
@@ -3314,12 +4064,12 @@
     "date_updated": 1786976944,
     "source": "akeight",
     "date_closed": "2026-08-17",
-    "archive_note": "Auto-archived 2026-08-17 — deadline passed 2026-08-16"
+    "archive_note": "Auto-archived 2026-08-17 \u2014 deadline passed 2026-08-16"
   },
   {
     "id": "c5d5ab94-1e27-4c92-9e4c-556c4e415399",
     "company_name": "Penn State",
-    "title": "HackPSU Fall 2026 — Oct 24–25, 2026 (Student Hackathon)",
+    "title": "HackPSU Fall 2026 \u2014 Oct 24\u201325, 2026 (Student Hackathon)",
     "url": "https://hackpsu.org",
     "locations": [
       "University Park, PA"
@@ -3335,12 +4085,12 @@
     "startDate": "2026-10-24",
     "endDate": "2026-10-25",
     "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
   },
   {
     "id": "27243b30-95bb-4e0b-9bb7-f90dba82b612",
     "company_name": "Perfect Corp",
-    "title": "YouCam API Skin AI & eCommerce VTO Hackathon — Sep 29 – Nov 2, 2026",
+    "title": "YouCam API Skin AI & eCommerce VTO Hackathon \u2014 Sep 29 \u2013 Nov 2, 2026",
     "url": "https://youcam-api-skin-ai-ecommerce.devpost.com/",
     "locations": [
       "Online"
@@ -3357,7 +4107,7 @@
     "startDate": "2026-09-29",
     "endDate": "2026-11-02",
     "date_closed": "2026-11-03",
-    "archive_note": "Auto-archived 2026-11-03 — deadline passed 2026-11-02"
+    "archive_note": "Auto-archived 2026-11-03 \u2014 deadline passed 2026-11-02"
   },
   {
     "id": "4f232f08-b904-4d75-a0e2-a31c2b247a5b",
@@ -3378,12 +4128,12 @@
     "startDate": "2026-08-15",
     "endDate": "2026-08-22",
     "date_closed": "2026-08-23",
-    "archive_note": "Auto-archived 2026-08-23 — event ended 2026-08-22"
+    "archive_note": "Auto-archived 2026-08-23 \u2014 event ended 2026-08-22"
   },
   {
     "id": "c3d28731-9db8-49a3-beb3-37c134c4ffe1",
     "company_name": "Princeton High School",
-    "title": "hackPHS 2026: Into the Skies — Oct 10–11, 2026 (High School Hackathon)",
+    "title": "hackPHS 2026: Into the Skies \u2014 Oct 10\u201311, 2026 (High School Hackathon)",
     "url": "https://hackphs.tech",
     "locations": [
       "Princeton, NJ"
@@ -3399,12 +4149,12 @@
     "startDate": "2026-10-10",
     "endDate": "2026-10-11",
     "date_closed": "2026-10-12",
-    "archive_note": "Auto-archived 2026-10-12 — event ended 2026-10-11"
+    "archive_note": "Auto-archived 2026-10-12 \u2014 event ended 2026-10-11"
   },
   {
     "id": "21b0479c-3aab-40aa-815e-7371ecca7fcb",
     "company_name": "Princeton University",
-    "title": "HackPrinceton Fall 2026 — Nov 13–15, 2026 (Student Hackathon)",
+    "title": "HackPrinceton Fall 2026 \u2014 Nov 13\u201315, 2026 (Student Hackathon)",
     "url": "https://www.hackprinceton.com/",
     "locations": [
       "Princeton, NJ"
@@ -3421,15 +4171,15 @@
     "startDate": "2026-11-13",
     "endDate": "2026-11-15",
     "date_closed": "2026-09-29",
-    "archive_note": "Auto-archived 2026-09-29 — deadline passed 2026-09-28"
+    "archive_note": "Auto-archived 2026-09-29 \u2014 deadline passed 2026-09-28"
   },
   {
     "id": "250fe6fd-de66-4a21-802d-c82226b3b208",
     "company_name": "Proidea",
-    "title": "HackYeah 2026 — Oct 3–4, 2026 (Europe's Largest Stationary Hackathon)",
+    "title": "HackYeah 2026 \u2014 Oct 3\u20134, 2026 (Europe's Largest Stationary Hackathon)",
     "url": "https://hackyeah.pl/",
     "locations": [
-      "Kraków, Poland"
+      "Krak\u00f3w, Poland"
     ],
     "format": "In-Person",
     "prize": "50,000+ PLN in prizes",
@@ -3443,12 +4193,12 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-04",
     "date_closed": "2026-10-05",
-    "archive_note": "Auto-archived 2026-10-05 — deadline passed 2026-10-04"
+    "archive_note": "Auto-archived 2026-10-05 \u2014 deadline passed 2026-10-04"
   },
   {
     "id": "9cce61d7-2a8c-4731-bdcc-f5668c547084",
     "company_name": "Purdue",
-    "title": "BoilerMake XIV — Jan 22–24, 2027",
+    "title": "BoilerMake XIV \u2014 Jan 22\u201324, 2027",
     "url": "https://boilermake.org/",
     "locations": [
       "West Lafayette, IN"
@@ -3467,7 +4217,7 @@
   {
     "id": "8925b6ed-6e1b-4a4b-8997-42c025bf5078",
     "company_name": "Purdue",
-    "title": "InnovateHer 2027 — Feb 13–14, 2027",
+    "title": "InnovateHer 2027 \u2014 Feb 13\u201314, 2027",
     "url": "https://innovateherhacks.org",
     "locations": [
       "West Lafayette, IN"
@@ -3485,9 +4235,48 @@
     "endDate": "2027-02-14"
   },
   {
+    "id": "dc5b0035-4842-469e-9a53-d9bf311d2903",
+    "company_name": "QHacks",
+    "title": "QHacks 2027",
+    "url": "https://qhacks.io/",
+    "locations": [
+      "Kingston, ON"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-31"
+  },
+  {
+    "id": "514a6d95-6f39-4e8a-9360-a6b4c2c77e8a",
+    "company_name": "QNX",
+    "title": "QNX Global Hackathon",
+    "url": "https://qnx.devpost.com/",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "$50,000",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2026-11-02",
+    "endDate": "2026-12-15",
+    "deadline": "2026-12-15"
+  },
+  {
     "id": "f0109d92-c423-43b1-b6b5-fc93219a9bcb",
     "company_name": "Qwen Cloud",
-    "title": "Global AI Hackathon Series with Qwen Cloud — May 26 – Jul 20, 2026",
+    "title": "Global AI Hackathon Series with Qwen Cloud \u2014 May 26 \u2013 Jul 20, 2026",
     "url": "https://qwencloud-hackathon.devpost.com/",
     "locations": [
       "Online"
@@ -3503,6 +4292,25 @@
     "deadline": "2026-07-20",
     "startDate": "2026-05-26",
     "endDate": "2026-07-20"
+  },
+  {
+    "id": "c46647d7-ab4b-4cab-9993-a1bbe4bf6032",
+    "company_name": "QWER Hacks",
+    "title": "QWER Hacks 2027",
+    "url": "https://www.qwerhacks.com/",
+    "locations": [
+      "Los Angeles, CA"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-17"
   },
   {
     "id": "130e9d0c-5b3d-46da-808c-9c2df26b88d2",
@@ -3524,7 +4332,7 @@
   {
     "id": "a30d17a5-32e2-4c5e-8c08-3ac5c42e48b9",
     "company_name": "Reddit",
-    "title": "Reddit's Games with a Hook Hackathon — Jun 17 – Jul 15, 2026",
+    "title": "Reddit's Games with a Hook Hackathon \u2014 Jun 17 \u2013 Jul 15, 2026",
     "url": "https://redditgameswithahook.devpost.com/",
     "locations": [
       "Online"
@@ -3544,7 +4352,7 @@
   {
     "id": "7f558665-234c-40ff-8ae4-35f4999123d3",
     "company_name": "Rensselaer Polytechnic Institute",
-    "title": "HackRPI 2026 — Nov 7–8, 2026 (Intercollegiate Hackathon)",
+    "title": "HackRPI 2026 \u2014 Nov 7\u20138, 2026 (Intercollegiate Hackathon)",
     "url": "https://hackrpi.com/",
     "locations": [
       "Troy, NY"
@@ -3560,7 +4368,7 @@
     "startDate": "2026-11-07",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — event ended 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 event ended 2026-11-08"
   },
   {
     "id": "679a76eb-c55c-43f5-97ac-125e18b1cbfa",
@@ -3582,12 +4390,12 @@
     "endDate": "2026-09-30",
     "deadline": "2026-09-30",
     "date_closed": "2026-10-01",
-    "archive_note": "Auto-archived 2026-10-01 — deadline passed 2026-09-30"
+    "archive_note": "Auto-archived 2026-10-01 \u2014 deadline passed 2026-09-30"
   },
   {
     "id": "97d1223b-cfb1-4247-b6dc-2bcbd9bd1e48",
     "company_name": "Revivals Egypt",
-    "title": "RePlay Alexandria: Shipaton Edition — Sep 5, 2026 (4-Hour Build Sprint)",
+    "title": "RePlay Alexandria: Shipaton Edition \u2014 Sep 5, 2026 (4-Hour Build Sprint)",
     "url": "https://alexandria.party/",
     "locations": [
       "Alexandria, Egypt"
@@ -3603,11 +4411,11 @@
     "startDate": "2026-09-05",
     "endDate": "2026-09-05",
     "date_closed": "2026-09-06",
-    "archive_note": "Auto-archived 2026-09-06 — event ended 2026-09-05"
+    "archive_note": "Auto-archived 2026-09-06 \u2014 event ended 2026-09-05"
   },
   {
     "company_name": "Rice University",
-    "title": "HackRice 16 — Sep 11–13, 2026",
+    "title": "HackRice 16 \u2014 Sep 11\u201313, 2026",
     "url": "https://hackrice.com/",
     "locations": [
       "Houston, TX"
@@ -3624,12 +4432,12 @@
     "startDate": "2026-09-11",
     "endDate": "2026-09-13",
     "date_closed": "2026-09-14",
-    "archive_note": "Auto-archived 2026-09-14 — event ended 2026-09-13"
+    "archive_note": "Auto-archived 2026-09-14 \u2014 event ended 2026-09-13"
   },
   {
     "id": "b52d784f-22cb-4b0c-b291-d9c823c354ca",
     "company_name": "Rice University",
-    "title": "Urban Sustainability Hackathon: World Cup 2026 HACK — Jun 23 – Sep 17, 2026",
+    "title": "Urban Sustainability Hackathon: World Cup 2026 HACK \u2014 Jun 23 \u2013 Sep 17, 2026",
     "url": "https://rice-urban-sustainability.devpost.com/",
     "locations": [
       "Online"
@@ -3646,12 +4454,31 @@
     "startDate": "2026-06-23",
     "endDate": "2026-09-17",
     "date_closed": "2026-09-18",
-    "archive_note": "Auto-archived 2026-09-18 — deadline passed 2026-09-17"
+    "archive_note": "Auto-archived 2026-09-18 \u2014 deadline passed 2026-09-17"
+  },
+  {
+    "id": "61d1d255-3353-4e37-9ab4-9543f7fd4e8d",
+    "company_name": "RocketHacks",
+    "title": "RocketHacks 2027",
+    "url": "https://www.rockethacks.org/",
+    "locations": [
+      "Toledo, OH"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797182160,
+    "date_updated": 1797183000,
+    "source": "akeight",
+    "startDate": "2027-03-20",
+    "endDate": "2027-03-21"
   },
   {
     "id": "3800479d-93e4-4708-832f-fc6672e77e3d",
     "company_name": "Rutgers Robert Wood Johnson Medical School",
-    "title": "Rutgers Health Hack 2026 — Oct 9–11, 2026",
+    "title": "Rutgers Health Hack 2026 \u2014 Oct 9\u201311, 2026",
     "url": "https://rutgers-health-hack-2026.devpost.com/",
     "locations": [
       "New Brunswick, NJ"
@@ -3667,12 +4494,12 @@
     "startDate": "2026-10-09",
     "endDate": "2026-10-11",
     "date_closed": "2026-10-12",
-    "archive_note": "Auto-archived 2026-10-12 — event ended 2026-10-11"
+    "archive_note": "Auto-archived 2026-10-12 \u2014 event ended 2026-10-11"
   },
   {
     "id": "b8d6fa9a-d8a4-47be-a033-078f542c9cb8",
     "company_name": "Rutgers University",
-    "title": "HackRU Fall 2026 — Oct 10–11, 2026 (Student Hackathon)",
+    "title": "HackRU Fall 2026 \u2014 Oct 10\u201311, 2026 (Student Hackathon)",
     "url": "https://www.hackru.org/",
     "locations": [
       "New Brunswick, NJ"
@@ -3688,12 +4515,12 @@
     "startDate": "2026-10-10",
     "endDate": "2026-10-11",
     "date_closed": "2026-10-12",
-    "archive_note": "Auto-archived 2026-10-12 — event ended 2026-10-11"
+    "archive_note": "Auto-archived 2026-10-12 \u2014 event ended 2026-10-11"
   },
   {
     "id": "3a1d1f4c-9407-4852-ac25-267be130ecf6",
     "company_name": "Rutgers Women in Computer Science",
-    "title": "HackHERS 2027 — Feb 27–28, 2027 (Women-Centric Student Hackathon)",
+    "title": "HackHERS 2027 \u2014 Feb 27\u201328, 2027 (Women-Centric Student Hackathon)",
     "url": "https://ruhackhers.org/",
     "locations": [
       "New Brunswick, NJ"
@@ -3712,7 +4539,7 @@
   {
     "id": "0cba7796-d82c-4041-aef1-2c05b930733d",
     "company_name": "San Francisco State University",
-    "title": "SF Hacks 2027 — Feb 19–21, 2027",
+    "title": "SF Hacks 2027 \u2014 Feb 19\u201321, 2027",
     "url": "https://sfhacks.io",
     "locations": [
       "San Francisco, CA"
@@ -3729,9 +4556,28 @@
     "endDate": "2027-02-21"
   },
   {
+    "id": "93a00588-ea0c-4548-b777-3bdeca481d5e",
+    "company_name": "SB Hacks",
+    "title": "SB Hacks XIII",
+    "url": "https://sbhacks.com/",
+    "locations": [
+      "Isla Vista, CA"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-10"
+  },
+  {
     "id": "df440619-3422-42ab-be16-9746f6af3dae",
     "company_name": "SFU Surge",
-    "title": "StormHacks 2026 — Oct 3–4, 2026 (Student Hackathon)",
+    "title": "StormHacks 2026 \u2014 Oct 3\u20134, 2026 (Student Hackathon)",
     "url": "https://www.stormhacks.com/",
     "locations": [
       "Burnaby, BC"
@@ -3747,12 +4593,12 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-04",
     "date_closed": "2026-09-24",
-    "archive_note": "Audited 2026-09-24 — Applications closed Sep 19, 2026, before 2026-09-24. The event (Oct 3-4) is still ahead, but people can no longer apply."
+    "archive_note": "Audited 2026-09-24 \u2014 Applications closed Sep 19, 2026, before 2026-09-24. The event (Oct 3-4) is still ahead, but people can no longer apply."
   },
   {
     "id": "681bc0b2-07d2-45e3-9643-a63683b90a80",
     "company_name": "Shaheed Sukhdev College of Business Studies",
-    "title": "hackCBS 9.0 — Oct 31 – Nov 1, 2026 (Student Hackathon)",
+    "title": "hackCBS 9.0 \u2014 Oct 31 \u2013 Nov 1, 2026 (Student Hackathon)",
     "url": "https://hackcbs.tech/",
     "locations": [
       "New Delhi, India"
@@ -3768,12 +4614,31 @@
     "startDate": "2026-10-31",
     "endDate": "2026-11-01",
     "date_closed": "2026-11-02",
-    "archive_note": "Auto-archived 2026-11-02 — event ended 2026-11-01"
+    "archive_note": "Auto-archived 2026-11-02 \u2014 event ended 2026-11-01"
+  },
+  {
+    "id": "dfd7c782-6bdf-4841-83f7-1f4c3658cf20",
+    "company_name": "SheHacks+",
+    "title": "SheHacks+ 11",
+    "url": "https://www.shehacks.ca/",
+    "locations": [
+      "London, ON"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-10"
   },
   {
     "id": "19decbab-52c2-4f80-9d7a-31e5fa24951b",
     "company_name": "Shooting Stars Foundation",
-    "title": "IBM Z Datathon 2026 — Oct 17–18, 2026 (24-Hour Student Datathon)",
+    "title": "IBM Z Datathon 2026 \u2014 Oct 17\u201318, 2026 (24-Hour Student Datathon)",
     "url": "https://www.starhacks.org/ibm-z-datathon-2026",
     "locations": [
       "Multiple cities",
@@ -3790,12 +4655,12 @@
     "startDate": "2026-10-17",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
   },
   {
     "id": "c6e47456-0509-482b-ab4e-7cb591c51b1c",
     "company_name": "Showerhacks",
-    "title": "Showerhacks — Sep 26, 2026 (One-Day Hackathon)",
+    "title": "Showerhacks \u2014 Sep 26, 2026 (One-Day Hackathon)",
     "url": "https://showerhacks.org/",
     "locations": [
       "San Francisco, CA"
@@ -3811,12 +4676,12 @@
     "startDate": "2026-09-26",
     "endDate": "2026-09-26",
     "date_closed": "2026-09-27",
-    "archive_note": "Auto-archived 2026-09-27 — event ended 2026-09-26"
+    "archive_note": "Auto-archived 2026-09-27 \u2014 event ended 2026-09-26"
   },
   {
     "id": "5d2a4b01-c31d-4121-80f4-4437a2a707e2",
     "company_name": "Sierra Hacks",
-    "title": "Sierra Hacks 2026 — Oct 24, 2026 (High School Hackathon)",
+    "title": "Sierra Hacks 2026 \u2014 Oct 24, 2026 (High School Hackathon)",
     "url": "https://www.sierrahacks.tech/",
     "locations": [
       "Manteca, CA"
@@ -3832,18 +4697,18 @@
     "startDate": "2026-10-24",
     "endDate": "2026-10-24",
     "date_closed": "2026-10-25",
-    "archive_note": "Auto-archived 2026-10-25 — event ended 2026-10-24"
+    "archive_note": "Auto-archived 2026-10-25 \u2014 event ended 2026-10-24"
   },
   {
     "id": "a922c091-25af-434c-80a7-96a5d611b5a3",
     "company_name": "Since AI",
-    "title": "Since AI Hackathon 2026 — Nov 6–8, 2026",
+    "title": "Since AI Hackathon 2026 \u2014 Nov 6\u20138, 2026",
     "url": "https://sinceai.ai/hackathon",
     "locations": [
       "Turku, Finland"
     ],
     "format": "In-Person",
-    "prize": "€50,000 in cash prizes",
+    "prize": "\u20ac50,000 in cash prizes",
     "state": "closed",
     "active": false,
     "is_visible": true,
@@ -3853,12 +4718,12 @@
     "startDate": "2026-11-06",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — event ended 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 event ended 2026-11-08"
   },
   {
     "id": "8a6a6656-8eff-40ea-9688-6bb50b18d290",
     "company_name": "Slack",
-    "title": "Slack Agent Builder Challenge — May 20 – Jul 13, 2026",
+    "title": "Slack Agent Builder Challenge \u2014 May 20 \u2013 Jul 13, 2026",
     "url": "https://slackhack.devpost.com/",
     "locations": [
       "Online"
@@ -3878,7 +4743,7 @@
   {
     "id": "fc2df4c4-c89c-4fbb-88bd-e4855fa33882",
     "company_name": "Sound Credit Union & UW Tacoma",
-    "title": "HuskyHack 2026 — Oct 17, 2026",
+    "title": "HuskyHack 2026 \u2014 Oct 17, 2026",
     "url": "https://huskyhack2026.devpost.com/",
     "locations": [
       "Tacoma, WA"
@@ -3894,12 +4759,12 @@
     "startDate": "2026-10-17",
     "endDate": "2026-10-17",
     "date_closed": "2026-10-18",
-    "archive_note": "Auto-archived 2026-10-18 — event ended 2026-10-17"
+    "archive_note": "Auto-archived 2026-10-18 \u2014 event ended 2026-10-17"
   },
   {
     "id": "13ffdc5d-3e32-4b9c-869d-d288902a0770",
     "company_name": "SSTC Bhilai (HackBIOS)",
-    "title": "HackBIOS 2K26 — Oct 9–10, 2026",
+    "title": "HackBIOS 2K26 \u2014 Oct 9\u201310, 2026",
     "url": "https://hackbios2k26.devfolio.co/overview",
     "locations": [
       "Bhilai, India"
@@ -3916,12 +4781,12 @@
     "startDate": "2026-10-09",
     "endDate": "2026-10-10",
     "date_closed": "2026-09-30",
-    "archive_note": "Auto-archived 2026-09-30 — deadline passed 2026-09-29"
+    "archive_note": "Auto-archived 2026-09-30 \u2014 deadline passed 2026-09-29"
   },
   {
     "id": "efb231e9-7e4f-439c-bf1e-077464fe8be5",
     "company_name": "Stanford",
-    "title": "TreeHacks 2026 — Feb 13–15, 2026",
+    "title": "TreeHacks 2026 \u2014 Feb 13\u201315, 2026",
     "url": "https://treehacks.com/",
     "locations": [
       "Stanford, CA"
@@ -3940,7 +4805,7 @@
   {
     "id": "ef2df261-e297-44e7-b360-2d450ad1b4fe",
     "company_name": "Stanford",
-    "title": "TreeHacks 2027 — Feb 12–14, 2027",
+    "title": "TreeHacks 2027 \u2014 Feb 12\u201314, 2027",
     "url": "https://treehacks.com/",
     "locations": [
       "Stanford, CA"
@@ -3955,6 +4820,25 @@
     "source": "organizer-site",
     "startDate": "2027-02-12",
     "endDate": "2027-02-14"
+  },
+  {
+    "id": "904f862b-6764-4889-9d2e-b38a89fa98f4",
+    "company_name": "Starfield Labs",
+    "title": "Ultimate AI Game Hackathon",
+    "url": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "PS5 Pro + GTA VI for every member of the winning team",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797186233,
+    "date_updated": 1797186233,
+    "source": "Pandakazi",
+    "startDate": "2026-11-30",
+    "endDate": "2027-01-31"
   },
   {
     "id": "1ca3cb27-e753-4c95-a757-9b554a0a5080",
@@ -3976,12 +4860,12 @@
     "endDate": "2026-08-21",
     "deadline": "2026-08-21",
     "date_closed": "2026-08-22",
-    "archive_note": "Auto-archived 2026-08-22 — deadline passed 2026-08-21"
+    "archive_note": "Auto-archived 2026-08-22 \u2014 deadline passed 2026-08-21"
   },
   {
     "id": "7f7e5157-6738-420b-841d-a1b019b14000",
     "company_name": "Stony Brook University",
-    "title": "SBUHacks 2026 — Oct 23–25, 2026 (Collegiate Hackathon)",
+    "title": "SBUHacks 2026 \u2014 Oct 23\u201325, 2026 (Collegiate Hackathon)",
     "url": "https://hack.sbcs.io/",
     "locations": [
       "Stony Brook, NY"
@@ -3997,12 +4881,12 @@
     "startDate": "2026-10-23",
     "endDate": "2026-10-25",
     "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
   },
   {
     "id": "139ae8d7-06e6-46df-86d8-3a42733ecdbf",
     "company_name": "Supabase",
-    "title": "Supabase Select 2026 Hackathon — Oct 3, 2026",
+    "title": "Supabase Select 2026 Hackathon \u2014 Oct 3, 2026",
     "url": "https://hackathon.supabase.com/supabase-select-2026-hackathon",
     "locations": [
       "San Francisco, CA"
@@ -4019,11 +4903,11 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-03",
     "date_closed": "2026-09-29",
-    "archive_note": "Auto-archived 2026-09-29 — deadline passed 2026-09-28"
+    "archive_note": "Auto-archived 2026-09-29 \u2014 deadline passed 2026-09-28"
   },
   {
     "company_name": "SwampHacks",
-    "title": "SwampHacks XII — Oct 16–18, 2026 (Student Hackathon)",
+    "title": "SwampHacks XII \u2014 Oct 16\u201318, 2026 (Student Hackathon)",
     "url": "https://swamphacks.com",
     "locations": [
       "Gainesville, FL"
@@ -4040,11 +4924,30 @@
     "startDate": "2026-10-16",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
+  },
+  {
+    "id": "948ff92f-82bd-461e-ab5b-0fb335ad9ca6",
+    "company_name": "TAMUhack",
+    "title": "TAMUhack 2027",
+    "url": "https://th27.tamuhack.org/",
+    "locations": [
+      "College Station, TX"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-31"
   },
   {
     "company_name": "Tec ACM",
-    "title": "HackMTY 2026 — Sep 11–13, 2026",
+    "title": "HackMTY 2026 \u2014 Sep 11\u201313, 2026",
     "url": "https://hackmty.com/",
     "locations": [
       "Monterrey, Mexico"
@@ -4061,12 +4964,12 @@
     "startDate": "2026-09-11",
     "endDate": "2026-09-13",
     "date_closed": "2026-09-14",
-    "archive_note": "Auto-archived 2026-09-14 — event ended 2026-09-13"
+    "archive_note": "Auto-archived 2026-09-14 \u2014 event ended 2026-09-13"
   },
   {
     "id": "47c7a108-213e-4384-97f3-01076aaef1aa",
     "company_name": "TECH CORPS",
-    "title": "TECH CORPS Hackathon 2026 — Nov 7 & Nov 14, 2026 (Ohio High School Hackathon)",
+    "title": "TECH CORPS Hackathon 2026 \u2014 Nov 7 & Nov 14, 2026 (Ohio High School Hackathon)",
     "url": "https://www.techcorps.org/hackathon/",
     "locations": [
       "Columbus, OH",
@@ -4085,12 +4988,31 @@
     "startDate": "2026-11-07",
     "endDate": "2026-11-14",
     "date_closed": "2026-11-15",
-    "archive_note": "Auto-archived 2026-11-15 — event ended 2026-11-14"
+    "archive_note": "Auto-archived 2026-11-15 \u2014 event ended 2026-11-14"
+  },
+  {
+    "id": "a23b5e01-7606-4069-ac6d-7f306b54bf9e",
+    "company_name": "Techacks",
+    "title": "Techacks 5.0",
+    "url": "https://techacks.tech/",
+    "locations": [
+      "Rajpura, India"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-15",
+    "endDate": "2027-01-16"
   },
   {
     "id": "6870ec4c-c132-4aa3-ba8d-043102557443",
     "company_name": "Technical University of Munich",
-    "title": "hackaTUM 2026 — Nov 27–29, 2026 (Student Hackathon)",
+    "title": "hackaTUM 2026 \u2014 Nov 27\u201329, 2026 (Student Hackathon)",
     "url": "https://hack.tum.de/",
     "locations": [
       "Munich, Germany"
@@ -4106,12 +5028,31 @@
     "startDate": "2026-11-27",
     "endDate": "2026-11-29",
     "date_closed": "2026-11-30",
-    "archive_note": "Auto-archived 2026-11-30 — event ended 2026-11-29"
+    "archive_note": "Auto-archived 2026-11-30 \u2014 event ended 2026-11-29"
+  },
+  {
+    "id": "fbcfe42c-69c6-4ca9-9fd9-5fa94628ff73",
+    "company_name": "TechNova",
+    "title": "TechNova 2027",
+    "url": "https://itstechnova.org/",
+    "locations": [
+      "Waterloo, ON"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-24"
   },
   {
     "id": "05af1b28-ddb4-482c-8b55-37a5e20190b2",
     "company_name": "TecNM Campus Saltillo",
-    "title": "Road To Tech Hackathon 2026 (TecNM Campus Saltillo) — Oct 9–10, 2026",
+    "title": "Road To Tech Hackathon 2026 (TecNM Campus Saltillo) \u2014 Oct 9\u201310, 2026",
     "url": "https://www.road2tech.com/",
     "locations": [
       "Saltillo, Mexico"
@@ -4127,12 +5068,12 @@
     "startDate": "2026-10-09",
     "endDate": "2026-10-10",
     "date_closed": "2026-10-11",
-    "archive_note": "Auto-archived 2026-10-11 — event ended 2026-10-10"
+    "archive_note": "Auto-archived 2026-10-11 \u2014 event ended 2026-10-10"
   },
   {
     "id": "259f2c5f-0c46-489e-9788-d8671ea87ecd",
     "company_name": "Temple University",
-    "title": "OwlHacks 2026 — Sep 26–27, 2026 (Student Hackathon)",
+    "title": "OwlHacks 2026 \u2014 Sep 26\u201327, 2026 (Student Hackathon)",
     "url": "https://www.owlhacks.com/",
     "locations": [
       "Philadelphia, PA"
@@ -4148,12 +5089,12 @@
     "startDate": "2026-09-26",
     "endDate": "2026-09-27",
     "date_closed": "2026-09-28",
-    "archive_note": "Auto-archived 2026-09-28 — event ended 2026-09-27"
+    "archive_note": "Auto-archived 2026-09-28 \u2014 event ended 2026-09-27"
   },
   {
     "id": "7652372a-751c-423a-ba3a-ceb5c75d5a03",
     "company_name": "Texas Tech University",
-    "title": "HackWesTX 2026 — Sep 12–13, 2026 (Student Hackathon)",
+    "title": "HackWesTX 2026 \u2014 Sep 12\u201313, 2026 (Student Hackathon)",
     "url": "https://hackwestx.gdgttu.com/",
     "locations": [
       "Lubbock, TX"
@@ -4169,12 +5110,12 @@
     "startDate": "2026-09-12",
     "endDate": "2026-09-13",
     "date_closed": "2026-09-14",
-    "archive_note": "Auto-archived 2026-09-14 — event ended 2026-09-13"
+    "archive_note": "Auto-archived 2026-09-14 \u2014 event ended 2026-09-13"
   },
   {
     "id": "e8dbd48a-6bfd-40f7-bbe2-bab4afa842ce",
-    "company_name": "The AI Conference × [SF] HackerSquad",
-    "title": "The AI Conference Hack Day 2026 — Sep 29, 2026 (One-Day Build; Approval Required)",
+    "company_name": "The AI Conference \u00d7 [SF] HackerSquad",
+    "title": "The AI Conference Hack Day 2026 \u2014 Sep 29, 2026 (One-Day Build; Approval Required)",
     "url": "https://luma.com/ai-conference-hack-day-2026",
     "locations": [
       "San Francisco, CA"
@@ -4190,12 +5131,12 @@
     "startDate": "2026-09-29",
     "endDate": "2026-09-29",
     "date_closed": "2026-09-30",
-    "archive_note": "Auto-archived 2026-09-30 — event ended 2026-09-29"
+    "archive_note": "Auto-archived 2026-09-30 \u2014 event ended 2026-09-29"
   },
   {
     "id": "25135231-e73d-419c-96dd-5922a244153c",
     "company_name": "The Ohio State University (OHI/O)",
-    "title": "HackOHI/O 2026 — Oct 24–25, 2026",
+    "title": "HackOHI/O 2026 \u2014 Oct 24\u201325, 2026",
     "url": "https://hack.osu.edu/2026",
     "locations": [
       "Columbus, OH",
@@ -4213,12 +5154,31 @@
     "startDate": "2026-10-24",
     "endDate": "2026-10-25",
     "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
+  },
+  {
+    "id": "8dfd3b1a-14c3-4880-99ec-997b512480d4",
+    "company_name": "Ticket to Hack",
+    "title": "Ticket to Hack 2027",
+    "url": "https://ticket-to-hack.devpost.com/",
+    "locations": [
+      "Charlottesville, VA"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797182160,
+    "date_updated": 1797183000,
+    "source": "akeight",
+    "startDate": "2027-02-20",
+    "endDate": "2027-02-21"
   },
   {
     "id": "ac227d93-bbad-4573-ad16-c92404a38967",
     "company_name": "tokens&",
-    "title": "Real-Time Video Agents Hack London 2026 — Oct 17, 2026",
+    "title": "Real-Time Video Agents Hack London 2026 \u2014 Oct 17, 2026",
     "url": "https://luma.com/vastlondon",
     "locations": [
       "London, UK"
@@ -4234,12 +5194,12 @@
     "startDate": "2026-10-17",
     "endDate": "2026-10-17",
     "date_closed": "2026-10-18",
-    "archive_note": "Auto-archived 2026-10-18 — event ended 2026-10-17"
+    "archive_note": "Auto-archived 2026-10-18 \u2014 event ended 2026-10-17"
   },
   {
     "id": "32ab30ac-9c04-412d-9dd9-d92836235bf3",
     "company_name": "tokens&",
-    "title": "Real-Time Video Agents Hack SF 2026 — Oct 2, 2026",
+    "title": "Real-Time Video Agents Hack SF 2026 \u2014 Oct 2, 2026",
     "url": "https://luma.com/vastsf",
     "locations": [
       "San Francisco, CA"
@@ -4255,12 +5215,12 @@
     "startDate": "2026-10-02",
     "endDate": "2026-10-02",
     "date_closed": "2026-10-03",
-    "archive_note": "Auto-archived 2026-10-03 — event ended 2026-10-02"
+    "archive_note": "Auto-archived 2026-10-03 \u2014 event ended 2026-10-02"
   },
   {
     "id": "041eb82b-b8f7-4de7-bd8a-b7520366e586",
     "company_name": "tokens& / AWS Builder Loft",
-    "title": "Cyberdefense Hackathon 2026 — Oct 9, 2026",
+    "title": "Cyberdefense Hackathon 2026 \u2014 Oct 9, 2026",
     "url": "https://luma.com/cyberhack",
     "locations": [
       "San Francisco, CA"
@@ -4276,18 +5236,18 @@
     "startDate": "2026-10-09",
     "endDate": "2026-10-09",
     "date_closed": "2026-10-10",
-    "archive_note": "Auto-archived 2026-10-10 — event ended 2026-10-09"
+    "archive_note": "Auto-archived 2026-10-10 \u2014 event ended 2026-10-09"
   },
   {
     "id": "e4ceb4a7-adab-470b-a00f-29a9fe66f710",
     "company_name": "TUM Blockchain Club",
-    "title": "TUM Blockchain & AI Hackathon 2026 — Oct 30–31, 2026",
+    "title": "TUM Blockchain & AI Hackathon 2026 \u2014 Oct 30\u201331, 2026",
     "url": "https://hackathon.tum-blockchain.com/",
     "locations": [
       "Munich, Germany"
     ],
     "format": "In-Person",
-    "prize": "€4,000+ in prizes",
+    "prize": "\u20ac4,000+ in prizes",
     "state": "closed",
     "active": false,
     "is_visible": true,
@@ -4298,12 +5258,31 @@
     "startDate": "2026-10-30",
     "endDate": "2026-10-31",
     "date_closed": "2026-10-30",
-    "archive_note": "Auto-archived 2026-10-30 — deadline passed 2026-10-29"
+    "archive_note": "Auto-archived 2026-10-30 \u2014 deadline passed 2026-10-29"
+  },
+  {
+    "id": "23ed1de4-bed6-4be5-911d-413c186e8d57",
+    "company_name": "Twilio",
+    "title": "Twilio Voice AI Hackathon",
+    "url": "https://twilio.devpost.com/",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "$30,000",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797181583,
+    "date_updated": 1797182160,
+    "source": "akeight",
+    "startDate": "2026-12-01",
+    "endDate": "2027-01-25"
   },
   {
     "id": "c56d5457-0035-4d3b-82cb-d5d3d01234b3",
     "company_name": "U.S. House of Representatives",
-    "title": "Congressional App Challenge 2026 — Submissions Due Oct 26, 2026 (Middle & High School Coding Competition)",
+    "title": "Congressional App Challenge 2026 \u2014 Submissions Due Oct 26, 2026 (Middle & High School Coding Competition)",
     "url": "https://www.congressionalappchallenge.us/",
     "locations": [
       "Online"
@@ -4319,12 +5298,12 @@
     "deadline": "2026-10-26",
     "endDate": "2026-10-26",
     "date_closed": "2026-10-27",
-    "archive_note": "Auto-archived 2026-10-27 — deadline passed 2026-10-26"
+    "archive_note": "Auto-archived 2026-10-27 \u2014 deadline passed 2026-10-26"
   },
   {
     "id": "f24a6927-f19d-462f-b78f-add1f892010f",
     "company_name": "UCLA",
-    "title": "LA Hacks 2027 — Apr 16–18, 2027",
+    "title": "LA Hacks 2027 \u2014 Apr 16\u201318, 2027",
     "url": "https://lahacks.com/",
     "locations": [
       "Los Angeles, CA"
@@ -4343,7 +5322,7 @@
   {
     "id": "b703a6ab-c107-4bab-808f-076e0ec65afa",
     "company_name": "UCLA",
-    "title": "LA Hacks AI Hackathon 2026 — Oct 17–18, 2026",
+    "title": "LA Hacks AI Hackathon 2026 \u2014 Oct 17\u201318, 2026",
     "url": "https://ai.lahacks.com/",
     "locations": [
       "Los Angeles, CA"
@@ -4360,12 +5339,12 @@
     "startDate": "2026-10-17",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
   },
   {
     "id": "82a4e957-ddf5-479a-bcda-24c0146a3e21",
     "company_name": "UGAHacks",
-    "title": "UGAHacks 12 — Feb 5–7, 2027",
+    "title": "UGAHacks 12 \u2014 Feb 5\u20137, 2027",
     "url": "https://ugahacks.com",
     "locations": [
       "Athens, GA"
@@ -4384,7 +5363,7 @@
   {
     "id": "bcea64f3-77d3-4b65-b61e-5f1714b428ac",
     "company_name": "UiPath",
-    "title": "UiPath AgentHack — May 15 – Jun 29, 2026",
+    "title": "UiPath AgentHack \u2014 May 15 \u2013 Jun 29, 2026",
     "url": "https://uipath-agenthack.devpost.com/",
     "locations": [
       "Online"
@@ -4404,7 +5383,7 @@
   {
     "id": "b2c0f34a-5642-4b46-80dd-d68d63ac3fed",
     "company_name": "UMass Amherst",
-    "title": "HackUMass XIV — Nov 13–15, 2026 (36-Hour Student Hackathon)",
+    "title": "HackUMass XIV \u2014 Nov 13\u201315, 2026 (36-Hour Student Hackathon)",
     "url": "https://www.hackumass.com/",
     "locations": [
       "Amherst, MA"
@@ -4420,12 +5399,12 @@
     "startDate": "2026-11-13",
     "endDate": "2026-11-15",
     "date_closed": "2026-11-16",
-    "archive_note": "Auto-archived 2026-11-16 — event ended 2026-11-15"
+    "archive_note": "Auto-archived 2026-11-16 \u2014 event ended 2026-11-15"
   },
   {
     "id": "90b02a2c-141e-4feb-be63-73c7a4799c81",
     "company_name": "UniCS, University of Manchester",
-    "title": "GreatUniHack 2026 — Nov 7–8, 2026 (Student Hackathon)",
+    "title": "GreatUniHack 2026 \u2014 Nov 7\u20138, 2026 (Student Hackathon)",
     "url": "https://greatunihack.com/",
     "locations": [
       "Manchester, UK"
@@ -4442,12 +5421,12 @@
     "endDate": "2026-11-08",
     "deadline": "2026-10-16",
     "date_closed": "2026-10-17",
-    "archive_note": "Auto-archived 2026-10-17 — deadline passed 2026-10-16"
+    "archive_note": "Auto-archived 2026-10-17 \u2014 deadline passed 2026-10-16"
   },
   {
     "id": "d96f83cf-8a49-4048-84d0-db0a799c9d38",
     "company_name": "University of Central Florida",
-    "title": "Knight Hacks IX — Oct 9–11, 2026",
+    "title": "Knight Hacks IX \u2014 Oct 9\u201311, 2026",
     "url": "https://2026.knighthacks.org/",
     "locations": [
       "Orlando, FL"
@@ -4463,12 +5442,12 @@
     "startDate": "2026-10-09",
     "endDate": "2026-10-11",
     "date_closed": "2026-10-12",
-    "archive_note": "Auto-archived 2026-10-12 — event ended 2026-10-11"
+    "archive_note": "Auto-archived 2026-10-12 \u2014 event ended 2026-10-11"
   },
   {
     "id": "7f75e9de-a8df-48e8-a879-19720e15c247",
     "company_name": "University of Cincinnati",
-    "title": "RevolutionUC 2027 — Feb 27–28, 2027",
+    "title": "RevolutionUC 2027 \u2014 Feb 27\u201328, 2027",
     "url": "https://www.revolutionuc.com/",
     "locations": [
       "Cincinnati, OH"
@@ -4487,7 +5466,7 @@
   {
     "id": "40ee7b16-9a9e-49c2-8a6b-0ce296f72a8c",
     "company_name": "University of Delaware (HenHacks)",
-    "title": "HenHacks 2027 — Mar 6–7, 2027",
+    "title": "HenHacks 2027 \u2014 Mar 6\u20137, 2027",
     "url": "https://www.henhackshackathon.com/",
     "locations": [
       "Newark, DE"
@@ -4506,7 +5485,7 @@
   {
     "id": "6226d584-da74-4dae-9f39-53ddfbfbdece",
     "company_name": "University of Florida",
-    "title": "Gator Quant Hacks 2026 — Oct 2–4, 2026 (Quant Finance Hackathon)",
+    "title": "Gator Quant Hacks 2026 \u2014 Oct 2\u20134, 2026 (Quant Finance Hackathon)",
     "url": "https://www.gqhacks.com",
     "locations": [
       "Gainesville, FL"
@@ -4522,12 +5501,12 @@
     "startDate": "2026-10-02",
     "endDate": "2026-10-04",
     "date_closed": "2026-10-05",
-    "archive_note": "Auto-archived 2026-10-05 — event ended 2026-10-04"
+    "archive_note": "Auto-archived 2026-10-05 \u2014 event ended 2026-10-04"
   },
   {
     "id": "24efdceb-cb4a-47e9-bda9-58328e7a743c",
     "company_name": "University of Maryland",
-    "title": "Bitcamp 2027 — Mar 26–28, 2027",
+    "title": "Bitcamp 2027 \u2014 Mar 26\u201328, 2027",
     "url": "https://bit.camp/",
     "locations": [
       "College Park, MD"
@@ -4546,7 +5525,7 @@
   {
     "id": "0406934a-635d-48dc-8718-afcb9d184948",
     "company_name": "University of Maryland",
-    "title": "Technica 2026 — Oct 17–18, 2026 (Hybrid Student Hackathon)",
+    "title": "Technica 2026 \u2014 Oct 17\u201318, 2026 (Hybrid Student Hackathon)",
     "url": "https://gotechnica.org/",
     "locations": [
       "College Park, MD",
@@ -4563,7 +5542,7 @@
     "startDate": "2026-10-17",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-19",
-    "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+    "archive_note": "Auto-archived 2026-10-19 \u2014 event ended 2026-10-18"
   },
   {
     "id": "651caba5-0669-4d1d-843b-e7892d0d4207",
@@ -4586,12 +5565,12 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-04",
     "date_closed": "2026-09-13",
-    "archive_note": "Auto-archived 2026-09-13 — deadline passed 2026-09-12"
+    "archive_note": "Auto-archived 2026-09-13 \u2014 deadline passed 2026-09-12"
   },
   {
     "id": "4dcf8a02-80eb-4943-a22c-5ee51e7660d1",
     "company_name": "University of Michigan Dearborn",
-    "title": "Hack Dearborn 2026 — Oct 3–4, 2026",
+    "title": "Hack Dearborn 2026 \u2014 Oct 3\u20134, 2026",
     "url": "https://hackdearborn.org/",
     "locations": [
       "Dearborn, MI"
@@ -4607,12 +5586,12 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-04",
     "date_closed": "2026-10-05",
-    "archive_note": "Auto-archived 2026-10-05 — event ended 2026-10-04"
+    "archive_note": "Auto-archived 2026-10-05 \u2014 event ended 2026-10-04"
   },
   {
     "id": "46447570-df01-4514-b835-f95bdffbca74",
     "company_name": "University of Missouri (TigerHacks)",
-    "title": "TigerHacks 2026 — Sep 25–27, 2026",
+    "title": "TigerHacks 2026 \u2014 Sep 25\u201327, 2026",
     "url": "https://tigerhacks.dev/",
     "locations": [
       "Columbia, MO"
@@ -4629,12 +5608,31 @@
     "startDate": "2026-09-25",
     "endDate": "2026-09-27",
     "date_closed": "2026-09-26",
-    "archive_note": "Auto-archived 2026-09-26 — deadline passed 2026-09-25"
+    "archive_note": "Auto-archived 2026-09-26 \u2014 deadline passed 2026-09-25"
+  },
+  {
+    "id": "8f23b6a1-5c90-4d72-b481-ea603f29c715",
+    "company_name": "University of Nevada, Las Vegas",
+    "title": "RebelHacks 2027 (University Student Hackathon)",
+    "url": "https://rebelhacks.com/",
+    "locations": [
+      "Las Vegas, NV"
+    ],
+    "format": "In-Person",
+    "prize": "$5,000+ cash",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "startDate": "2027-02-20",
+    "endDate": "2027-02-21",
+    "date_posted": 1797120000,
+    "date_updated": 1797120000,
+    "source": "akeight"
   },
   {
     "id": "41bb84b2-9e98-4196-a210-56d52260b53c",
     "company_name": "University of Nottingham HackSoc",
-    "title": "HackNotts '26 — Oct 24–25, 2026 (Student Hackathon)",
+    "title": "HackNotts '26 \u2014 Oct 24\u201325, 2026 (Student Hackathon)",
     "url": "https://hacknotts.com/",
     "locations": [
       "Nottingham, UK"
@@ -4650,12 +5648,12 @@
     "startDate": "2026-10-24",
     "endDate": "2026-10-25",
     "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
   },
   {
     "id": "d8eada21-a462-4b59-8fbf-6391e778cb42",
     "company_name": "University of Pennsylvania",
-    "title": "PennApps XXVII — Feb 5–7, 2027",
+    "title": "PennApps XXVII \u2014 Feb 5\u20137, 2027",
     "url": "https://pennapps.com/",
     "locations": [
       "Philadelphia, PA"
@@ -4691,12 +5689,12 @@
     "startDate": "2026-09-19",
     "endDate": "2026-09-20",
     "date_closed": "2026-09-21",
-    "archive_note": "Auto-archived 2026-09-21 — event ended 2026-09-20"
+    "archive_note": "Auto-archived 2026-09-21 \u2014 event ended 2026-09-20"
   },
   {
     "id": "80a97e38-1adf-4fc1-9781-59cfa558f330",
     "company_name": "University of Toronto",
-    "title": "UofTHacks 14 — Jan 15–17, 2027",
+    "title": "UofTHacks 14 \u2014 Jan 15\u201317, 2027",
     "url": "https://uofthacks.com/",
     "locations": [
       "Toronto, ON"
@@ -4716,7 +5714,7 @@
   {
     "id": "206fb171-68a4-4c5d-b888-4c9b8545e669",
     "company_name": "University of Waterloo",
-    "title": "Hack the North — Sept 18–20, 2026",
+    "title": "Hack the North \u2014 Sept 18\u201320, 2026",
     "url": "https://hackthenorth.com",
     "locations": [
       "Toronto, ON"
@@ -4736,7 +5734,7 @@
   {
     "id": "2761adc8-0b67-4311-9e59-b0e40c2b527b",
     "company_name": "University of Wisconsin-Green Bay",
-    "title": "HackGB 2026 — Oct 17–18, 2026",
+    "title": "HackGB 2026 \u2014 Oct 17\u201318, 2026",
     "url": "https://hackgb.com",
     "locations": [
       "Green Bay, WI"
@@ -4753,12 +5751,12 @@
     "startDate": "2026-10-17",
     "endDate": "2026-10-18",
     "date_closed": "2026-10-05",
-    "archive_note": "Auto-archived 2026-10-05 — deadline passed 2026-10-04"
+    "archive_note": "Auto-archived 2026-10-05 \u2014 deadline passed 2026-10-04"
   },
   {
     "id": "18e6fb02-d0df-4a0e-9b45-574b9db6f6ea",
-    "company_name": "University of Wisconsin–Madison (MadHacks)",
-    "title": "MadHacks 2026 — Nov 14–15, 2026",
+    "company_name": "University of Wisconsin\u2013Madison (MadHacks)",
+    "title": "MadHacks 2026 \u2014 Nov 14\u201315, 2026",
     "url": "https://www.madhacks.io",
     "locations": [
       "Madison, WI"
@@ -4774,12 +5772,12 @@
     "startDate": "2026-11-14",
     "endDate": "2026-11-15",
     "date_closed": "2026-11-16",
-    "archive_note": "Auto-archived 2026-11-16 — event ended 2026-11-15"
+    "archive_note": "Auto-archived 2026-11-16 \u2014 event ended 2026-11-15"
   },
   {
     "id": "fea0021e-f90f-4a44-a627-1052625cd81e",
     "company_name": "uOttaHack",
-    "title": "uOttaHack 9 — Jan 15–17, 2027",
+    "title": "uOttaHack 9 \u2014 Jan 15\u201317, 2027",
     "url": "https://2027.uottahack.ca",
     "locations": [
       "Ottawa, ON"
@@ -4797,9 +5795,28 @@
     "endDate": "2027-01-17"
   },
   {
+    "id": "2a4c7519-e063-4b82-9f17-63d8a20ce451",
+    "company_name": "Utah State University",
+    "title": "HackUSU 2027",
+    "url": "https://huntsman.usu.edu/hackusu/",
+    "locations": [
+      "Logan, UT"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "opens_soon",
+    "active": true,
+    "is_visible": true,
+    "startDate": "2027-02-19",
+    "endDate": "2027-02-20",
+    "date_posted": 1797120000,
+    "date_updated": 1797120000,
+    "source": "akeight"
+  },
+  {
     "id": "90d2f3ed-88f9-4d89-bfc9-213cf4f5a6d0",
     "company_name": "UTSA ACM",
-    "title": "RowdyHacks XII: Hack & Heist — Oct 3–4, 2026 (Student Hackathon)",
+    "title": "RowdyHacks XII: Hack & Heist \u2014 Oct 3\u20134, 2026 (Student Hackathon)",
     "url": "https://rowdyhacks.org",
     "locations": [
       "San Antonio, TX"
@@ -4816,12 +5833,12 @@
     "startDate": "2026-10-03",
     "endDate": "2026-10-04",
     "date_closed": "2026-10-03",
-    "archive_note": "Auto-archived 2026-10-03 — deadline passed 2026-10-02"
+    "archive_note": "Auto-archived 2026-10-03 \u2014 deadline passed 2026-10-02"
   },
   {
     "id": "6b363f65-cd6a-47e3-8d2d-031776f25933",
     "company_name": "Virginia Tech",
-    "title": "VTHacks Code for the Cup — Fall 2026",
+    "title": "VTHacks Code for the Cup \u2014 Fall 2026",
     "url": "https://vthacks.com/",
     "locations": [
       "Blacksburg, VA"
@@ -4837,12 +5854,12 @@
     "startDate": "2026-09-18",
     "endDate": "2026-09-20",
     "date_closed": "2026-09-21",
-    "archive_note": "Auto-archived 2026-09-21 — event ended 2026-09-20"
+    "archive_note": "Auto-archived 2026-09-21 \u2014 event ended 2026-09-20"
   },
   {
     "id": "195a3430-a59f-40f3-982b-97bb2ea5250f",
     "company_name": "Vultr / lablab.ai",
-    "title": "Vultr: Agent Rush Hackathon — Nov 3–8, 2026",
+    "title": "Vultr: Agent Rush Hackathon \u2014 Nov 3\u20138, 2026",
     "url": "https://lablab.ai/ai-hackathons/vultr-hackathon",
     "locations": [
       "Salt Lake City, UT",
@@ -4860,12 +5877,12 @@
     "startDate": "2026-11-03",
     "endDate": "2026-11-08",
     "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — deadline passed 2026-11-08"
+    "archive_note": "Auto-archived 2026-11-09 \u2014 deadline passed 2026-11-08"
   },
   {
     "id": "1958c8da-bc43-4b43-bdf8-b14d90084cba",
     "company_name": "WeAreDevelopers / BAND",
-    "title": "WeAreDevelopers x BAND: Dark Factory Hackathon — Sep 26 – Oct 5, 2026",
+    "title": "WeAreDevelopers x BAND: Dark Factory Hackathon \u2014 Sep 26 \u2013 Oct 5, 2026",
     "url": "https://lablab.ai/ai-hackathons/wearedevelopers-hackathon",
     "locations": [
       "Online"
@@ -4882,554 +5899,26 @@
     "startDate": "2026-09-26",
     "endDate": "2026-10-05",
     "date_closed": "2026-10-06",
-    "archive_note": "Auto-archived 2026-10-06 — deadline passed 2026-10-05"
+    "archive_note": "Auto-archived 2026-10-06 \u2014 deadline passed 2026-10-05"
   },
   {
-    "id": "9d4ebcaa-e7f0-4734-8c7f-2c8ef79e48a6",
-    "company_name": "Western University",
-    "title": "Hack Western 13 — Nov 20–22, 2026 (Student Hackathon)",
-    "url": "https://www.hackwestern.com/",
+    "id": "9d5c2f83-a147-4e60-b729-3f8a16c52d04",
+    "company_name": "Weber State University",
+    "title": "Weber State AI Hackathon 2027",
+    "url": "https://hackathon.weber.edu/",
     "locations": [
-      "London, ON"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "closed",
-    "active": false,
-    "is_visible": true,
-    "date_posted": 1788359947,
-    "date_updated": 1797181800,
-    "source": "organizer-site",
-    "startDate": "2026-11-20",
-    "endDate": "2026-11-22",
-    "date_closed": "2026-11-23",
-    "archive_note": "Auto-archived 2026-11-23 — event ended 2026-11-22"
-  },
-  {
-    "id": "7abb3da9-14e0-445f-9170-4322a2943a25",
-    "company_name": "William & Mary",
-    "title": "&Hacks XII — Sep 26–27, 2026 (Student Hackathon)",
-    "url": "https://andhacks.cs.wm.edu/",
-    "locations": [
-      "Williamsburg, VA"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "closed",
-    "active": false,
-    "is_visible": true,
-    "date_posted": 1788332772,
-    "date_updated": 1797181800,
-    "source": "mlh",
-    "startDate": "2026-09-26",
-    "endDate": "2026-09-27",
-    "date_closed": "2026-09-28",
-    "archive_note": "Auto-archived 2026-09-28 — event ended 2026-09-27"
-  },
-  {
-    "id": "1b0b2e8f-8920-469e-978a-f34286dfcc56",
-    "company_name": "XPRIZE",
-    "title": "Build with Gemini XPRIZE — May 19 – Aug 17, 2026",
-    "url": "https://xprize.devpost.com/",
-    "locations": [
-      "Online"
-    ],
-    "format": "Virtual",
-    "prize": "$2,000,000",
-    "state": "closed",
-    "active": false,
-    "is_visible": true,
-    "date_posted": 1782561600,
-    "date_updated": 1797181820,
-    "source": "devpost",
-    "deadline": "2026-08-17",
-    "date_closed": "2026-08-18",
-    "archive_note": "Auto-archived 2026-08-18 — deadline passed 2026-08-17",
-    "startDate": "2026-05-19",
-    "endDate": "2026-08-17"
-  },
-  {
-    "id": "5147c923-0c5b-44e5-9fe3-cfdf7986bc00",
-    "company_name": "XRPL Commons",
-    "title": "XRP Ledger Hackathon NYC 2026 — Oct 24–25, 2026 (36-Hour Hackathon; Approval Required)",
-    "url": "https://luma.com/xrpl-hackathon-nyc",
-    "locations": [
-      "New York, NY"
-    ],
-    "format": "In-Person",
-    "prize": "$40,000+",
-    "state": "closed",
-    "active": false,
-    "is_visible": true,
-    "date_posted": 1788359947,
-    "date_updated": 1797181800,
-    "source": "luma",
-    "startDate": "2026-10-24",
-    "endDate": "2026-10-25",
-    "date_closed": "2026-10-26",
-    "archive_note": "Auto-archived 2026-10-26 — event ended 2026-10-25"
-  },
-  {
-    "id": "562eddfa-76aa-4d36-8805-0e9070d9d00a",
-    "company_name": "YHack",
-    "title": "YHack 2027 — Mar 26–28, 2027",
-    "url": "https://www.yhack.org/",
-    "locations": [
-      "New Haven, CT"
-    ],
-    "format": "In-Person",
-    "prize": "$100K in prizes",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797112499,
-    "date_updated": 1797181800,
-    "source": "akeight",
-    "startDate": "2027-03-26",
-    "endDate": "2027-03-28"
-  },
-  {
-    "id": "8686c981-cc2d-46ea-ae8b-785b1a5b6029",
-    "company_name": "York College of Pennsylvania",
-    "title": "YCP Hacks 2026 — Nov 6–8, 2026",
-    "url": "https://ycphacks.io",
-    "locations": [
-      "York, PA"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "closed",
-    "active": false,
-    "is_visible": true,
-    "date_posted": 1790290336,
-    "date_updated": 1794266264,
-    "source": "mlh",
-    "startDate": "2026-11-06",
-    "endDate": "2026-11-08",
-    "date_closed": "2026-11-09",
-    "archive_note": "Auto-archived 2026-11-09 — event ended 2026-11-08"
-  },
-  {
-    "id": "b7ca4a17-36a5-4a37-86ba-15e02c9437cd",
-    "company_name": "{Tech: Europe} / Google DeepMind",
-    "title": "{Tech: Europe} Agentic AI Hack Zürich 2026 — Oct 10, 2026",
-    "url": "https://luma.com/zrh-hack",
-    "locations": [
-      "Zürich, Switzerland"
-    ],
-    "format": "In-Person",
-    "prize": "Prizes and credits (amount TBA)",
-    "state": "closed",
-    "active": false,
-    "is_visible": true,
-    "date_posted": 1790290336,
-    "date_updated": 1791744007,
-    "source": "luma",
-    "startDate": "2026-10-10",
-    "endDate": "2026-10-10",
-    "date_closed": "2026-10-11",
-    "archive_note": "Auto-archived 2026-10-11 — event ended 2026-10-10"
-  },
-  {
-    "id": "05fe7819-bffe-4352-9973-215c5257c19b",
-    "company_name": "{Tech: Europe} / Google DeepMind / Norrsken",
-    "title": "{Tech: Europe} Agentic AI Hack Stockholm 2026 — Oct 3, 2026",
-    "url": "https://luma.com/sth-hack",
-    "locations": [
-      "Stockholm, Sweden"
-    ],
-    "format": "In-Person",
-    "prize": "Prizes and credits (amount TBA)",
-    "state": "closed",
-    "active": false,
-    "is_visible": true,
-    "date_posted": 1790290336,
-    "date_updated": 1791136844,
-    "source": "luma",
-    "startDate": "2026-10-03",
-    "endDate": "2026-10-03",
-    "date_closed": "2026-10-04",
-    "archive_note": "Auto-archived 2026-10-04 — event ended 2026-10-03"
-  },
-  {
-    "id": "86926efe-93b1-446e-b98f-dfe7e6ff5969",
-    "company_name": "Hack Canada",
-    "title": "Hack Canada 2027",
-    "url": "https://hackcanada.org/",
-    "locations": [
-      "Toronto, ON"
+      "Ogden, UT"
     ],
     "format": "In-Person",
     "prize": "TBA",
     "state": "opens_soon",
     "active": true,
     "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-08",
-    "endDate": "2027-01-10"
-  },
-  {
-    "id": "dfd7c782-6bdf-4841-83f7-1f4c3658cf20",
-    "company_name": "SheHacks+",
-    "title": "SheHacks+ 11",
-    "url": "https://www.shehacks.ca/",
-    "locations": [
-      "London, ON"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-08",
-    "endDate": "2027-01-10"
-  },
-  {
-    "id": "93a00588-ea0c-4548-b777-3bdeca481d5e",
-    "company_name": "SB Hacks",
-    "title": "SB Hacks XIII",
-    "url": "https://sbhacks.com/",
-    "locations": [
-      "Isla Vista, CA"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-09",
-    "endDate": "2027-01-10"
-  },
-  {
-    "id": "a23b5e01-7606-4069-ac6d-7f306b54bf9e",
-    "company_name": "Techacks",
-    "title": "Techacks 5.0",
-    "url": "https://techacks.tech/",
-    "locations": [
-      "Rajpura, India"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-15",
-    "endDate": "2027-01-16"
-  },
-  {
-    "id": "b5c2b485-326e-4b00-ae63-94dad8140e08",
-    "company_name": "DataHacks",
-    "title": "DataHacks 2027",
-    "url": "https://datahacks.ds3ucsd.com/",
-    "locations": [
-      "La Jolla, CA"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-16",
-    "endDate": "2027-01-17"
-  },
-  {
-    "id": "15e6a923-6657-4c64-bd22-7469c13e0d7d",
-    "company_name": "McHacks",
-    "title": "McHacks 14",
-    "url": "https://mchacks.ca/",
-    "locations": [
-      "Montreal, QC"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-16",
-    "endDate": "2027-01-17"
-  },
-  {
-    "id": "c46647d7-ab4b-4cab-9993-a1bbe4bf6032",
-    "company_name": "QWER Hacks",
-    "title": "QWER Hacks 2027",
-    "url": "https://www.qwerhacks.com/",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-16",
-    "endDate": "2027-01-17"
-  },
-  {
-    "id": "4a35c49c-3fc8-4828-9cd2-59595801c2a0",
-    "company_name": "HackBI",
-    "title": "HackBI X",
-    "url": "https://hackbi.org/",
-    "locations": [
-      "Alexandria, VA"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-16",
-    "endDate": "2027-01-17"
-  },
-  {
-    "id": "fbcfe42c-69c6-4ca9-9fd9-5fa94628ff73",
-    "company_name": "TechNova",
-    "title": "TechNova 2027",
-    "url": "https://itstechnova.org/",
-    "locations": [
-      "Waterloo, ON"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-22",
-    "endDate": "2027-01-24"
-  },
-  {
-    "id": "dc5b0035-4842-469e-9a53-d9bf311d2903",
-    "company_name": "QHacks",
-    "title": "QHacks 2027",
-    "url": "https://qhacks.io/",
-    "locations": [
-      "Kingston, ON"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-29",
-    "endDate": "2027-01-31"
-  },
-  {
-    "id": "4f4de219-4083-4e30-85e0-b52fe3d6e6c5",
-    "company_name": "HackHive",
-    "title": "HackHive 2027",
-    "url": "https://www.hackhive.ca/",
-    "locations": [
-      "Oshawa, ON"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-29",
-    "endDate": "2027-01-31"
-  },
-  {
-    "id": "cd5d471b-414e-431c-b8c0-75f7c9f30b28",
-    "company_name": "Makeathon",
-    "title": "Makeathon 9.0",
-    "url": "https://makeathon9.mlsctiet.com/",
-    "locations": [
-      "Patiala, India"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-30",
-    "endDate": "2027-01-31"
-  },
-  {
-    "id": "948ff92f-82bd-461e-ab5b-0fb335ad9ca6",
-    "company_name": "TAMUhack",
-    "title": "TAMUhack 2027",
-    "url": "https://th27.tamuhack.org/",
-    "locations": [
-      "College Station, TX"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-30",
-    "endDate": "2027-01-31"
-  },
-  {
-    "id": "efc1bba2-e993-4c3c-afed-84f6b8fdf1bf",
-    "company_name": "HackBU",
-    "title": "HackBU 2027",
-    "url": "https://hackbu.org/",
-    "locations": [
-      "Vestal, NY"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-30",
-    "endDate": "2027-01-31"
-  },
-  {
-    "id": "81fc2bc6-e573-4b0c-a2fe-ca2f94b9940b",
-    "company_name": "LeedsHack",
-    "title": "LeedsHack 2027",
-    "url": "https://leedshack.com/",
-    "locations": [
-      "Leeds, UK"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-30",
-    "endDate": "2027-01-31"
-  },
-  {
-    "id": "10c367c4-dbfe-473f-8e64-3f638e7843de",
-    "company_name": "Code for Change",
-    "title": "Code for Change 2027",
-    "url": "https://code-4-change.com/",
-    "locations": [
-      "Gainesville, FL"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-30",
-    "endDate": "2027-01-31"
-  },
-  {
-    "id": "0a1f4789-4c3a-4ea1-bacf-e274fcb59cb6",
-    "company_name": "BeachHack",
-    "title": "BeachHack Season 8",
-    "url": "https://www.beachhack.in/",
-    "locations": [
-      "Thrissur, India"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-02-05",
-    "endDate": "2027-02-07"
-  },
-  {
-    "id": "7babc3de-f7c2-4f34-a673-bd2cf53efccc",
-    "company_name": "WiCHacks",
-    "title": "WiCHacks 2027",
-    "url": "https://wichacks.io/",
-    "locations": [
-      "Rochester, NY"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-02-27",
-    "endDate": "2027-02-28"
-  },
-  {
-    "id": "13078e8c-eace-4233-b24d-8bb5efb79258",
-    "company_name": "MariHacks",
-    "title": "MariHacks 2027",
-    "url": "https://marihacks.com/",
-    "locations": [
-      "Montreal, QC"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-04-09",
-    "endDate": "2027-04-10"
-  },
-  {
-    "id": "b5f36d98-f6f4-4c9d-80db-63b83f289645",
-    "company_name": "HackKU",
-    "title": "HackKU27",
-    "url": "https://hackku.org/",
-    "locations": [
-      "Lawrence, KS"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-04-09",
-    "endDate": "2027-04-11"
+    "startDate": "2027-03-20",
+    "endDate": "2027-03-20",
+    "date_posted": 1797120000,
+    "date_updated": 1797120000,
+    "source": "akeight"
   },
   {
     "id": "23fceb04-6747-489c-ae96-dc55a1b401f1",
@@ -5451,145 +5940,92 @@
     "endDate": "2027-04-11"
   },
   {
-    "id": "790ce7d0-7600-4942-892c-0e7bab9411c3",
-    "company_name": "Northwestern University",
-    "title": "WildHacks 2027",
-    "url": "https://www.wildhacks.net/",
+    "id": "9d4ebcaa-e7f0-4734-8c7f-2c8ef79e48a6",
+    "company_name": "Western University",
+    "title": "Hack Western 13 \u2014 Nov 20\u201322, 2026 (Student Hackathon)",
+    "url": "https://www.hackwestern.com/",
     "locations": [
-      "Evanston, IL"
+      "London, ON"
     ],
     "format": "In-Person",
     "prize": "TBA",
-    "state": "open",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797183000,
-    "source": "akeight",
-    "startDate": "2027-01-16",
-    "endDate": "2027-01-16",
-    "deadline": "2027-01-03"
+    "date_posted": 1788359947,
+    "date_updated": 1797181800,
+    "source": "organizer-site",
+    "startDate": "2026-11-20",
+    "endDate": "2026-11-22",
+    "date_closed": "2026-11-23",
+    "archive_note": "Auto-archived 2026-11-23 \u2014 event ended 2026-11-22"
   },
   {
-    "id": "0a587961-8288-4239-bcb3-68248547ad36",
-    "company_name": "Major League Hacking",
-    "title": "Global Hack Week: Agents — Feb 5–11, 2027",
-    "url": "https://ghw.mlh.com/events/agents",
+    "id": "7babc3de-f7c2-4f34-a673-bd2cf53efccc",
+    "company_name": "WiCHacks",
+    "title": "WiCHacks 2027",
+    "url": "https://wichacks.io/",
     "locations": [
-      "Online"
+      "Rochester, NY"
     ],
-    "format": "Virtual",
+    "format": "In-Person",
     "prize": "TBA",
-    "state": "open",
+    "state": "opens_soon",
     "active": true,
     "is_visible": true,
     "date_posted": 1797181583,
     "date_updated": 1797182160,
     "source": "akeight",
-    "startDate": "2027-02-05",
-    "endDate": "2027-02-11"
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-28"
   },
   {
-    "id": "514a6d95-6f39-4e8a-9360-a6b4c2c77e8a",
-    "company_name": "QNX",
-    "title": "QNX Global Hackathon",
-    "url": "https://qnx.devpost.com/",
+    "id": "7abb3da9-14e0-445f-9170-4322a2943a25",
+    "company_name": "William & Mary",
+    "title": "&Hacks XII \u2014 Sep 26\u201327, 2026 (Student Hackathon)",
+    "url": "https://andhacks.cs.wm.edu/",
+    "locations": [
+      "Williamsburg, VA"
+    ],
+    "format": "In-Person",
+    "prize": "TBA",
+    "state": "closed",
+    "active": false,
+    "is_visible": true,
+    "date_posted": 1788332772,
+    "date_updated": 1797181800,
+    "source": "mlh",
+    "startDate": "2026-09-26",
+    "endDate": "2026-09-27",
+    "date_closed": "2026-09-28",
+    "archive_note": "Auto-archived 2026-09-28 \u2014 event ended 2026-09-27"
+  },
+  {
+    "id": "1b0b2e8f-8920-469e-978a-f34286dfcc56",
+    "company_name": "XPRIZE",
+    "title": "Build with Gemini XPRIZE \u2014 May 19 \u2013 Aug 17, 2026",
+    "url": "https://xprize.devpost.com/",
     "locations": [
       "Online"
     ],
     "format": "Virtual",
-    "prize": "$50,000",
-    "state": "open",
-    "active": true,
+    "prize": "$2,000,000",
+    "state": "closed",
+    "active": false,
     "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2026-11-02",
-    "endDate": "2026-12-15",
-    "deadline": "2026-12-15"
-  },
-  {
-    "id": "a1f095e5-ffb8-4613-a7af-fa8baa61ff4e",
-    "company_name": "Atlassian",
-    "title": "Codegeist 2026",
-    "url": "https://codegeist2026.devpost.com/",
-    "locations": [
-      "Online"
-    ],
-    "format": "Virtual",
-    "prize": "$120,000",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2026-10-27",
-    "endDate": "2026-12-22"
-  },
-  {
-    "id": "95c71a46-5a83-4bc1-9ca8-8e11c6e5eb4b",
-    "company_name": "Cognizant",
-    "title": "Open Agentic Web Challenge",
-    "url": "https://cognizant-agenticweb.devpost.com/",
-    "locations": [
-      "Online"
-    ],
-    "format": "Virtual",
-    "prize": "$10,000",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2026-11-11",
-    "endDate": "2027-01-11"
-  },
-  {
-    "id": "1979d621-b379-48eb-b4ce-7269cfc0bed8",
-    "company_name": "Cloud9 × JetBrains",
-    "title": "Sky’s the Limit Hackathon 2026",
-    "url": "https://cloud9.devpost.com/",
-    "locations": [
-      "Online"
-    ],
-    "format": "Virtual",
-    "prize": "$25,000",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2026-11-17",
-    "endDate": "2027-01-12",
-    "deadline": "2027-01-12"
-  },
-  {
-    "id": "23ed1de4-bed6-4be5-911d-413c186e8d57",
-    "company_name": "Twilio",
-    "title": "Twilio Voice AI Hackathon",
-    "url": "https://twilio.devpost.com/",
-    "locations": [
-      "Online"
-    ],
-    "format": "Virtual",
-    "prize": "$30,000",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797181583,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2026-12-01",
-    "endDate": "2027-01-25"
+    "date_posted": 1782561600,
+    "date_updated": 1797181820,
+    "source": "devpost",
+    "deadline": "2026-08-17",
+    "date_closed": "2026-08-18",
+    "archive_note": "Auto-archived 2026-08-18 \u2014 deadline passed 2026-08-17",
+    "startDate": "2026-05-19",
+    "endDate": "2026-08-17"
   },
   {
     "id": "ae72b309-54be-45d5-bf39-8c04d57a2564",
     "company_name": "XR Bootcamp",
-    "title": "Build with AI – PICO Space Program — Nov 18, 2026 – Feb 1, 2027",
+    "title": "Build with AI \u2013 PICO Space Program \u2014 Nov 18, 2026 \u2013 Feb 1, 2027",
     "url": "https://pico-space-program.devpost.com/",
     "locations": [
       "Online"
@@ -5607,355 +6043,74 @@
     "deadline": "2027-02-01"
   },
   {
-    "id": "6ab47092-5686-4062-8e6f-08e1c8e12210",
-    "company_name": "HackConcordia",
-    "title": "ConUHacks XI",
-    "url": "https://www.conuhacks.io/",
+    "id": "5147c923-0c5b-44e5-9fe3-cfdf7986bc00",
+    "company_name": "XRPL Commons",
+    "title": "XRP Ledger Hackathon NYC 2026 \u2014 Oct 24\u201325, 2026 (36-Hour Hackathon; Approval Required)",
+    "url": "https://luma.com/xrpl-hackathon-nyc",
     "locations": [
-      "Montreal, QC"
+      "New York, NY"
     ],
     "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
+    "prize": "$40,000+",
+    "state": "closed",
+    "active": false,
     "is_visible": true,
-    "date_posted": 1797182160,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-02-06",
-    "endDate": "2027-02-07"
+    "date_posted": 1788359947,
+    "date_updated": 1797181800,
+    "source": "luma",
+    "startDate": "2026-10-24",
+    "endDate": "2026-10-25",
+    "date_closed": "2026-10-26",
+    "archive_note": "Auto-archived 2026-10-26 \u2014 event ended 2026-10-25"
   },
   {
-    "id": "8e7ad132-f3e7-4698-ac89-adda7d4141a2",
-    "company_name": "Mac-a-Thon",
-    "title": "Mac-a-Thon",
-    "url": "https://macathon.com/",
+    "id": "562eddfa-76aa-4d36-8805-0e9070d9d00a",
+    "company_name": "YHack",
+    "title": "YHack 2027 \u2014 Mar 26\u201328, 2027",
+    "url": "https://www.yhack.org/",
     "locations": [
-      "Hamilton, ON"
+      "New Haven, CT"
     ],
     "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797182160,
-    "date_updated": 1797183000,
-    "source": "akeight",
-    "startDate": "2027-02-06",
-    "endDate": "2027-02-07"
-  },
-  {
-    "id": "83a8e9b3-fb7f-469c-9dd6-8c5d5f3db85c",
-    "company_name": "HackTU",
-    "title": "HackTU 8.0",
-    "url": "https://hacktu.ccstiet.com/",
-    "locations": [
-      "Patiala, India"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
+    "prize": "$100K in prizes",
     "state": "open",
     "active": true,
     "is_visible": true,
-    "date_posted": 1797182160,
-    "date_updated": 1797183000,
+    "date_posted": 1797112499,
+    "date_updated": 1797181800,
     "source": "akeight",
-    "startDate": "2027-02-06",
-    "endDate": "2027-02-07"
+    "startDate": "2027-03-26",
+    "endDate": "2027-03-28"
   },
   {
-    "id": "c495089a-851c-455a-b3ab-73c1a5d2fbc4",
-    "company_name": "HackDuke",
-    "title": "HackDuke 2027",
-    "url": "https://2027.hackduke.org/",
+    "id": "8686c981-cc2d-46ea-ae8b-785b1a5b6029",
+    "company_name": "York College of Pennsylvania",
+    "title": "YCP Hacks 2026 \u2014 Nov 6\u20138, 2026",
+    "url": "https://ycphacks.io",
     "locations": [
-      "Durham, NC"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797182160,
-    "date_updated": 1797184800,
-    "source": "akeight",
-    "startDate": "2027-02-06",
-    "endDate": "2027-02-07"
-  },
-  {
-    "id": "8dfd3b1a-14c3-4880-99ec-997b512480d4",
-    "company_name": "Ticket to Hack",
-    "title": "Ticket to Hack 2027",
-    "url": "https://ticket-to-hack.devpost.com/",
-    "locations": [
-      "Charlottesville, VA"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797182160,
-    "date_updated": 1797183000,
-    "source": "akeight",
-    "startDate": "2027-02-20",
-    "endDate": "2027-02-21"
-  },
-  {
-    "id": "51a8f806-a8fa-4ace-ab36-824bb332e842",
-    "company_name": "HackUDC",
-    "title": "HackUDC 2027",
-    "url": "https://hackudc.com/en/",
-    "locations": [
-      "A Coruña, Spain"
+      "York, PA"
     ],
     "format": "In-Person",
     "prize": "TBA",
     "state": "closed",
     "active": false,
     "is_visible": true,
-    "date_posted": 1797182160,
-    "date_updated": 1797183000,
-    "source": "akeight",
-    "startDate": "2027-02-26",
-    "endDate": "2027-02-28",
-    "date_closed": "2026-12-13",
-    "archive_note": "Organizer confirms registration and waitlist closed; event scheduled February 26–28, 2027."
-  },
-  {
-    "id": "61d1d255-3353-4e37-9ab4-9543f7fd4e8d",
-    "company_name": "RocketHacks",
-    "title": "RocketHacks 2027",
-    "url": "https://www.rockethacks.org/",
-    "locations": [
-      "Toledo, OH"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797182160,
-    "date_updated": 1797183000,
-    "source": "akeight",
-    "startDate": "2027-03-20",
-    "endDate": "2027-03-21"
-  },
-  {
-    "id": "ebc89e7a-d9d1-44e4-8001-209cf4b6d038",
-    "company_name": "BeaverHacks",
-    "title": "BeaverHacks 2027 — April 17–18 (Tentative)",
-    "url": "https://beaverhacks.org/event",
-    "locations": [
-      "Corvallis, OR"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797182160,
-    "date_updated": 1797182160,
-    "source": "akeight"
-  },
-  {
-    "id": "b919ded5-6d10-4c3c-98a5-6e1a95bb24e7",
-    "company_name": "Extended Reality Association",
-    "title": "Bark to Reality 2027 — February 20 (Tentative)",
-    "url": "https://students.washington.edu/xra/hackathon/2027/",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797182160,
-    "date_updated": 1797182160,
-    "source": "akeight"
-  },
-  {
-    "id": "6a7f37e8-d5fe-4c89-9eb2-b96a85083d2b",
-    "company_name": "AIXelerate Challenge",
-    "title": "AIXelerate January Build Sprint 2027 (High School Hackathon)",
-    "url": "https://aixeleratechallenge.org/oregon-high-school-hackathon",
-    "locations": [
-      "Portland, OR"
-    ],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797182160,
-    "date_updated": 1797182160,
-    "source": "akeight",
-    "startDate": "2027-01-16",
-    "endDate": "2027-01-16"
-  },
-  {
-    "id": "6b88438a-196e-4dea-bcb6-3ce2d1754338",
-    "company_name": "Hack United",
-    "title": "United Hacks V8 — Jan 8–10, 2027 (Student Hackathon; Ages 13+)",
-    "url": "https://unitedhacksv8.devpost.com/",
-    "locations": [
-      "Online"
-    ],
-    "format": "Virtual",
-    "prize": "$25,000+ in prizes (organizer advertised)",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797183000,
-    "date_updated": 1797184800,
-    "source": "akeight",
-    "startDate": "2027-01-08",
-    "endDate": "2027-01-10"
-  },
-  {
-    "id": "9b525552-9190-4ae5-bd4f-22b527a1dda1",
-    "company_name": "NERDCONF",
-    "title": "Merry Shipmas — Dec 12–19, 2026 (Online; Ages 18+)",
-    "url": "https://merryshipmas.com/",
-    "locations": [
-      "Online"
-    ],
-    "format": "Virtual",
-    "prize": "$10,000 in prizes across event",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797183000,
-    "date_updated": 1797183000,
-    "source": "akeight",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-19"
-  },
-  {
-    "id": "f55e5f1b-8d2a-43e4-9830-3a51e3784223",
-    "company_name": "Cosmo Hacks",
-    "title": "Cosmo Hacks 2026 — Dec 19–Jan 18 (Student Hackathon; Ages 13+)",
-    "url": "https://cosmohacks.devpost.com/",
-    "locations": [
-      "Online"
-    ],
-    "format": "Virtual",
-    "prize": "$700 confirmed cash plus sponsor benefits",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797183000,
-    "date_updated": 1797183000,
-    "source": "akeight",
-    "startDate": "2026-12-19",
-    "endDate": "2027-01-18",
-    "deadline": "2027-01-18"
-  },
-  {
-    "id": "5fceb449-e63e-41c7-b336-f701c237a0b0",
-    "company_name": "Cloud9",
-    "title": "Cloud9 × JetBrains: Sky’s the Limit Hackathon 2026 — Nov 17–Jan 12",
-    "url": "https://cloud9.devpost.com/",
-    "locations": [
-      "Online"
-    ],
-    "format": "Virtual",
-    "prize": "$25,000 cash",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797184800,
-    "date_updated": 1797184800,
-    "source": "akeight",
-    "startDate": "2026-11-17",
-    "endDate": "2027-01-12",
-    "deadline": "2027-01-12"
-  },
-  {
-    "id": "a1d1ebaf-daac-446b-9cec-66d1315f3d5d",
-    "company_name": "DevNetwork",
-    "title": "DeveloperWeek New York 2027 Hackathon — May 31–Jun 17",
-    "url": "https://www.developerweek.com/newyork/hackathon/",
-    "locations": [
-      "New York, NY",
-      "Online"
-    ],
-    "format": "Hybrid",
-    "prize": "$17,000 in advertised prize value",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797184800,
-    "date_updated": 1797184800,
-    "source": "akeight",
-    "startDate": "2027-05-31",
-    "endDate": "2027-06-17"
-  },
-  {
-    "id": "b01ed8cd-dd0b-40d5-a471-f32c64971c22",
-    "company_name": "DevNetwork",
-    "title": "DevNetwork API + Cloud + AI Hackathon 2027 — Aug 23–Sep 10",
-    "url": "https://devnetwork-api-hackathon-2027.devpost.com/",
-    "locations": [
-      "Santa Clara, CA",
-      "Online"
-    ],
-    "format": "Hybrid",
-    "prize": "$12,500 in advertised prize value",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797184800,
-    "date_updated": 1797184800,
-    "source": "akeight",
-    "startDate": "2027-08-23",
-    "endDate": "2027-09-10"
-  },
-  {
-    "id": "382e6f0c-6891-4577-8fed-34346416f678",
-    "company_name": "Microsoft, Madrona Venture Group & NEA",
-    "title": "AI Innovation Challenge for Maternal & Family Wellbeing — Feb 22–24, 2027",
-    "url": "https://www.madrona.com/ai-innovation-challenge/",
-    "locations": [
-      "Mountain View, CA"
-    ],
-    "format": "In-Person",
-    "prize": "Azure credits, mentorship and recognition awards",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "date_posted": 1797184800,
-    "date_updated": 1797183019,
-    "source": "akeight",
-    "deadline": "2027-01-08",
-    "startDate": "2027-02-22",
-    "endDate": "2027-02-24"
-  },
-  {
-    "id": "c847d36a-03b9-4b2e-8e3a-47d19f8a02b1",
-    "company_name": "Parsewave",
-    "title": "Starlight Arena — Wave 3 (AI Red-Teaming Challenge)",
-    "url": "https://compete.parsewave.ai/starlight-arena/",
-    "locations": ["Global"],
-    "format": "Virtual",
-    "prize": "$17,000 round / $50,000 season",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "deadline": "2026-12-16",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-16",
-    "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "abhivp-pw"
+    "date_posted": 1790290336,
+    "date_updated": 1794266264,
+    "source": "mlh",
+    "startDate": "2026-11-06",
+    "endDate": "2026-11-08",
+    "date_closed": "2026-11-09",
+    "archive_note": "Auto-archived 2026-11-09 \u2014 event ended 2026-11-08"
   },
   {
     "id": "a95d417b-2c83-4f6e-91b2-84e39a50c7d6",
     "company_name": "Youth and Children Education Society (YCESS)",
-    "title": "YAI Singapore — Season 26/27 (Youth AI Hackathon; Ages 7–24)",
+    "title": "YAI Singapore \u2014 Season 26/27 (Youth AI Hackathon; Ages 7\u201324)",
     "url": "https://yai.sg/",
-    "locations": ["Singapore"],
+    "locations": [
+      "Singapore"
+    ],
     "format": "Hybrid",
     "prize": "S$35,550 + partner prizes",
     "state": "open",
@@ -5969,157 +6124,45 @@
     "source": "yai-singapore"
   },
   {
-    "id": "b36f920e-1a74-4c58-a2d9-63e87f105b42",
-    "company_name": "Hackathon Raptors",
-    "title": "Speed Demon II: Golden Gate Grand Prix",
-    "url": "https://speeddemon.dev/2027/",
-    "locations": ["Global"],
-    "format": "Virtual",
-    "prize": "$2,000",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "deadline": "2027-01-30",
-    "startDate": "2027-01-29",
-    "endDate": "2027-02-01",
-    "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "souvlakeee"
-  },
-  {
-    "id": "d18c653a-7e29-4b04-8f31-92a6c5e870bd",
-    "company_name": "fmsg.ai",
-    "title": "fmsg.ai AI Agent Hackathon — Kryptos K4 Challenge",
-    "url": "https://fmsg.ai/hackathon",
-    "locations": ["Global"],
-    "format": "Virtual",
-    "prize": "$5,003",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "startDate": "2026-11-28",
-    "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "markmnl"
-  },
-  {
-    "id": "cde28a54-bd42-4c90-a836-1fa5e729d602",
-    "company_name": "ACM University of Minnesota",
-    "title": "MinneHack 2027",
-    "url": "https://minnehack.com/",
-    "locations": ["Minneapolis, MN"],
+    "id": "b7ca4a17-36a5-4a37-86ba-15e02c9437cd",
+    "company_name": "{Tech: Europe} / Google DeepMind",
+    "title": "{Tech: Europe} Agentic AI Hack Z\u00fcrich 2026 \u2014 Oct 10, 2026",
+    "url": "https://luma.com/zrh-hack",
+    "locations": [
+      "Z\u00fcrich, Switzerland"
+    ],
     "format": "In-Person",
-    "prize": "Prizes, amount TBA",
-    "state": "opens_soon",
-    "active": true,
+    "prize": "Prizes and credits (amount TBA)",
+    "state": "closed",
+    "active": false,
     "is_visible": true,
-    "startDate": "2027-01-23",
-    "endDate": "2027-01-24",
-    "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "akeight"
+    "date_posted": 1790290336,
+    "date_updated": 1791744007,
+    "source": "luma",
+    "startDate": "2026-10-10",
+    "endDate": "2026-10-10",
+    "date_closed": "2026-10-11",
+    "archive_note": "Auto-archived 2026-10-11 \u2014 event ended 2026-10-10"
   },
   {
-    "id": "2a4c7519-e063-4b82-9f17-63d8a20ce451",
-    "company_name": "Utah State University",
-    "title": "HackUSU 2027",
-    "url": "https://huntsman.usu.edu/hackusu/",
-    "locations": ["Logan, UT"],
+    "id": "05fe7819-bffe-4352-9973-215c5257c19b",
+    "company_name": "{Tech: Europe} / Google DeepMind / Norrsken",
+    "title": "{Tech: Europe} Agentic AI Hack Stockholm 2026 \u2014 Oct 3, 2026",
+    "url": "https://luma.com/sth-hack",
+    "locations": [
+      "Stockholm, Sweden"
+    ],
     "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
+    "prize": "Prizes and credits (amount TBA)",
+    "state": "closed",
+    "active": false,
     "is_visible": true,
-    "startDate": "2027-02-19",
-    "endDate": "2027-02-20",
-    "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "akeight"
-  },
-  {
-    "id": "8f23b6a1-5c90-4d72-b481-ea603f29c715",
-    "company_name": "University of Nevada, Las Vegas",
-    "title": "RebelHacks 2027 (University Student Hackathon)",
-    "url": "https://rebelhacks.com/",
-    "locations": ["Las Vegas, NV"],
-    "format": "In-Person",
-    "prize": "$5,000+ cash",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "startDate": "2027-02-20",
-    "endDate": "2027-02-21",
-    "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "akeight"
-  },
-  {
-    "id": "71e9d405-2b63-48af-903c-5d7a61b82ef4",
-    "company_name": "CCSC Central Plains",
-    "title": "CCSC Central Plains 2027 Student Hackathon (Finals Apr 3)",
-    "url": "https://www.ccsc.org/centralplains/2027/students/hackathon.html",
-    "locations": ["Maryville, MO", "Online"],
-    "format": "Hybrid",
-    "prize": "Cash prizes, amount TBA",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "deadline": "2027-02-05",
-    "startDate": "2027-02-26",
-    "endDate": "2027-02-28",
-    "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "akeight"
-  },
-  {
-    "id": "4b7a9c21-6d85-43ef-a102-8c5e73b96d40",
-    "company_name": "LSU Women in Computer Science",
-    "title": "WiCS Geaux Hack 2027",
-    "url": "https://www.wicslsu.com/geauxhack/",
-    "locations": ["Baton Rouge, LA"],
-    "format": "In-Person",
-    "prize": "Prizes, amount TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "startDate": "2027-03-19",
-    "endDate": "2027-03-21",
-    "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "akeight"
-  },
-  {
-    "id": "9d5c2f83-a147-4e60-b729-3f8a16c52d04",
-    "company_name": "Weber State University",
-    "title": "Weber State AI Hackathon 2027",
-    "url": "https://hackathon.weber.edu/",
-    "locations": ["Ogden, UT"],
-    "format": "In-Person",
-    "prize": "TBA",
-    "state": "opens_soon",
-    "active": true,
-    "is_visible": true,
-    "startDate": "2027-03-20",
-    "endDate": "2027-03-20",
-    "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "akeight"
-  },
-  {
-    "id": "e63a1b97-8c24-45d0-a692-7f3b51e84c26",
-    "company_name": "NM Tech Talks",
-    "title": "Desert Dev Lab 2027 — Health + Wellness",
-    "url": "https://www.nmtechtalks.com/desert-dev-lab",
-    "locations": ["Albuquerque, NM", "Online"],
-    "format": "Hybrid",
-    "prize": "$1,000 reported",
-    "state": "open",
-    "active": true,
-    "is_visible": true,
-    "startDate": "2027-04-24",
-    "endDate": "2027-04-25",
-    "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "akeight"
+    "date_posted": 1790290336,
+    "date_updated": 1791136844,
+    "source": "luma",
+    "startDate": "2026-10-03",
+    "endDate": "2026-10-03",
+    "date_closed": "2026-10-04",
+    "archive_note": "Auto-archived 2026-10-04 \u2014 event ended 2026-10-03"
   }
 ]
