@@ -5940,6 +5940,25 @@
     "endDate": "2027-04-11"
   },
   {
+    "id": "d9064f6d-56a1-4d95-be59-87b68b0dac0e",
+    "company_name": "WeMakeDevs",
+    "title": "Winter Hacks | Bharat Builds Tour",
+    "url": "https://www.wemakedevs.org/aws/winter",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "\u20b910 lakh in AWS credits",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797189374,
+    "date_updated": 1797189374,
+    "source": "akeight",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-20"
+  },
+  {
     "id": "9d4ebcaa-e7f0-4734-8c7f-2c8ef79e48a6",
     "company_name": "Western University",
     "title": "Hack Western 13 \u2014 Nov 20\u201322, 2026 (Student Hackathon)",
