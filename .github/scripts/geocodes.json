@@ -1,9 +1,17 @@
 {
   "$comment": "Single source of truth for globe coordinates. Read by web/lib/geo.ts AND .github/scripts/check_geo_coverage.py. Keys are normalized: lowercase, no trailing country.",
   "coordinates": {
+    "a coruña, spain": [
+      43.3623,
+      -8.4115
+    ],
     "alexandria, egypt": [
       31.2001,
       29.9187
+    ],
+    "alexandria, va": [
+      38.8048,
+      -77.0469
     ],
     "amherst, ma": [
       42.3732,
@@ -85,6 +93,10 @@
       32.7765,
       -79.9311
     ],
+    "charlottesville, va": [
+      38.0293,
+      -78.4767
+    ],
     "cincinnati, oh": [
       39.1031,
       -84.512
@@ -96,6 +108,10 @@
     "college park, md": [
       38.9897,
       -76.9378
+    ],
+    "college station, tx": [
+      30.628,
+      -96.3344
     ],
     "columbia, mo": [
       38.9517,
@@ -109,9 +125,17 @@
       39.9612,
       -82.9988
     ],
+    "corvallis, or": [
+      44.5646,
+      -123.262
+    ],
     "dearborn, mi": [
       42.3223,
       -83.1763
+    ],
+    "durham, nc": [
+      35.994,
+      -78.8986
     ],
     "durham, uk": [
       54.7761,
@@ -124,6 +148,10 @@
     "espoo, finland": [
       60.2055,
       24.6559
+    ],
+    "evanston, il": [
+      42.0451,
+      -87.6877
     ],
     "flushing, ny": [
       40.7365,
@@ -165,6 +193,10 @@
       29.7604,
       -95.3698
     ],
+    "isla vista, ca": [
+      34.4133,
+      -119.861
+    ],
     "ithaca, ny": [
       42.444,
       -76.5019
@@ -176,6 +208,10 @@
     "kent, oh": [
       41.1537,
       -81.3579
+    ],
+    "kingston, on": [
+      44.2312,
+      -76.486
     ],
     "kitchener, on": [
       43.4516,
@@ -196,6 +232,14 @@
     "lausanne, switzerland": [
       46.5197,
       6.6323
+    ],
+    "lawrence, ks": [
+      38.9717,
+      -95.2353
+    ],
+    "leeds, uk": [
+      53.8008,
+      -1.5491
     ],
     "lisbon, portugal": [
       38.7223,
@@ -245,9 +289,17 @@
       25.6866,
       -100.3161
     ],
+    "montreal, qc": [
+      45.5017,
+      -73.5673
+    ],
     "mountain house, ca": [
       37.7833,
       -121.5408
+    ],
+    "mountain view, ca": [
+      37.3861,
+      -122.0839
     ],
     "mumbai, india": [
       19.076,
@@ -285,9 +337,17 @@
       52.9548,
       -1.1581
     ],
+    "oakville, on": [
+      43.4675,
+      -79.6877
+    ],
     "orlando, fl": [
       28.5384,
       -81.3789
+    ],
+    "oshawa, on": [
+      43.8971,
+      -78.8658
     ],
     "ottawa, on": [
       45.4215,
@@ -297,6 +357,10 @@
       51.752,
       -1.2577
     ],
+    "patiala, india": [
+      30.3398,
+      76.3869
+    ],
     "philadelphia, pa": [
       39.9526,
       -75.1652
@@ -305,6 +369,10 @@
       40.4406,
       -79.9959
     ],
+    "portland, or": [
+      45.5152,
+      -122.6784
+    ],
     "princeton, nj": [
       40.3573,
       -74.6672
@@ -312,6 +380,10 @@
     "providence, ri": [
       41.824,
       -71.4128
+    ],
+    "rajpura, india": [
+      30.484,
+      76.594
     ],
     "raleigh, nc": [
       35.7796,
@@ -324,6 +396,10 @@
     "richmond, va": [
       37.5407,
       -77.436
+    ],
+    "rochester, ny": [
+      43.1566,
+      -77.6088
     ],
     "rome, italy": [
       41.9028,
@@ -389,9 +465,17 @@
       33.4255,
       -111.94
     ],
+    "thrissur, india": [
+      10.5276,
+      76.2144
+    ],
     "tokyo, japan": [
       35.6764,
       139.65
+    ],
+    "toledo, oh": [
+      41.6528,
+      -83.5379
     ],
     "toronto, on": [
       43.6532,
@@ -417,9 +501,17 @@
       49.2827,
       -123.1207
     ],
+    "vestal, ny": [
+      42.0851,
+      -76.0538
+    ],
     "washington, dc": [
       38.9072,
       -77.0369
+    ],
+    "waterloo, on": [
+      43.4643,
+      -80.5204
     ],
     "west lafayette, in": [
       40.4259,
