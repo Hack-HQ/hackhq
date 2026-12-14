@@ -1772,13 +1772,15 @@
     ],
     "format": "Virtual",
     "prize": "$5,003",
-    "state": "open",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "startDate": "2026-11-28",
     "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "markmnl"
+    "date_updated": 1797223898,
+    "source": "markmnl",
+    "date_closed": "2026-12-13",
+    "archive_note": "Auto-archived 2026-12-13 \u2014 event ended 2026-11-28"
   },
   {
     "id": "13958605-c981-4428-a3ac-0fdfc82c4da3",

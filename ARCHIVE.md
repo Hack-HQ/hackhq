@@ -18,6 +18,7 @@ This page is a permanent record of every hackathon that has closed. These are ke
 | Status | Host | Hackathon | Format | Location | Application | Date Posted |
 | ------ | ---- | --------- | ------ | -------- | ----------- | ----------- |
 | 🔒 **[CLOSED]** | HackUDC | HackUDC 2027 | In-Person | A Coruña, Spain | :lock: | Dec 13, 2026 |
+| 🔒 **[CLOSED]** | fmsg.ai | fmsg.ai AI Agent Hackathon — Kryptos K4 Challenge | Virtual | Global | :lock: | Dec 12, 2026 |
 | 🔒 **[CLOSED]** | Homingo | Homingo Hackathon 2026 | Virtual | Online | :lock: | Nov 06, 2026 |
 | 🔒 **[CLOSED]** | Go Next Level Hub | Go Next Level Hub: AI Consulting Infrastructure | Virtual | Online | :lock: | Nov 06, 2026 |
 | 🔒 **[CLOSED]** | Amazon Web Services | AWS CDS Agentic AI Partner Hackathon — Sep 14 – Oct 28, 2026 | Virtual | Online | :lock: | Sep 24, 2026 |
