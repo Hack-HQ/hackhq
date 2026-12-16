@@ -2563,6 +2563,25 @@
     "archive_note": "Auto-archived 2026-10-12 \u2014 event ended 2026-10-11"
   },
   {
+    "id": "f5ad3127-1ae9-414e-994f-9d19d2a9f6e3",
+    "company_name": "HackSaigon",
+    "title": "HackSaigon: Innovation Sprint 2027",
+    "url": "https://hacksaigon.org",
+    "locations": [
+      "Online"
+    ],
+    "format": "Virtual",
+    "prize": "\u2014",
+    "state": "open",
+    "active": true,
+    "is_visible": true,
+    "date_posted": 1797431008,
+    "date_updated": 1797431008,
+    "source": "akeight",
+    "startDate": "2027-02-19",
+    "endDate": "2027-02-21"
+  },
+  {
     "id": "1d9820b6-b32e-45b3-ab28-2bd1764a25f5",
     "company_name": "HackStorm",
     "title": "HackStorm 3.0: Sense, Think and Act \u2014 Nov 6\u20138, 2026",
