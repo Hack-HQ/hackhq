@@ -18,6 +18,7 @@ This page is a permanent record of every hackathon that has closed. These are ke
 | Status | Host | Hackathon | Format | Location | Application | Date Posted |
 | ------ | ---- | --------- | ------ | -------- | ----------- | ----------- |
 | 🔒 **[CLOSED]** | HackUDC | HackUDC 2027 | In-Person | A Coruña, Spain | :lock: | Dec 13, 2026 |
+| 🔒 **[CLOSED]** | QNX | QNX Global Hackathon | Virtual | Online | :lock: | Dec 13, 2026 |
 | 🔒 **[CLOSED]** | fmsg.ai | fmsg.ai AI Agent Hackathon — Kryptos K4 Challenge | Virtual | Global | :lock: | Dec 12, 2026 |
 | 🔒 **[CLOSED]** | Homingo | Homingo Hackathon 2026 | Virtual | Online | :lock: | Nov 06, 2026 |
 | 🔒 **[CLOSED]** | Go Next Level Hub | Go Next Level Hub: AI Consulting Infrastructure | Virtual | Online | :lock: | Nov 06, 2026 |
@@ -84,6 +85,7 @@ This page is a permanent record of every hackathon that has closed. These are ke
 | 🔒 **[CLOSED]** | Google Cloud | Agentic Cinema: The Blockbuster Hackathon — Jul 27 – Sep 9, 2026 (Online Hackathon) | Virtual | Online | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | IEEE Blockchain Türkiye Group | IEEE ClimateChain Global Hackathon — Oct 5–25, 2026 (Online Student Hackathon) | Virtual | Online | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | lablab.ai | AI Infra Summit Hackathon 2026 — Sep 10–17, 2026 (Hybrid Hackathon; Enrollment Open; On-Site by Invitation) | Hybrid | Santa Clara, CA, Online | :lock: | Sep 02, 2026 |
+| 🔒 **[CLOSED]** | LaunchHacks | LaunchHacks V — Dec 11–15, 2026 (High School Hackathon; Registration Open) | Virtual | Online | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | Major League Hacking | Global Hack Week: Builders Week — Nov 6–12, 2026 | Virtual | Online | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | Major League Hacking | Global Hack Week: Hacktoberfest — Oct 9–15, 2026 | Virtual | Online | :lock: | Sep 02, 2026 |
 | 🔒 **[CLOSED]** | OpenAI | The WebMCP Challenge — Aug 25 – Sep 3, 2026 (Online Hackathon) | Virtual | Online | :lock: | Sep 02, 2026 |

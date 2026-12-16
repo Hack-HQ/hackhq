@@ -3220,14 +3220,16 @@
     ],
     "format": "Virtual",
     "prize": "$17,575 in prizes",
-    "state": "open",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "date_posted": 1788361635,
-    "date_updated": 1788361635,
+    "date_updated": 1797458685,
     "source": "devpost",
     "startDate": "2026-12-11",
-    "endDate": "2026-12-15"
+    "endDate": "2026-12-15",
+    "date_closed": "2026-12-16",
+    "archive_note": "Auto-archived 2026-12-16 \u2014 event ended 2026-12-15"
   },
   {
     "id": "81fc2bc6-e573-4b0c-a2fe-ca2f94b9940b",
@@ -4284,15 +4286,17 @@
     ],
     "format": "Virtual",
     "prize": "$50,000",
-    "state": "open",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "date_posted": 1797181583,
-    "date_updated": 1797182160,
+    "date_updated": 1797458685,
     "source": "akeight",
     "startDate": "2026-11-02",
     "endDate": "2026-12-15",
-    "deadline": "2026-12-15"
+    "deadline": "2026-12-15",
+    "date_closed": "2026-12-16",
+    "archive_note": "Auto-archived 2026-12-16 \u2014 deadline passed 2026-12-15"
   },
   {
     "id": "f0109d92-c423-43b1-b6b5-fc93219a9bcb",
