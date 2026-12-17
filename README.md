@@ -75,7 +75,6 @@ Hackathons are the fastest way to build something real, meet your future team, a
 <!-- HACKATHONS_TABLE_START -->
 | Status | Host | Hackathon | Format | Location | Prize | Deadline | Application | Date Posted |
 | ------ | ---- | --------- | ------ | -------- | ----- | -------- | ----------- | ----------- |
-| 🔥 **[CLOSING SOON]** | Parsewave | Starlight Arena — Wave 3 (AI Red-Teaming Challenge) | Virtual | Global | $17,000 round / $50,000 season | Dec 16, 2026 | <a href="https://compete.parsewave.ai/starlight-arena/"><img src="https://img.shields.io/badge/Register-blue?style=for-the-badge" alt="Register"></a> | Dec 12, 2026 |
 | 🔥 **[CLOSING SOON]** | WeMakeDevs | Winter Hacks \| Bharat Builds Tour | Virtual | Online | ₹10 lakh in AWS credits | — | <a href="https://www.wemakedevs.org/aws/winter"><img src="https://img.shields.io/badge/Register-blue?style=for-the-badge" alt="Register"></a> | Dec 13, 2026 |
 | 🔥 **[CLOSING SOON]** | NERDCONF | Merry Shipmas — Dec 12–19, 2026 (Online; Ages 18+) | Virtual | Online | $10,000 in prizes across event | — | <a href="https://merryshipmas.com/"><img src="https://img.shields.io/badge/Register-blue?style=for-the-badge" alt="Register"></a> | Dec 13, 2026 |
 | 🔥 **[CLOSING SOON]** | nwPlus | nwHacks 2027 — Jan 16–17, 2027 | In-Person | Vancouver, BC | TBA | Dec 19, 2026 | <a href="https://nwhacks.io/"><img src="https://img.shields.io/badge/Register-blue?style=for-the-badge" alt="Register"></a> | Jul 10, 2026 |

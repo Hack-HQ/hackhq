@@ -4035,15 +4035,17 @@
     ],
     "format": "Virtual",
     "prize": "$17,000 round / $50,000 season",
-    "state": "open",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "deadline": "2026-12-16",
     "startDate": "2026-12-09",
     "endDate": "2026-12-16",
     "date_posted": 1797120000,
-    "date_updated": 1797120000,
-    "source": "abhivp-pw"
+    "date_updated": 1797533474,
+    "source": "abhivp-pw",
+    "date_closed": "2026-12-17",
+    "archive_note": "Auto-archived 2026-12-17 \u2014 deadline passed 2026-12-16"
   },
   {
     "id": "898ed659-c32d-4146-98df-b56f02ede941",
