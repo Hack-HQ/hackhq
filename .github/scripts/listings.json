@@ -3766,14 +3766,16 @@
     ],
     "format": "Virtual",
     "prize": "$10,000 in prizes across event",
-    "state": "open",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "date_posted": 1797183000,
-    "date_updated": 1797183000,
+    "date_updated": 1797790239,
     "source": "akeight",
     "startDate": "2026-12-12",
-    "endDate": "2026-12-19"
+    "endDate": "2026-12-19",
+    "date_closed": "2026-12-20",
+    "archive_note": "Auto-archived 2026-12-20 \u2014 event ended 2026-12-19"
   },
   {
     "id": "91e1f610-aacd-4c73-9563-09968fd9dc7d",
@@ -3868,15 +3870,17 @@
     ],
     "format": "In-Person",
     "prize": "TBA",
-    "state": "open",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "date_posted": 1783726800,
-    "date_updated": 1790290336,
+    "date_updated": 1797790239,
     "source": "ChimdumebiNebolisa",
     "deadline": "2026-12-19",
     "startDate": "2027-01-16",
-    "endDate": "2027-01-17"
+    "endDate": "2027-01-17",
+    "date_closed": "2026-12-20",
+    "archive_note": "Auto-archived 2026-12-20 \u2014 deadline passed 2026-12-19"
   },
   {
     "company_name": "OneAquaHealth",

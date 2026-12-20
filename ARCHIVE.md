@@ -17,6 +17,7 @@ This page is a permanent record of every hackathon that has closed. These are ke
 <!-- ARCHIVE_TABLE_START -->
 | Status | Host | Hackathon | Format | Location | Application | Date Posted |
 | ------ | ---- | --------- | ------ | -------- | ----------- | ----------- |
+| 🔒 **[CLOSED]** | NERDCONF | Merry Shipmas — Dec 12–19, 2026 (Online; Ages 18+) | Virtual | Online | :lock: | Dec 13, 2026 |
 | 🔒 **[CLOSED]** | HackUDC | HackUDC 2027 | In-Person | A Coruña, Spain | :lock: | Dec 13, 2026 |
 | 🔒 **[CLOSED]** | QNX | QNX Global Hackathon | Virtual | Online | :lock: | Dec 13, 2026 |
 | 🔒 **[CLOSED]** | fmsg.ai | fmsg.ai AI Agent Hackathon — Kryptos K4 Challenge | Virtual | Global | :lock: | Dec 12, 2026 |
@@ -202,6 +203,7 @@ This page is a permanent record of every hackathon that has closed. These are ke
 | 🔒 **[CLOSED]** | HackHarvard | HackHarvard 2026 — Oct 16–18, 2026 (Student Hackathon) | In-Person | Cambridge, MA | :lock: | Jul 10, 2026 |
 | 🔒 **[CLOSED]** | HackNC | HackNC 2026 — Oct 9–11, 2026 (Student Hackathon) | In-Person | Chapel Hill, NC | :lock: | Jul 10, 2026 |
 | 🔒 **[CLOSED]** | McMaster University | DeltaHacks 13 — Jan 9–10, 2027 | In-Person | Hamilton, ON | :lock: | Jul 10, 2026 |
+| 🔒 **[CLOSED]** | nwPlus | nwHacks 2027 — Jan 16–17, 2027 | In-Person | Vancouver, BC | :lock: | Jul 10, 2026 |
 | 🔒 **[CLOSED]** | University of Toronto | UofTHacks 14 — Jan 15–17, 2027 | In-Person | Toronto, ON | :lock: | Jul 10, 2026 |
 | 🔒 **[CLOSED]** | University of Michigan Dearborn | Hack Dearborn 2026 — Oct 3–4, 2026 | In-Person | Dearborn, MI | :lock: | Jul 10, 2026 |
 | 🔒 **[CLOSED]** | University of Waterloo | Hack the North — Sept 18–20, 2026 | In-Person | Toronto, ON | :lock: | Jul 10, 2026 |
