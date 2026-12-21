@@ -17,6 +17,7 @@ This page is a permanent record of every hackathon that has closed. These are ke
 <!-- ARCHIVE_TABLE_START -->
 | Status | Host | Hackathon | Format | Location | Application | Date Posted |
 | ------ | ---- | --------- | ------ | -------- | ----------- | ----------- |
+| 🔒 **[CLOSED]** | WeMakeDevs | Winter Hacks \| Bharat Builds Tour | Virtual | Online | :lock: | Dec 13, 2026 |
 | 🔒 **[CLOSED]** | NERDCONF | Merry Shipmas — Dec 12–19, 2026 (Online; Ages 18+) | Virtual | Online | :lock: | Dec 13, 2026 |
 | 🔒 **[CLOSED]** | HackUDC | HackUDC 2027 | In-Person | A Coruña, Spain | :lock: | Dec 13, 2026 |
 | 🔒 **[CLOSED]** | QNX | QNX Global Hackathon | Virtual | Online | :lock: | Dec 13, 2026 |
@@ -177,6 +178,8 @@ This page is a permanent record of every hackathon that has closed. These are ke
 | 🔒 **[CLOSED]** | HackUTD | HackUTD 2026: Zero Day — Nov 7–8, 2026 (Student Hackathon) | In-Person | Richardson, TX | :lock: | Jul 20, 2026 |
 | 🔒 **[CLOSED]** | DurHack | DurHack 2026 — Nov 14–15, 2026 (Student Hackathon; Tickets Open Sep 30) | In-Person | Durham, UK | :lock: | Jul 20, 2026 |
 | 🔒 **[CLOSED]** | Hackville | Hackville 2027 — Jan 23–24, 2027 | In-Person | Oakville, ON | :lock: | Jul 20, 2026 |
+| 🔒 **[CLOSED]** | Purdue | InnovateHer 2027 — Feb 13–14, 2027 | In-Person | West Lafayette, IN | :lock: | Jul 20, 2026 |
+| 🔒 **[CLOSED]** | uOttaHack | uOttaHack 9 — Jan 15–17, 2027 | In-Person | Ottawa, ON | :lock: | Jul 20, 2026 |
 | 🔒 **[CLOSED]** | UTSA ACM | RowdyHacks XII: Hack & Heist — Oct 3–4, 2026 (Student Hackathon) | In-Person | San Antonio, TX | :lock: | Jul 20, 2026 |
 | 🔒 **[CLOSED]** | Stanford | TreeHacks 2026 — Feb 13–15, 2026 | In-Person | Stanford, CA | :lock: | Jul 17, 2026 |
 | 🔒 **[CLOSED]** | localhost:nyc | Checkout: The Travel & Hospitality Hackathon — Aug 9, 2026 | In-Person | New York, NY | :lock: | Jul 12, 2026 |
