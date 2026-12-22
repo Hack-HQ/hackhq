@@ -9,12 +9,44 @@ archived purely by being marked closed (state="closed" / active=False), which is
 what the close_opportunity issue flow already does.
 """
 
+import argparse
 import os
 from datetime import datetime
 import util
 
 
-def main():
+def _warn_duplicate_listings(listings):
+    """Report shared URLs and event dates among validated, visible listings."""
+    groups = {}
+    for listing in listings:
+        if util.resolve_state(listing) == "closed":
+            continue
+        if not listing.get("startDate") or not listing.get("endDate"):
+            continue
+        if not isinstance(listing["url"], str):
+            continue
+        try:
+            url = util.url_dedupe_key(listing["url"])
+        except ValueError:
+            # The schema checks that the URL is present. It may be unparseable.
+            continue
+        start = util.parse_deadline_date(listing["startDate"])
+        end = util.parse_deadline_date(listing["endDate"])
+        if url and start <= end:
+            label = f"{listing['company_name']} / {listing['title']} ({listing['id']})"
+            groups.setdefault((url, start, end), []).append(label)
+
+    for (url, start, end), labels in sorted(groups.items()):
+        if len(labels) > 1:
+            # repr keeps each annotation on one line even if a label contains a newline.
+            details = ", ".join(repr(label) for label in sorted(labels))
+            util.warn(
+                f"Possible duplicate active listings share {url!r} from {start} to {end}. "
+                f"Review {details}."
+            )
+
+
+def main(*, validate_only=False):
     try:
         # Load listings
         listings = util.get_listings_from_json()
@@ -25,17 +57,19 @@ def main():
         valid, errors = util.partition_valid_listings(listings)
         for err in errors:
             util.warn(err)
+
+        # Only visible listings
+        hackathons = [l for l in valid if l.get("is_visible", True)]
+        _warn_duplicate_listings(hackathons)
+        if validate_only:
+            return
+
         skipped = len(listings) - len(valid)
         if skipped:
             util.warn(
                 f"Skipped {skipped} invalid listing(s); regenerating from the "
                 f"remaining {len(valid)}."
             )
-        listings = valid
-
-        # Only visible listings
-        hackathons = [l for l in listings if l.get("is_visible", True)]
-
         # One date for the whole run, so a job that straddles midnight cannot
         # sort by one day's closing-soon set and badge by the next day's.
         today = util.today_pst()
@@ -174,4 +208,9 @@ def create_archive_table(listings):
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--validate-only", action="store_true",
+        help="report listing diagnostics without regenerating files",
+    )
+    main(validate_only=parser.parse_args().validate_only)
