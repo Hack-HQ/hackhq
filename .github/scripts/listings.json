@@ -446,14 +446,16 @@
     ],
     "format": "Virtual",
     "prize": "$120,000",
-    "state": "open",
-    "active": true,
+    "state": "closed",
+    "active": false,
     "is_visible": true,
     "date_posted": 1797181583,
-    "date_updated": 1797182160,
+    "date_updated": 1798055280,
     "source": "akeight",
     "startDate": "2026-10-27",
-    "endDate": "2026-12-22"
+    "endDate": "2026-12-22",
+    "date_closed": "2026-12-23",
+    "archive_note": "Auto-archived 2026-12-23 \u2014 event ended 2026-12-22"
   },
   {
     "id": "91a0436e-2b6e-4d1b-b659-6786b39e37ca",

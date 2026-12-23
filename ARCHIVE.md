@@ -20,6 +20,7 @@ This page is a permanent record of every hackathon that has closed. These are ke
 | 🔒 **[CLOSED]** | WeMakeDevs | Winter Hacks \| Bharat Builds Tour | Virtual | Online | :lock: | Dec 13, 2026 |
 | 🔒 **[CLOSED]** | NERDCONF | Merry Shipmas — Dec 12–19, 2026 (Online; Ages 18+) | Virtual | Online | :lock: | Dec 13, 2026 |
 | 🔒 **[CLOSED]** | HackUDC | HackUDC 2027 | In-Person | A Coruña, Spain | :lock: | Dec 13, 2026 |
+| 🔒 **[CLOSED]** | Atlassian | Codegeist 2026 | Virtual | Online | :lock: | Dec 13, 2026 |
 | 🔒 **[CLOSED]** | QNX | QNX Global Hackathon | Virtual | Online | :lock: | Dec 13, 2026 |
 | 🔒 **[CLOSED]** | fmsg.ai | fmsg.ai AI Agent Hackathon — Kryptos K4 Challenge | Virtual | Global | :lock: | Dec 12, 2026 |
 | 🔒 **[CLOSED]** | Parsewave | Starlight Arena — Wave 3 (AI Red-Teaming Challenge) | Virtual | Global | :lock: | Dec 12, 2026 |
