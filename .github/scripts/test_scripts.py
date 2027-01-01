@@ -907,6 +907,123 @@ class UpdateReadmesSkipsBadRows(unittest.TestCase):
         self.assertTrue(any("bad" in str(c) for c in warn.call_args_list))
 
 
+class UpdateReadmesDuplicateListings(unittest.TestCase):
+    def _listing(self, record_id, **overrides):
+        listing = {
+            "id": record_id,
+            "company_name": "Campus",
+            "title": "Build Weekend",
+            "url": "https://events.example.org/hack",
+            "locations": ["Online"],
+            "format": "Virtual",
+            "prize": "—",
+            "active": True,
+            "is_visible": True,
+            "state": "open",
+            "date_posted": 1783771200,
+            "date_updated": 1783771200,
+            "source": "contributor",
+            "startDate": "2027-01-15",
+            "endDate": "2027-01-17",
+            "deadline": "2027-01-10",
+        }
+        listing.update(overrides)
+        return listing
+
+    def test_warns_and_renders_both_active_listings(self):
+        first = self._listing("first")
+        second = self._listing(
+            "second", company_name="Student Society", title="Campus Build Weekend",
+            url="HTTP://www.Events.Example.ORG/hack/?utm_source=example",
+            startDate="01/15/2027", endDate="01/17/2027",
+        )
+        with (
+            mock.patch.object(util, "get_listings_from_json", return_value=[second, first]),
+            mock.patch.object(util, "embed_table") as embed,
+            mock.patch.object(util, "set_output"),
+            mock.patch("generate_banner.main"),
+            mock.patch("generate_gallery.main"),
+            mock.patch.object(util, "warn") as warn,
+        ):
+            update_readmes.main()
+
+        warn.assert_called_once_with(
+            "Possible duplicate active listings share 'events.example.org/hack' "
+            "from 2027-01-15 to 2027-01-17. Review 'Campus / Build Weekend (first)', "
+            "'Student Society / Campus Build Weekend (second)'."
+        )
+        readme_table = embed.call_args_list[0].args[1]
+        self.assertIn("Campus | Build Weekend |", readme_table)
+        self.assertIn("Student Society | Campus Build Weekend |", readme_table)
+
+    def test_validate_only_warns_in_stable_order_without_writing(self):
+        listings = [
+            self._listing("first"),
+            self._listing("second", state="opens_soon"),
+            self._listing("third", url="https://other.example.org/hack"),
+            self._listing("fourth", url="https://other.example.org/hack"),
+        ]
+        with (
+            mock.patch.object(util, "get_listings_from_json", side_effect=[
+                listings, listings[::-1],
+            ]),
+            mock.patch.object(util, "embed_table") as embed,
+            mock.patch.object(util, "set_output") as output,
+            mock.patch("generate_banner.main") as banner,
+            mock.patch("generate_gallery.main") as gallery,
+            mock.patch.object(util, "warn") as warn,
+        ):
+            update_readmes.main(validate_only=True)
+            update_readmes.main(validate_only=True)
+
+        self.assertEqual(warn.call_count, 4)
+        self.assertEqual(warn.call_args_list[:2], warn.call_args_list[2:])
+        embed.assert_not_called()
+        output.assert_not_called()
+        banner.assert_not_called()
+        gallery.assert_not_called()
+
+    def test_skips_distinct_events_and_nonpublic_rows(self):
+        cases = {
+            "another edition": {"startDate": "2028-01-14", "endDate": "2028-01-16"},
+            "another session": {"endDate": "2027-01-16"},
+            "shared end date": {"startDate": "2027-01-16"},
+            "another registration page": {"url": "https://events.example.org/other"},
+            "different registration query": {"url": "https://events.example.org/hack?event=2"},
+            "archived": {"state": "closed"},
+            "inactive": {"active": False},
+            "hidden": {"is_visible": False},
+        }
+        for label, overrides in cases.items():
+            with self.subTest(label=label):
+                listings = [self._listing("first"), self._listing("second", **overrides)]
+                with (
+                    mock.patch.object(util, "get_listings_from_json", return_value=listings),
+                    mock.patch.object(util, "warn") as warn,
+                ):
+                    update_readmes.main(validate_only=True)
+                warn.assert_not_called()
+
+    def test_skips_pairs_with_insufficient_date_or_url_data(self):
+        cases = (
+            {"startDate": None},
+            {"endDate": None},
+            {"startDate": "2027-01-18"},
+            {"url": "https://"},
+            {"url": "https://["},
+            {"url": 123},
+        )
+        for overrides in cases:
+            listings = [self._listing(record_id, **overrides) for record_id in ("first", "second")]
+            with (
+                self.subTest(**overrides),
+                mock.patch.object(util, "get_listings_from_json", return_value=listings),
+                mock.patch.object(util, "warn") as warn,
+            ):
+                update_readmes.main(validate_only=True)
+                warn.assert_not_called()
+
+
 class ClosedListingsAreArchived(unittest.TestCase):
     """Closed hackathons belong in ARCHIVE.md, never the README table."""
 

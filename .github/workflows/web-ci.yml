@@ -61,5 +61,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r .github/scripts/requirements.txt
+      - name: Report listing diagnostics
+        run: python .github/scripts/update_readmes.py --validate-only
       - name: Run Python unit tests
         run: python -m unittest discover -s .github/scripts -p 'test_*.py'
